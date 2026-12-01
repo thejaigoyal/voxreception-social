@@ -1,29 +1,105 @@
 # Daily posting runbook (followed by the scheduled task)
 
-Goal: publish exactly ONE post per day to Instagram (carousel), the Facebook Page (slideshow video) and the LinkedIn company page (summary card), fully automatically. No human approval.
+Goal: publish exactly ONE post per day to Instagram, the Facebook Page and the LinkedIn company page, fully automatically. No human approval.
+
+Before writing or picking anything, the run looks at how past posts performed and plans the next post to beat them. Nothing can guarantee engagement, so treat this as data-driven optimisation: keep doing what works, keep testing one new idea at a time, and write down why.
 
 ## Accounts (Windsor.ai for Social Media connector)
-- Instagram: connector `instagram`, account `17841462519805341` (@voxrecep), action `create_carousel_post`
-- Facebook: connector `facebook_organic`, account `1466103719920801` (VoxReception Page), action `create_video_post` (full slideshow video)
-- LinkedIn: connector `linkedin_organic`, action `create_image_post` with the summary card, account `107803140` (VoxReception company page)
+- Instagram: connector `instagram`, account `17841462519805341` (@voxrecep)
+- Facebook: connector `facebook_organic`, account `1466103719920801` (VoxReception Page)
+- LinkedIn: connector `linkedin_organic`, account `107803140` (VoxReception company page)
 
 ## Steps
-1. Clone/pull this repo. Read `content-rules.md` (allowed facts, banned claims, voice), `posts.json`, `published.json`.
-2. **Pick the post:** the first post in `posts.json` whose `id` is not in `published.json`. If it was published already today (UTC date in published.json), stop.
-3. **Keep a 7-post buffer:** if fewer than 7 unpublished posts exist in `posts.json`, write new ones:
-   - Take the next topic from `week2_topics` (remove it from that list once used). If topics run out, invent new topics that don't repeat any topic used before, rotating pillars: demo, pain_point, education, use_case, product.
-   - Each post: 4 or 5 slides `{kicker, headline, body}` (headline under 60 characters, body under 110), a caption under 150 words ending with the demo-line call to action, and 3 to 5 hashtags. Last slide is always the call to action. Use ids `d08`, `d09`, ... and dates following the last one.
-   - **Quality check every new post against `content-rules.md` before saving it.** Reject and rewrite anything with a banned claim, any statistic or percentage, testimonials, customer names, compliance claims, competitor names, or implying a human answers. If a rewrite still fails, skip that topic.
-   - Render: `node render.js posts.json posts <id>` for each new post (makes slide-N.jpg, summary.jpg and slideshow.mp4; needs ffmpeg, which is installed) (needs Playwright; `require('playwright')` works in this environment). Check the slide images look right (no overflowing text).
-4. **Commit and push** new posts/images to `main` BEFORE publishing, then confirm each image and video URL returns 200: `https://raw.githubusercontent.com/thejaigoyal/voxreception-social/main/posts/<id>/slide-N.jpg`.
-5. **Publish** with Windsor:
-   - Instagram `create_carousel_post` with `image_urls` (all slides in order) and `caption` + a blank line + hashtags.
-   - Facebook `create_video_post` with `video_url` = `.../posts/<id>/slideshow.mp4` (every slide, crossfaded), `title` = the topic, `description` = caption (no hashtags, final line `voxreception.com`). If the video fails, fall back to `create_photo_post` with `summary.jpg`.
-   - LinkedIn `create_image_post` with `image_url` = `.../posts/<id>/summary.jpg` (all slides' key points on one image) and `commentary`: the caption rewritten for business owners and operators (slightly more professional, no emojis, up to 2 hashtags, final line `voxreception.com`).
-6. **Log** the result in `published.json` (id, publishedAt UTC, instagramMediaId, facebookPostId, linkedinPostId, or `error` text) and push.
-7. If a platform fails, still publish to the other one, log the error, and do not retry more than once.
+
+### 1. Sync
+Clone/pull this repo. Read `content-rules.md` (allowed facts, banned claims, voice), `posts.json`, `published.json`, the latest entries of `insights/plan-log.md`.
+
+If today's UTC date already appears in `published.json`, stop: today's post is out.
+
+### 2. Pull insights (Windsor `get_data`)
+Pull the last 30 days (`date_preset: "last_30dT"`) for each account, with exactly these fields:
+- `instagram`: `media_id, timestamp, media_type, media_reach, media_views, media_engagement, media_like_count, media_comments_count, media_saved, media_shares, media_follows, media_profile_visits`
+- `facebook_organic`: `post_id, post_created_time, type, post_impressions, post_total_media_view_unique, post_engagements, post_reactions_total, post_comments_total, post_activity_by_action_type_share, post_clicks, post_video_views`
+- `linkedin_organic`: `share_id, share_created_time, share_post_type, share_impression_count, share_unique_impressions_count, share_total_engagements, share_like_count, share_comment_count, share_count, share_clicks_count, share_engagement_rate`
+
+Write the raw rows to `insights/metrics.json` as `{"fetchedAt": "<UTC now>", "range": {...}, "instagram": [...], "facebook": [...], "linkedin": [...]}` (replace the file; the 30-day window covers everything still worth learning from). If one platform's pull fails, write an empty list for it and note it in the plan log. If every pull fails, skip steps 3 and 4, plan as before, and say so in the plan log.
+
+### 3. Analyse
+Run `node analyze.js`. It writes `insights/report.md` and `insights/report.json`:
+- **Score**: 1.0 = a typical post on that platform (half reach, half weighted engagement; saves, shares, comments and follows count more than likes). Posts under 48h old are not scored.
+- **Score to beat**: median reach and engagement of the last 7 mature posts per platform.
+- **Leaderboard**: every post ranked, including posts made by hand outside the queue (shown as "posted outside the queue").
+- **What goes with higher scores**: format, source, pillar, hook type, slide count, hashtag count, caption length, time of day, weekday. Each group says `positive signal`, `negative signal`, `no clear effect` or `too few posts`.
+
+Read `report.md` and decide, in plain words:
+1. What is working (positive signals, top posts) and what is not (negative signals, bottom posts).
+2. Whether the last hypothesis in `plan-log.md` held: compare that post's score with the target it set.
+3. The playbook for the next posts.
+
+Rules for using the data:
+- Act only on `positive signal` / `negative signal`. `too few posts` and `no clear effect` are ideas to test, not facts.
+- **80/20**: roughly 4 of every 5 posts use the best-known pattern; 1 in 5 deliberately tests one new thing (a new hook type, pillar, format or caption style). Change only one variable per test so the result means something.
+- Never repeat a topic already used. Rotate pillars, but give winning pillars more slots and losing ones fewer.
+- Optionally also pull Instagram `comment_text, comment_timestamp` for the same window: comments show what people ask about, and their questions make good topics.
+- Data quality is in the report. While it says `early`, keep conclusions light.
+
+### 4. Plan and re-plan the queue
+The next post is the first post in `posts.json` whose `id` is not in `published.json`. Before publishing it, and for the rest of the unpublished queue:
+- **Re-plan when the data says so.** You may reorder unpublished posts (move the one that best fits the playbook to the front; keep `date` values in sequence after reordering), rewrite hooks, captions, slide text and hashtags, and change their planned format. If the slides change, re-render them. Never touch posts that are already in `published.json`.
+- **Keep a 7-post buffer.** If fewer than 7 unpublished posts exist, write new ones shaped by the playbook:
+  - Invent topics that don't repeat any used before. Pillars: demo, pain_point, education, use_case, product.
+  - Each post: 4 or 5 slides `{kicker, headline, body}` (headline under 60 characters, body under 110), a caption under 150 words ending with the demo-line call to action, and 3 to 5 hashtags. Last slide is always the call to action. Use the next free id (`d15`, `d16`, ...) and dates following the last one.
+  - **Quality check every new or rewritten post against `content-rules.md` before saving it.** Reject and rewrite anything with a banned claim, any statistic or percentage, testimonials, customer names, compliance claims, competitor names, or implying a human answers. If a rewrite still fails, skip that topic.
+- **Every unpublished post you create or change gets a `plan` object:**
+  ```json
+  "plan": {
+    "hook_type": "question | caller_quote | scene | contrarian | number | statement",
+    "formats": { "instagram": "carousel | reel", "facebook": "video | multi_photo", "linkedin": "image | multi_image | video" },
+    "role": "exploit | test",
+    "hypothesis": "One sentence: what we expect and why, citing the report (e.g. 'Reels reached 5x carousels on Instagram (n=2), so test this post as a Reel').",
+    "target": { "instagram_score": 1.2, "facebook_score": 1.2, "linkedin_score": 1.2 },
+    "planned_at": "<UTC date>"
+  }
+  ```
+  Posts without `plan` use the default formats: Instagram carousel, Facebook video, LinkedIn image.
+- Render with `node render.js posts.json posts <id>` for every new or changed post (makes slide-N.jpg, summary.jpg and slideshow.mp4; needs ffmpeg and Playwright, both available). Check the slide images look right (no overflowing text).
+
+### 5. Record the reasoning
+Append an entry to the top of `insights/plan-log.md` (newest first):
+```
+## <UTC date>: <post id> "<topic>"
+- Data: <quality line from the report>, <n> scored posts. Score to beat: IG <reach/eng>, FB <...>, LI <...>.
+- Last hypothesis (<id>): <held / didn't hold / too early>, scored <x> vs target <y>.
+- What's working: <1-3 bullets with numbers and n>.
+- What's not: <1-3 bullets>.
+- Today's choice: <post, role exploit/test, formats, hook> because <reason>.
+- Queue changes: <reordered/rewrote/added what, and why> (or "none").
+```
+
+### 6. Commit and push
+Commit and push `posts.json`, new/changed images, `insights/` to `main` BEFORE publishing. Then confirm each URL you will publish returns 200: `https://raw.githubusercontent.com/thejaigoyal/voxreception-social/main/posts/<id>/slide-N.jpg` (and `summary.jpg`, `slideshow.mp4`).
+
+### 7. Publish with Windsor (`execute_action`), using the post's planned formats
+Raw base URL: `https://raw.githubusercontent.com/thejaigoyal/voxreception-social/main/posts/<id>/`
+- **Instagram**
+  - `carousel` (default): `create_carousel_post` with `image_urls` (all slides in order) and `caption` + a blank line + hashtags.
+  - `reel`: `create_video_post` with `video_url` = `slideshow.mp4`, `cover_url` = `slide-1.jpg`, `share_to_feed: true`, same caption + hashtags. If it fails, fall back to the carousel.
+- **Facebook** (caption as `description`/`message`, no hashtags, final line `voxreception.com`)
+  - `video` (default): `create_video_post` with `video_url` = `slideshow.mp4`, `title` = the topic. If it fails, fall back to `create_photo_post` with `summary.jpg`.
+  - `multi_photo`: `create_multi_photo_post` with every slide as `photos[].image_url`. If it fails, fall back to the video.
+  - (Facebook `create_reel` needs 9:16 video; our renders are 4:5, so don't use it.)
+- **LinkedIn** (`commentary`: the caption rewritten for business owners and operators, slightly more professional, no emojis, up to 2 hashtags, final line `voxreception.com`)
+  - `image` (default): `create_image_post` with `image_url` = `summary.jpg`.
+  - `multi_image`: `create_multi_image_post` with every slide as `images[].image_url`.
+  - `video`: `create_video_post` with `video_url` = `slideshow.mp4`, `title` = the topic. If LinkedIn is still processing, call again once with the returned `video_urn`; if that also fails, fall back to the image.
+
+### 8. Log
+Add to `published.json`: `id`, `publishedAt` (UTC), `instagramMediaId`, `facebookPostId`, `linkedinPostId`, `formats` (what was actually used per platform, after any fallback), or `error` text. Push.
+
+If a platform fails, still publish to the others, log the error, and do not retry more than once.
 
 ## Never
 - Never post more than one post per platform per run.
-- Never delete or edit existing posts.
+- Never delete or edit posts that are already published on a platform, and never edit entries already in `published.json`.
 - Never put secrets in this repo (it is public).
+- Never claim a post "will" get more engagement. Plans state a hypothesis and a target, and the next runs check them.
