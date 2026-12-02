@@ -59,5 +59,17 @@
     "instagramMediaId": "18362305660174749",
     "facebookPostId": "1466103719920801_122112230721551175",
     "linkedinPostId": "urn:li:share:7533512698496647169"
+  },
+  {
+    "id": "d11",
+    "publishedAt": "2026-12-02T12:58:00Z",
+    "instagramMediaId": "17995318628859069",
+    "facebookPostId": "1466103719920801_122112639837551175",
+    "linkedinPostId": "urn:li:share:7533876172846411776",
+    "formats": {
+      "instagram": "reel",
+      "facebook": "video",
+      "linkedin": "image"
+    }
   }
 ]
