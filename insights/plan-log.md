@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-02: d11 "Phone, WhatsApp, chat, email: one receptionist"
+- Data: early (tiny audiences), 26 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 9 / eng 5.
+- Last hypothesis: none set yet (the baseline entry set a playbook, not a per-post target). The baseline idea "carousels reach almost nobody" held: d07 and d08 carousels both reached 0.
+- What's working: videos posted outside the queue (source "other" 2.86 vs autopilot 0.59, positive signal, n=6); product pillar 0.74 (positive signal, n=3); LinkedIn keeps steady reach (d01 1.84, d06 1.21, d07 1.16).
+- What's not: Instagram carousels 0.43 (negative signal, n=7); 5-slide posts 0.46 and 5-hashtag posts 0.39 (negative signals, n=5 and n=3). Weekday signals are driven by the two hand-posted videos, so not acted on.
+- Today's choice: d11, role test, formats IG reel / FB video / LI image, statement hook, because product is the only positive-signal pillar and the one variable under test is the Instagram format (Reel instead of the negative-signal carousel). Target IG 1.5, FB 1.0, LI 1.2.
+- Queue changes: moved d11 to the front; trimmed d11 from 5 to 4 slides (dropped "THE PROBLEM") and re-rendered; re-dated d09-d14 in sequence; added d15 "When Vox hands a call to your team" (product, 4 slides, 4 hashtags, planned as an IG Reel) to keep the 7-post buffer.
+
 ## 2026-12-01: baseline (set up insight-driven planning, nothing published by this entry)
 - Data: early (23 scored platform posts, but tiny audiences): most autopilot posts reached 0-2 accounts on Instagram and Facebook, 6-19 on LinkedIn. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 9 / eng 4.
 - What's working:
