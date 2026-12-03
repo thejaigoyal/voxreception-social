@@ -54,3 +54,8 @@ voxreception.com
 - Final reel (15 s): https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/d1b98119-abeb-48a0-a781-354901b60805.mp4
 - Cover: https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/5b3ceb1c-cdaa-4cc0-a5a4-f035e2399615.jpg
 - LinkedIn fallback poster (4:5): https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/94453d89-9f70-4fb1-843e-6453fc5cbcf2.jpg
+
+## Published 2026-12-03 (~10:24 UTC), weekly videos set to post automatically by Vikas
+- Instagram Reel: media id 17999929488049789 (@voxrecep), cover at 1.2 s
+- Facebook Reel: post 1466103719920801_122112992115551175 (video id 2677400316041613)
+- LinkedIn: video post, urn:li:ugcPost:7534201046970126337, https://www.linkedin.com/feed/update/urn:li:ugcPost:7534201046970126337

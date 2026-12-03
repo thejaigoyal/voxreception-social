@@ -141,7 +141,16 @@
         "#noshows"
       ],
       "linkedinCaption": "Confirming tomorrow's appointments usually means a morning of phone tag before the clinic opens.\n\nVoxReception is an AI voice receptionist that also makes outbound calls. Upload your list, describe the conversation, and it calls each patient to confirm, and reschedules on the call when someone can't make it. It only calls people who have agreed to be contacted, and every call offers an easy opt-out.\n\nCall our live AI receptionist: +1 (859) 724-5646\nvoxreception.com\n\n#AIreceptionist #healthcare",
-      "status": "ready"
+      "status": "published",
+      "publishedAt": "2026-12-03T10:24:16Z",
+      "instagramMediaId": "17999929488049789",
+      "facebookPostId": "1466103719920801_122112992115551175",
+      "linkedinPostId": "urn:li:ugcPost:7534201046970126337",
+      "formats": {
+        "instagram": "reel",
+        "facebook": "reel",
+        "linkedin": "video"
+      }
     }
   ]
 }
