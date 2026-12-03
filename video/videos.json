@@ -52,6 +52,96 @@
         "facebook": "reel",
         "linkedin": "image"
       }
+    },
+    {
+      "id": "w01",
+      "topic": "Your day, sorted before you walk in (morning confirmation calls)",
+      "pillar": "product",
+      "hook_type": "scene",
+      "source": "weekly",
+      "industry": "dental clinic",
+      "script": "video/scripts/w01-morning-confirmations.md",
+      "plan": {
+        "role": "exploit",
+        "hypothesis": "Product videos beat every other post so far (source video positive signal, n=6) and the outbound-calls daily post d06 was the second-best on LinkedIn, so an outbound-calls video should beat the typical post everywhere. Test: first LinkedIn post as real video, first video on the budget model.",
+        "target": {
+          "instagram_score": 2.0,
+          "facebook_score": 2.0,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-03"
+      },
+      "model": "seedance_2_0_mini",
+      "credits": 12,
+      "higgsfieldJobId": "a4f12925-3e12-4e9b-9979-f3e6222e613c",
+      "edit": {
+        "clip_seconds": 12,
+        "overlays": [
+          {
+            "start": 0,
+            "end": 3.6,
+            "type": "title",
+            "title": "7:40 a.m.",
+            "subtitle": "The front desk is empty.",
+            "y": 0.16
+          },
+          {
+            "start": 3.8,
+            "end": 6.7,
+            "type": "checklist",
+            "items": [
+              "Calls tomorrow's patients",
+              "Confirms the visit",
+              "Reschedules on the call"
+            ],
+            "stagger": 0.7,
+            "y": 0.04
+          },
+          {
+            "start": 6.9,
+            "end": 8.6,
+            "type": "title",
+            "title": "Confirmed.",
+            "subtitle": "No phone tag.",
+            "y": 0.7
+          },
+          {
+            "start": 9.0,
+            "end": 12,
+            "type": "title",
+            "title": "Your day, sorted.",
+            "subtitle": "Before you walk in.",
+            "y": 0.72
+          }
+        ],
+        "end_card": {
+          "tagline": "It calls, so you don't have to.",
+          "seconds": 3
+        },
+        "cover_at": 1.2,
+        "blur": [
+          {
+            "start": 9.3,
+            "end": 11.4,
+            "x": 0,
+            "y": 990,
+            "w": 100,
+            "h": 290
+          }
+        ]
+      },
+      "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/d1b98119-abeb-48a0-a781-354901b60805.mp4",
+      "coverUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/5b3ceb1c-cdaa-4cc0-a5a4-f035e2399615.jpg",
+      "posterUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/94453d89-9f70-4fb1-843e-6453fc5cbcf2.jpg",
+      "caption": "7:40 a.m. The front desk is empty, and tomorrow's appointments still need confirming.\n\nVoxReception calls your patients for you. It confirms the visit and reschedules on the call if they can't make it, so you walk in to a day that's already sorted.\n\nIt only calls people who agreed to hear from you, and anyone can opt out.\n\nHear it for yourself: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#dentalpractice",
+        "#smallbusiness",
+        "#noshows"
+      ],
+      "linkedinCaption": "Confirming tomorrow's appointments usually means a morning of phone tag before the clinic opens.\n\nVoxReception is an AI voice receptionist that also makes outbound calls. Upload your list, describe the conversation, and it calls each patient to confirm, and reschedules on the call when someone can't make it. It only calls people who have agreed to be contacted, and every call offers an easy opt-out.\n\nCall our live AI receptionist: +1 (859) 724-5646\nvoxreception.com\n\n#AIreceptionist #healthcare",
+      "status": "ready"
     }
   ]
 }
