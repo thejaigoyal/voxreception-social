@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-03: d15 "When Vox hands a call to your team"
+- Data: early (tiny audiences), 29 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 8 / eng 4.
+- Last hypothesis (d11): too early (under 48h). First read: IG Reel reach 2 vs 1 for every carousel, FB reach 6 vs a typical 1, LI reach 3 (below the 8 to beat).
+- What's working: product pillar 2.2 (positive signal, n=9); scene hooks 1.46 (positive signal, n=15); videos 2.91 vs autopilot 0.59 (positive signal, n=6).
+- What's not: Instagram carousels 0.5 (negative signal, n=8); statement hooks 0.67 (negative signal, n=12); demo, pain_point and use_case pillars all 0.5-0.63 (negative signals); 5 slides and 5 hashtags still negative.
+- Today's choice: d15, role exploit, formats IG reel / FB video / LI image, scene hook, because it stacks both positive signals (product + scene) with the Reel format that is beating carousels. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d15 to the front and rewrote its opening slide and caption from a statement hook to a scene hook ("Tuesday 2:47 PM: I need to talk to someone. Now."), re-rendered; re-dated d09-d14 in sequence; added d16 "Your website can answer out loud" (product, scene hook, 4 slides, 4 hashtags, IG Reel) to keep the 7-post buffer. Weekly video w01 went out this morning outside the daily queue.
+
 ## 2026-12-02: d11 "Phone, WhatsApp, chat, email: one receptionist"
 - Data: early (tiny audiences), 26 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 9 / eng 5.
 - Last hypothesis: none set yet (the baseline entry set a playbook, not a per-post target). The baseline idea "carousels reach almost nobody" held: d07 and d08 carousels both reached 0.

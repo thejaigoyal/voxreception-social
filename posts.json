@@ -350,8 +350,59 @@
       }
     },
     {
+      "id": "d15",
+      "pillar": "product",
+      "topic": "When Vox hands a call to your team",
+      "slides": [
+        {
+          "kicker": "TUESDAY 2:47 PM",
+          "headline": "\"I need to talk to someone. Now.\"",
+          "body": "A worried caller. Vox listens, takes the details, and gets your team on the line."
+        },
+        {
+          "kicker": "STEP 01",
+          "headline": "Vox answers and listens first.",
+          "body": "It greets the caller, asks what they need, and takes their details."
+        },
+        {
+          "kicker": "STEP 02",
+          "headline": "Then it passes the call to your team.",
+          "body": "It forwards the call, or warm-transfers it to a person on your team."
+        },
+        {
+          "kicker": "TRY IT",
+          "headline": "Hear it handle a call.",
+          "body": "Call +1 (859) 724-5646."
+        }
+      ],
+      "caption": "Tuesday, 2:47 PM. A worried customer calls and says: \"I need to talk to someone. Now.\"\n\nNot every call should stay with an AI. VoxReception answers every call first. It greets the caller, finds out what they need and takes their details. When a call should go to your team, it forwards it or warm-transfers it to a person.\n\nYou decide which calls come to you. Vox handles the rest.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#customerservice",
+        "#virtualreceptionist"
+      ],
+      "plan": {
+        "hook_type": "scene",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "video",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Product pillar (2.2, n=9) and scene hooks (1.46, n=15) are the two positive signals, and carousels are a negative signal (0.5, n=8), so a product post with a scene hook as an Instagram Reel should beat the typical post.",
+        "target": {
+          "instagram_score": 1.5,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-03"
+      },
+      "date": "2026-12-04"
+    },
+    {
       "id": "d09",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "pillar": "education",
       "topic": "Myth vs fact: AI receptionists",
       "slides": [
@@ -391,7 +442,7 @@
     },
     {
       "id": "d10",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "pillar": "use_case",
       "topic": "Law offices: after-hours new-client calls",
       "slides": [
@@ -431,7 +482,7 @@
     },
     {
       "id": "d12",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "pillar": "education",
       "topic": "Should an AI tell callers it's an AI? Our answer",
       "slides": [
@@ -471,7 +522,7 @@
     },
     {
       "id": "d13",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pillar": "product",
       "topic": "Simple pricing: what $350 a month covers",
       "slides": [
@@ -511,7 +562,7 @@
     },
     {
       "id": "d14",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "pillar": "demo",
       "topic": "Weekend coverage without weekend staff",
       "slides": [
@@ -550,55 +601,55 @@
       ]
     },
     {
-      "id": "d15",
+      "id": "d16",
       "pillar": "product",
-      "topic": "When Vox hands a call to your team",
+      "topic": "Your website can answer out loud",
       "slides": [
         {
-          "kicker": "VOX://HANDOFF",
-          "headline": "Some calls need you. Vox knows it.",
-          "body": "A good AI receptionist knows when to step aside. Here's how Vox hands off a call."
+          "kicker": "11:52 PM",
+          "headline": "Someone is on your website. With a question.",
+          "body": "They tap the mic and ask out loud. Vox answers, right there on the page."
         },
         {
-          "kicker": "STEP 01",
-          "headline": "Vox answers and listens first.",
-          "body": "It greets the caller, asks what they need, and takes their details."
+          "kicker": "THE VOICE WIDGET",
+          "headline": "A voice receptionist on your site.",
+          "body": "Visitors talk to Vox in the browser. No phone call, no form, no waiting."
         },
         {
-          "kicker": "STEP 02",
-          "headline": "Then it passes the call to your team.",
-          "body": "It forwards the call, or warm-transfers it to a person on your team."
+          "kicker": "WHAT IT DOES",
+          "headline": "Answers, books, takes details.",
+          "body": "The same Vox that picks up your phone: FAQs, appointments, caller details."
         },
         {
-          "kicker": "TRY IT",
-          "headline": "Hear it handle a call.",
-          "body": "Call +1 (859) 724-5646."
+          "kicker": "HEAR IT FIRST",
+          "headline": "Hear how Vox sounds.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "Not every call should stay with an AI. A worried customer, a big order, a tricky question: sometimes you want a person on the line.\n\nVoxReception answers every call first. It greets the caller, finds out what they need and takes their details. When a call should go to your team, it forwards it or warm-transfers it to a person.\n\nYou decide which calls come to you. Vox handles the rest.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "11:52 PM. Someone is on your website, ready to book, with one question and nobody around to answer it.\n\nWith the VoxReception web voice widget, they tap and ask out loud. Vox answers right there on the page, books or reschedules the appointment, and takes their details for your team.\n\nIt is the same AI receptionist that answers your phone, now on your website too.\n\nCall our AI receptionist now: +1 (859) 724-5646",
       "hashtags": [
         "#AIreceptionist",
         "#smallbusiness",
-        "#customerservice",
+        "#voiceAI",
         "#virtualreceptionist"
       ],
       "plan": {
-        "hook_type": "statement",
+        "hook_type": "scene",
         "formats": {
           "instagram": "reel",
           "facebook": "video",
           "linkedin": "image"
         },
         "role": "exploit",
-        "hypothesis": "Product is the only positive-signal pillar (0.74, n=3) and 4 slides / 4 hashtags avoid the negative-signal 5-slide and 5-hashtag groups; run as an Instagram Reel since carousels are a negative signal (0.43, n=7).",
+        "hypothesis": "Same winning pattern as d15 (product pillar 2.2 n=9, scene hook 1.46 n=15, 4 slides, 4 hashtags, Instagram Reel instead of the negative-signal carousel) on a new channel topic.",
         "target": {
           "instagram_score": 1.5,
-          "facebook_score": 1,
+          "facebook_score": 1.2,
           "linkedin_score": 1.2
         },
-        "planned_at": "2026-12-02"
+        "planned_at": "2026-12-03"
       },
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ],
   "week2_topics": []

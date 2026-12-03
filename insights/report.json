@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T12:50:42.020Z",
-  "metricsFetchedAt": "2026-12-02T12:50:41.982Z",
+  "generatedAt": "2026-12-03T12:50:26.487Z",
+  "metricsFetchedAt": "2026-12-03T12:50:26Z",
   "dataQuality": "early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule",
   "method": {
     "score": "1.0 = typical post on that platform. 0.5 x (reach / platform median reach) + 0.5 x (weighted engagement / platform median engagement). Posts under 48h old are not scored. Scores are capped at 5 when comparing groups.",
@@ -13,7 +13,7 @@
   },
   "baselines": {
     "instagram": {
-      "maturePosts": 9,
+      "maturePosts": 10,
       "medianReach": 1,
       "medianEngagement": 0,
       "toBeat": {
@@ -23,7 +23,7 @@
       }
     },
     "facebook": {
-      "maturePosts": 9,
+      "maturePosts": 10,
       "medianReach": 1,
       "medianEngagement": 0,
       "toBeat": {
@@ -33,91 +33,70 @@
       }
     },
     "linkedin": {
-      "maturePosts": 8,
+      "maturePosts": 9,
       "medianReach": 10,
-      "medianEngagement": 4.5,
+      "medianEngagement": 4,
       "toBeat": {
-        "reach": 9,
-        "engagement": 5,
+        "reach": 8,
+        "engagement": 4,
         "basedOnLast": 7
       }
     }
   },
   "leaderboard": [
     {
-      "key": "facebook:1466103719920801_122107887303551175",
-      "postId": null,
-      "topic": "(video posted outside the queue)",
-      "pillar": null,
-      "platforms": {
-        "facebook": {
-          "score": 51.5,
-          "reach": 103,
-          "engagement": 0,
-          "format": "video"
-        }
-      },
-      "score": 51.5
-    },
-    {
-      "key": "instagram:18102576464395850",
-      "postId": null,
-      "topic": "(reel posted outside the queue)",
-      "pillar": null,
-      "platforms": {
-        "instagram": {
-          "score": 5,
-          "reach": 9,
-          "engagement": 1,
-          "format": "reel"
-        }
-      },
-      "score": 5
-    },
-    {
-      "key": "facebook:1466103719920801_122110970679551175",
-      "postId": null,
-      "topic": "(video posted outside the queue)",
-      "pillar": null,
-      "platforms": {
-        "facebook": {
-          "score": 3.5,
-          "reach": 7,
-          "engagement": 0,
-          "format": "video"
-        }
-      },
-      "score": 3.5
-    },
-    {
-      "key": "instagram:18115338506150166",
-      "postId": null,
-      "topic": "(reel posted outside the queue)",
-      "pillar": null,
+      "key": "v02",
+      "postId": "v02",
+      "topic": "Vox picks up (vintage office)",
+      "pillar": "product",
       "platforms": {
         "instagram": {
           "score": 2,
           "reach": 1,
           "engagement": 3,
           "format": "reel"
-        }
-      },
-      "score": 2
-    },
-    {
-      "key": "linkedin:7532800764688183296",
-      "postId": null,
-      "topic": "(image posted outside the queue)",
-      "pillar": null,
-      "platforms": {
+        },
+        "facebook": {
+          "score": 51.5,
+          "reach": 103,
+          "engagement": 0,
+          "format": "video"
+        },
         "linkedin": {
-          "score": 1.01,
-          "reach": 9,
-          "engagement": 5,
+          "score": 0.68,
+          "reach": 11,
+          "engagement": 1,
           "format": "image"
         }
       },
-      "score": 1.01
+      "score": 18.06
+    },
+    {
+      "key": "v03",
+      "postId": "v03",
+      "topic": "3 a.m. order: sells while you sleep",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 5,
+          "reach": 9,
+          "engagement": 1,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 3.5,
+          "reach": 7,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 1.25,
+          "reach": 10,
+          "engagement": 6,
+          "format": "image"
+        }
+      },
+      "score": 3.25
     },
     {
       "key": "d01",
@@ -138,13 +117,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.84,
+          "score": 1.95,
           "reach": 19,
           "engagement": 8,
           "format": "image"
         }
       },
-      "score": 0.78
+      "score": 0.82
     },
     {
       "key": "d06",
@@ -165,28 +144,40 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.21,
-          "reach": 13,
+          "score": 1.33,
+          "reach": 14,
           "engagement": 5,
           "format": "image"
         }
       },
-      "score": 0.74
+      "score": 0.78
     },
     {
-      "key": "linkedin:7530993241643597824",
-      "postId": null,
-      "topic": "(image posted outside the queue)",
-      "pillar": null,
+      "key": "d02",
+      "postId": "d02",
+      "topic": "A missed call is a customer calling someone else",
+      "pillar": "pain_point",
       "platforms": {
+        "instagram": {
+          "score": 0.5,
+          "reach": 1,
+          "engagement": 0,
+          "format": "carousel"
+        },
+        "facebook": {
+          "score": 0.5,
+          "reach": 1,
+          "engagement": 0,
+          "format": "video"
+        },
         "linkedin": {
-          "score": 0.66,
-          "reach": 11,
-          "engagement": 1,
+          "score": 0.9,
+          "reach": 8,
+          "engagement": 4,
           "format": "image"
         }
       },
-      "score": 0.66
+      "score": 0.63
     },
     {
       "key": "d04",
@@ -216,10 +207,10 @@
       "score": 0.63
     },
     {
-      "key": "d02",
-      "postId": "d02",
-      "topic": "A missed call is a customer calling someone else",
-      "pillar": "pain_point",
+      "key": "d07",
+      "postId": "d07",
+      "topic": "Home services: on a job, can't pick up",
+      "pillar": "use_case",
       "platforms": {
         "instagram": {
           "score": 0.5,
@@ -228,19 +219,19 @@
           "format": "carousel"
         },
         "facebook": {
-          "score": 0.5,
-          "reach": 1,
+          "score": 0,
+          "reach": 0,
           "engagement": 0,
           "format": "video"
         },
         "linkedin": {
-          "score": 0.84,
-          "reach": 8,
-          "engagement": 4,
+          "score": 1.27,
+          "reach": 13,
+          "engagement": 5,
           "format": "image"
         }
       },
-      "score": 0.61
+      "score": 0.59
     },
     {
       "key": "d03",
@@ -291,14 +282,14 @@
       "score": 0.43
     },
     {
-      "key": "d07",
-      "postId": "d07",
-      "topic": "Home services: on a job, can't pick up",
+      "key": "d08",
+      "postId": "d08",
+      "topic": "Salons: no more double bookings from phone chaos",
       "pillar": "use_case",
       "platforms": {
         "instagram": {
-          "score": 0,
-          "reach": 0,
+          "score": 0.5,
+          "reach": 1,
           "engagement": 0,
           "format": "carousel"
         },
@@ -309,13 +300,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.16,
-          "reach": 12,
-          "engagement": 5,
+          "score": 0.35,
+          "reach": 7,
+          "engagement": 0,
           "format": "image"
         }
       },
-      "score": 0.39
+      "score": 0.28
     }
   ],
   "features": {
@@ -324,113 +315,113 @@
         "value": "instagram:reel",
         "posts": 2,
         "avgScore": 3.5,
-        "lift": 3.15,
+        "lift": 3.28,
         "strength": "too few posts"
       },
       {
         "value": "facebook:video",
-        "posts": 9,
-        "avgScore": 1.28,
-        "lift": 1.15,
+        "posts": 10,
+        "avgScore": 1.15,
+        "lift": 1.08,
         "strength": "no clear effect"
       },
       {
         "value": "linkedin:image",
-        "posts": 8,
-        "avgScore": 0.93,
-        "lift": 0.83,
+        "posts": 9,
+        "avgScore": 0.94,
+        "lift": 0.88,
         "strength": "no clear effect"
       },
       {
         "value": "instagram:carousel",
-        "posts": 7,
-        "avgScore": 0.43,
-        "lift": 0.39,
+        "posts": 8,
+        "avgScore": 0.5,
+        "lift": 0.47,
         "strength": "negative signal"
       }
     ],
     "source": [
       {
-        "value": "other",
+        "value": "video",
         "posts": 6,
-        "avgScore": 2.86,
-        "lift": 2.57,
+        "avgScore": 2.91,
+        "lift": 2.72,
         "strength": "positive signal"
       },
       {
         "value": "autopilot",
-        "posts": 20,
+        "posts": 23,
         "avgScore": 0.59,
-        "lift": 0.53,
+        "lift": 0.55,
         "strength": "negative signal"
       }
     ],
     "pillar": [
       {
         "value": "product",
-        "posts": 3,
-        "avgScore": 0.74,
-        "lift": 1.25,
+        "posts": 9,
+        "avgScore": 2.2,
+        "lift": 2.06,
         "strength": "positive signal"
       },
       {
         "value": "demo",
         "posts": 6,
-        "avgScore": 0.61,
-        "lift": 1.03,
-        "strength": "no clear effect"
+        "avgScore": 0.63,
+        "lift": 0.59,
+        "strength": "negative signal"
       },
       {
         "value": "pain_point",
         "posts": 3,
-        "avgScore": 0.61,
-        "lift": 1.04,
-        "strength": "no clear effect"
-      },
-      {
-        "value": "use_case",
-        "posts": 6,
-        "avgScore": 0.51,
-        "lift": 0.87,
-        "strength": "no clear effect"
+        "avgScore": 0.63,
+        "lift": 0.59,
+        "strength": "negative signal"
       },
       {
         "value": "education",
         "posts": 2,
         "avgScore": 0.5,
-        "lift": 0.85,
+        "lift": 0.47,
         "strength": "too few posts"
+      },
+      {
+        "value": "use_case",
+        "posts": 9,
+        "avgScore": 0.5,
+        "lift": 0.47,
+        "strength": "negative signal"
       }
     ],
     "hook": [
       {
-        "value": "statement",
-        "posts": 12,
-        "avgScore": 0.64,
-        "lift": 1.09,
-        "strength": "no clear effect"
+        "value": "scene",
+        "posts": 15,
+        "avgScore": 1.46,
+        "lift": 1.37,
+        "strength": "positive signal"
       },
       {
-        "value": "scene",
-        "posts": 6,
-        "avgScore": 0.51,
-        "lift": 0.87,
-        "strength": "no clear effect"
+        "value": "statement",
+        "posts": 12,
+        "avgScore": 0.67,
+        "lift": 0.62,
+        "strength": "negative signal"
       },
       {
         "value": "number",
         "posts": 2,
         "avgScore": 0.5,
-        "lift": 0.85,
+        "lift": 0.47,
         "strength": "too few posts"
       }
     ],
     "slides": [
       {
         "value": "4 slides",
-        "posts": 15,
-        "avgScore": 0.63,
-        "lift": 1.07,
+        "posts": 18,
+        "avgScore": 0.62,
+        "lift": 1.06,
         "strength": "no clear effect"
       },
       {
@@ -445,39 +436,39 @@
       {
         "value": "4 hashtags",
         "posts": 17,
-        "avgScore": 0.62,
-        "lift": 1.06,
+        "avgScore": 0.64,
+        "lift": 1.09,
         "strength": "no clear effect"
       },
       {
         "value": "5 hashtags",
-        "posts": 3,
-        "avgScore": 0.39,
-        "lift": 0.66,
+        "posts": 6,
+        "avgScore": 0.44,
+        "lift": 0.74,
         "strength": "negative signal"
       }
     ],
     "caption": [
       {
-        "value": "medium (50-80 words)",
-        "posts": 9,
-        "avgScore": 0.65,
-        "lift": 1.11,
+        "value": "short (<50 words)",
+        "posts": 11,
+        "avgScore": 0.6,
+        "lift": 1.02,
         "strength": "no clear effect"
       },
       {
-        "value": "short (<50 words)",
-        "posts": 11,
-        "avgScore": 0.54,
-        "lift": 0.91,
+        "value": "medium (50-80 words)",
+        "posts": 12,
+        "avgScore": 0.58,
+        "lift": 0.98,
         "strength": "no clear effect"
       }
     ],
     "daypart": [
       {
         "value": "12-18 UTC",
-        "posts": 24,
-        "avgScore": 1.14,
+        "posts": 29,
+        "avgScore": 1.07,
         "lift": 1,
         "strength": "no clear effect"
       }
@@ -486,28 +477,35 @@
       {
         "value": "Sun",
         "posts": 6,
-        "avgScore": 1.95,
-        "lift": 1.76,
+        "avgScore": 2.01,
+        "lift": 1.89,
         "strength": "positive signal"
       },
       {
         "value": "Tue",
-        "posts": 6,
-        "avgScore": 1.67,
-        "lift": 1.5,
-        "strength": "positive signal"
+        "posts": 9,
+        "avgScore": 1.22,
+        "lift": 1.14,
+        "strength": "no clear effect"
+      },
+      {
+        "value": "Wed",
+        "posts": 3,
+        "avgScore": 0.63,
+        "lift": 0.59,
+        "strength": "negative signal"
       },
       {
         "value": "Fri",
         "posts": 3,
         "avgScore": 0.63,
-        "lift": 0.57,
+        "lift": 0.59,
         "strength": "negative signal"
       },
       {
-        "value": "Wed",
+        "value": "Mon",
         "posts": 3,
-        "avgScore": 0.61,
+        "avgScore": 0.59,
         "lift": 0.55,
         "strength": "negative signal"
       },
@@ -515,21 +513,14 @@
         "value": "Thu",
         "posts": 2,
         "avgScore": 0.5,
-        "lift": 0.45,
+        "lift": 0.47,
         "strength": "too few posts"
       },
       {
         "value": "Sat",
         "posts": 3,
         "avgScore": 0.43,
-        "lift": 0.39,
-        "strength": "negative signal"
-      },
-      {
-        "value": "Mon",
-        "posts": 3,
-        "avgScore": 0.39,
-        "lift": 0.35,
+        "lift": 0.41,
         "strength": "negative signal"
       }
     ]
@@ -539,25 +530,60 @@
     "pain_point": 1,
     "education": 1,
     "use_case": 3,
-    "product": 1
+    "product": 2
   },
+  "videoCoverage": [
+    {
+      "id": "v02",
+      "topic": "Vox picks up (vintage office)",
+      "pillar": "product",
+      "hook": "scene",
+      "publishedAt": "2026-11-24T13:57:00Z"
+    },
+    {
+      "id": "v03",
+      "topic": "3 a.m. order: sells while you sleep",
+      "pillar": "product",
+      "hook": "scene",
+      "publishedAt": "2026-11-29T13:40:00Z"
+    },
+    {
+      "id": "w01",
+      "topic": "Your day, sorted before you walk in (morning confirmation calls)",
+      "pillar": "product",
+      "hook": "scene",
+      "publishedAt": "2026-12-03T10:24:16Z"
+    }
+  ],
   "immature": [
     {
       "platform": "instagram",
-      "postId": "d08",
-      "platformId": "18362305660174749",
+      "postId": "d11",
+      "platformId": "17995318628859069",
       "ageHours": 24
+    },
+    {
+      "platform": "instagram",
+      "postId": "w01",
+      "platformId": "17999929488049789",
+      "ageHours": 2.4
     },
     {
       "platform": "facebook",
-      "postId": "d08",
-      "platformId": "1466103719920801_122112230721551175",
-      "ageHours": 24
+      "postId": "d11",
+      "platformId": "1466103719920801_122112639837551175",
+      "ageHours": 23.9
+    },
+    {
+      "platform": "facebook",
+      "postId": "w01",
+      "platformId": "1466103719920801_122112992115551175",
+      "ageHours": 2.4
     },
     {
       "platform": "linkedin",
-      "postId": "d08",
-      "platformId": "7533512698496647169",
+      "postId": "d11",
+      "platformId": "7533876172846411776",
       "ageHours": 36.8
     }
   ]
