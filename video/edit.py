@@ -170,6 +170,16 @@ def end_card_png(ec, path):
     img.convert("RGB").save(path)
 
 
+def strip_layer():
+    """Dark band fading up from the bottom of the 1080x1350 poster."""
+    layer = Image.new("RGBA", (1080, 1350), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for y in range(1020, 1350):
+        a = min(240, int(240 * (y - 1020) / 150))
+        d.line([(0, y), (1080, y)], fill=(11, 13, 16, a))
+    return layer
+
+
 def probe_duration(p):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True, check=True)
     return float(out.stdout.strip())
@@ -187,13 +197,13 @@ def main(spec_path, raw, out):
     clip_len = min(spec.get("clip_seconds") or 999, probe_duration(raw))
 
     # 1. Text layers as transparent PNGs, each with a time window.
-    layers = []  # (png, start, end)
+    layers = []  # (png, start, end, fade_in, fade_out)
     for i, o in enumerate(spec.get("overlays", [])):
         start, end = float(o["start"]), min(float(o["end"]), clip_len)
         if o["type"] == "title":
             p = os.path.join(out, "layers", f"o{i}.png")
             title_png(o, p)
-            layers.append((p, start, end))
+            layers.append((p, start, end, True, True))
         elif o["type"] == "checklist":
             stagger = float(o.get("stagger", 0.8))
             for n in range(1, len(o["items"]) + 1):
@@ -201,22 +211,26 @@ def main(spec_path, raw, out):
                 checklist_png(o, n, p)
                 s = start + (n - 1) * stagger
                 e = start + n * stagger if n < len(o["items"]) else end
-                layers.append((p, s, e))
+                # only the first step fades in and the last fades out, so rows don't flicker
+                layers.append((p, s, e, n == 1, n == len(o["items"])))
         else:
             raise SystemExit(f"unknown overlay type {o['type']}")
 
     # 2. Clip + overlays, normalised to 720x1280 @ 24 fps.
     body = os.path.join(out, "body.mp4")
     cmd = ["ffmpeg", "-v", "error", "-y", "-i", raw]
-    for p, _, _ in layers:
+    for p, *_ in layers:
         cmd += ["-loop", "1", "-t", f"{clip_len:.2f}", "-i", p]
     fc = [f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,trim=0:{clip_len:.2f},setpts=PTS-STARTPTS[v0]"]
     prev = "v0"
-    for k, (_, s, e) in enumerate(layers, start=1):
-        fi, fo = 0.25, 0.25
-        # Checklist steps hand over to the next step without fading the shared rows.
-        fc.append(f"[{k}:v]format=rgba,fade=t=in:st={s:.2f}:d={fi}:alpha=1,fade=t=out:st={max(s, e - fo):.2f}:d={fo}:alpha=1[l{k}]")
-        fc.append(f"[{prev}][l{k}]overlay=0:0:enable='between(t,{s:.2f},{e:.2f})'[v{k}]")
+    for k, (_, s, e, fin, fout) in enumerate(layers, start=1):
+        fades = []
+        if fin:
+            fades.append(f"fade=t=in:st={s:.2f}:d=0.25:alpha=1")
+        if fout:
+            fades.append(f"fade=t=out:st={max(s, e - 0.25):.2f}:d=0.25:alpha=1")
+        fc.append(f"[{k}:v]" + ",".join(["format=rgba"] + fades) + f"[l{k}]")
+        fc.append(f"[{prev}][l{k}]overlay=0:0:enable='between(t,{s:.3f},{e:.3f})'[v{k}]")
         prev = f"v{k}"
     audio = has_audio(raw)
     if not audio:  # silent clip: add a silent track so concat and the platforms are happy
@@ -247,14 +261,13 @@ def main(spec_path, raw, out):
     cover_at = float(spec.get("cover_at", 1.2))
     cover = os.path.join(out, "cover.jpg")
     run(["ffmpeg", "-v", "error", "-y", "-ss", f"{cover_at}", "-i", reel, "-frames:v", "1", "-q:v", "3", cover])
-    # Poster: the cover frame centred on a 4:5 canvas, end-card strip at the bottom.
+    # Poster (4:5): the top of the cover frame, where the hook text sits, with a brand strip at the bottom.
     cov = Image.open(cover).convert("RGB")
-    poster = Image.new("RGB", (1080, 1350), BG[:3])
-    scale = 1150 / H
-    cov_s = cov.resize((int(W * scale), 1150))
-    poster.paste(cov_s, ((1080 - cov_s.width) // 2, 0))
+    crop_h = int(W * 5 / 4)
+    poster = cov.crop((0, 40, W, 40 + crop_h)).resize((1080, 1350)).convert("RGBA")
+    poster.alpha_composite(strip_layer())
+    poster = poster.convert("RGB")
     d = ImageDraw.Draw(poster)
-    d.rectangle([0, 1150, 1080, 1350], fill=BG[:3])
     logo(d, 110, 1250, 40)
     d.text((175, 1205), "VoxReception", font=serif(52), fill=WHITE)
     d.text((175, 1280), f"{DEMO_LINE}  ·  {SITE}", font=sans(26), fill=LIME)
