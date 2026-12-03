@@ -21,7 +21,8 @@ spec.json (the "edit" object of a video in video/videos.json):
     {"start": 9, "end": 11, "type": "title", "title": "Paid.", "subtitle": "Payment link sent.", "y": 0.18}
   ],
   "end_card": {"tagline": "Sells while you sleep.", "seconds": 3},
-  "cover_at": 1.2
+  "cover_at": 1.2,
+  "blur": [{"start": 9.3, "end": 11.3, "x": 0, "y": 1000, "w": 90, "h": 280}]   # optional
 }
 Title "y" is the vertical position of the title as a share of the height (default 0.17).
 Keep titles under ~18 characters and subtitles under ~32 so they fit on one line.
@@ -223,6 +224,12 @@ def main(spec_path, raw, out):
         cmd += ["-loop", "1", "-t", f"{clip_len:.2f}", "-i", p]
     fc = [f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},setsar=1,trim=0:{clip_len:.2f},setpts=PTS-STARTPTS[v0]"]
     prev = "v0"
+    # Blur boxes hide stray brand logos or garbled text the model drew: {"start","end","x","y","w","h"} in 720x1280 pixels.
+    for j, b in enumerate(spec.get("blur", [])):
+        fc.append(f"[{prev}]split[bb{j}][bs{j}]")
+        fc.append(f"[bs{j}]crop={b['w']}:{b['h']}:{b['x']}:{b['y']},boxblur=18:3[bk{j}]")
+        fc.append(f"[bb{j}][bk{j}]overlay={b['x']}:{b['y']}:enable='between(t,{b['start']},{b['end']})'[bv{j}]")
+        prev = f"bv{j}"
     for k, (_, s, e, fin, fout) in enumerate(layers, start=1):
         fades = []
         if fin:

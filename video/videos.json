@@ -1,0 +1,57 @@
+{
+  "settings": {
+    "approval": "auto",
+    "note": "auto = each weekly run makes and posts the video. preview = it makes the video and waits for Vikas's OK before posting."
+  },
+  "budget": {
+    "model": "seedance_2_0_mini",
+    "resolution": "720p",
+    "clip_seconds": 12,
+    "max_credits_per_video": 20,
+    "max_renders_per_week": 2,
+    "stop_below_balance": 60,
+    "note": "Vikas asked for credits to be spent carefully and for the cheaper model by default (2026-11-24). Seedance 2.0 Mini costs about 12 credits for a 12 s 9:16 clip; Seedance 2.5 costs about 84 for the same clip. Only change the model if Vikas says so."
+  },
+  "videos": [
+    {
+      "id": "v02",
+      "topic": "Vox picks up (vintage office)",
+      "pillar": "product",
+      "hook_type": "scene",
+      "source": "hand",
+      "script": "/mnt/project-files/marketing/social/video/v02-vox-agent-office.md",
+      "model": "seedance_2_5",
+      "credits": 98,
+      "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/524850aa-1700-488f-a482-1736b2667678.mp4",
+      "publishedAt": "2026-11-24T13:57:00Z",
+      "instagramMediaId": "18115338506150166",
+      "facebookPostId": "1466103719920801_122107887303551175",
+      "linkedinPostId": "urn:li:share:7530993241643597824",
+      "formats": {
+        "instagram": "reel",
+        "facebook": "reel",
+        "linkedin": "image"
+      }
+    },
+    {
+      "id": "v03",
+      "topic": "3 a.m. order: sells while you sleep",
+      "pillar": "product",
+      "hook_type": "scene",
+      "source": "hand",
+      "script": "/mnt/project-files/marketing/social/video/v03-3am-order.md",
+      "model": "seedance_2_5",
+      "credits": 98,
+      "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/96375fc7-a951-4757-83e9-c9502d668338.mp4",
+      "publishedAt": "2026-11-29T13:40:00Z",
+      "instagramMediaId": "18102576464395850",
+      "facebookPostId": "1466103719920801_122110970679551175",
+      "linkedinPostId": "urn:li:share:7532800764688183296",
+      "formats": {
+        "instagram": "reel",
+        "facebook": "reel",
+        "linkedin": "image"
+      }
+    }
+  ]
+}
