@@ -2,7 +2,7 @@
 // Turns raw post metrics (insights/metrics.json, pulled from Windsor.ai by the daily task)
 // into a performance report the planner uses to choose and shape the next posts.
 //
-// Usage: node analyze.js [posts.json] [published.json] [insights/metrics.json] [outDir]
+// Usage: node analyze.js [posts.json] [published.json] [insights/metrics.json] [outDir] [video/videos.json]
 // Writes: <outDir>/report.json and <outDir>/report.md
 //
 // No network calls and no secrets: the daily task fetches the metrics, this script only scores them.
@@ -10,7 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const [postsPath = 'posts.json', publishedPath = 'published.json', metricsPath = 'insights/metrics.json', outDir = 'insights'] = process.argv.slice(2);
+const [postsPath = 'posts.json', publishedPath = 'published.json', metricsPath = 'insights/metrics.json', outDir = 'insights', videosPath = 'video/videos.json'] = process.argv.slice(2);
 
 const MATURE_HOURS = 48;        // posts younger than this are reported but not scored
 const MIN_GROUP = 3;            // posts a group needs before its lift counts as a signal
@@ -20,7 +20,11 @@ const SCORE_CAP = 5;            // one viral outlier shouldn't drown out every o
 
 const readJson = (p, fallback) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return fallback; } };
 const postsDoc = readJson(postsPath, { posts: [] });
-const published = readJson(publishedPath, []);
+const daily = readJson(publishedPath, []);
+// Weekly and hand-made videos (video/videos.json) are scored alongside the daily posts, with source "video".
+const videos = (readJson(videosPath, { videos: [] }).videos || []).filter((v) => v.publishedAt);
+const videoIds = new Set(videos.map((v) => v.id));
+const published = [...daily, ...videos];
 const metrics = readJson(metricsPath, null);
 if (!metrics) { console.error(`No metrics at ${metricsPath}. Fetch them first (see RUNBOOK.md step 2).`); process.exit(1); }
 
@@ -66,6 +70,7 @@ const platforms = {
 const idKey = { instagram: 'instagramMediaId', facebook: 'facebookPostId', linkedin: 'linkedinPostId' };
 const normId = (platform, id) => (platform === 'linkedin' ? String(id || '').replace(/^urn:li:(share|ugcPost):/, '') : String(id || ''));
 const postById = Object.fromEntries((postsDoc.posts || []).map((p) => [p.id, p]));
+for (const v of videos) postById[v.id] = { id: v.id, topic: v.topic, pillar: v.pillar, plan: { hook_type: v.hook_type }, caption: v.caption, hashtags: v.hashtags, video: true };
 const owner = {}; // platform -> platformId -> post id
 const publishedAtById = Object.fromEntries(published.map((e) => [e.id, e.publishedAt]));
 for (const pl of Object.keys(idKey)) owner[pl] = {};
@@ -112,18 +117,18 @@ for (const [pl, list] of Object.entries(platforms)) {
       platform: pl,
       ...r,
       postId,
-      source: postId ? 'autopilot' : 'other (posted outside the queue)',
+      source: !postId ? 'other (posted outside the queue)' : videoIds.has(postId) ? 'video' : 'autopilot',
       mature: isMature,
       // 1.0 = a typical post on this platform. Reach and engagement count equally.
       score: isMature ? round(0.5 * (r.reach / medReach) + 0.5 * (r.engagement / medEng)) : null,
       features: {
         format: `${pl}:${r.format}`,
-        source: postId ? 'autopilot' : 'other',
+        source: !postId ? 'other' : videoIds.has(postId) ? 'video' : 'autopilot',
         pillar: post?.pillar || null,
         hook: post ? hookType(post) : null,
-        slides: post ? `${post.slides.length} slides` : null,
-        hashtags: post ? `${(post.hashtags || []).length} hashtags` : null,
-        caption: post ? captionBucket(post.caption) : null,
+        slides: post?.slides ? `${post.slides.length} slides` : null,
+        hashtags: post?.hashtags ? `${post.hashtags.length} hashtags` : null,
+        caption: post?.caption ? captionBucket(post.caption) : null,
         daypart: daypart(when),
         weekday: weekday(when),
       },
@@ -162,6 +167,7 @@ const leaderboard = Object.values(byPost).map((p) => ({ ...p, score: round(mean(
 const publishedIds = new Set(published.map((p) => p.id));
 const coverage = {};
 for (const p of postsDoc.posts || []) if (publishedIds.has(p.id)) coverage[p.pillar] = (coverage[p.pillar] || 0) + 1;
+const videoCoverage = videos.map((v) => ({ id: v.id, topic: v.topic, pillar: v.pillar, hook: v.hook_type, publishedAt: v.publishedAt }));
 
 const totalMature = scored.length;
 const typicalReach = median(Object.values(baselines).filter((b) => b.maturePosts).map((b) => b.medianReach));
@@ -180,6 +186,7 @@ const report = {
   leaderboard,
   features,
   coverage,
+  videoCoverage,
   immature: rows.filter((r) => !r.mature).map((r) => ({ platform: r.platform, postId: r.postId, platformId: r.platformId, ageHours: round(ageHours(r.publishedAt), 1) })),
 };
 
@@ -197,6 +204,7 @@ for (const f of featureNames) {
   md.push(`**${f}**: ` + features[f].map((g) => `${g.value} ${g.avgScore} (n=${g.posts}, ${g.strength})`).join(' · '), '');
 }
 md.push('## Pillars published so far', '', Object.entries(coverage).map(([k, v]) => `${k}: ${v}`).join(' · ') || 'none', '');
+md.push('## Videos published so far', '', videoCoverage.map((v) => `${v.id} "${v.topic}" (${v.pillar}, ${v.hook} hook, ${String(v.publishedAt).slice(0, 10)})`).join(' · ') || 'none', '');
 if (report.immature.length) md.push(`_Not scored yet (under ${MATURE_HOURS}h old): ${report.immature.map((r) => `${r.postId || r.platformId} on ${r.platform}`).join(', ')}._`, '');
 
 fs.mkdirSync(outDir, { recursive: true });
