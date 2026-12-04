@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-04: d16 "Your website can answer out loud"
+- Data: early (tiny audiences), 29 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 8 / eng 0.
+- Last hypothesis (d15): too early (under 48h). First read: IG Reel reach 6 vs a typical 1 (on track for the 1.5 target), FB video reach 0 (below 1.2), LI reach 8 (at the score to beat). d11 (47.9h, just short of scoring): IG Reel reach 2, FB reach 7, LI reach 3.
+- What's working: product pillar 2.32 (positive signal, n=9); scene hooks 1.54 (positive signal, n=15); videos 3.01 vs autopilot 0.68 (positive signal, n=6). Both daily Reels so far (d11, d15) out-reached every daily carousel on Instagram.
+- What's not: Instagram carousels 0.5 (negative signal, n=8); statement hooks 0.79 (negative signal, n=12); demo, pain_point and use_case pillars 0.56-0.75 (negative signals); 5 slides and 5 hashtags still negative. Facebook daily videos keep reaching 0-2 accounts.
+- Today's choice: d16, role exploit, formats IG reel / FB video / LI image, scene hook, because it is the queued post that stacks both positive signals (product + scene) with 4 slides, 4 hashtags and the Reel format. Target IG 1.5, FB 1.2, LI 1.2. Facebook's flat video reach is a candidate for the next test post (multi_photo instead of video).
+- Queue changes: moved d16 to the front and re-dated d09-d14 in sequence; added d17 "Every caller's details, written down for you" (product, scene hook, 4 slides, 4 hashtags, IG Reel) to keep the 7-post buffer. No existing posts rewritten.
+
 ## 2026-12-03: d15 "When Vox hands a call to your team"
 - Data: early (tiny audiences), 29 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 8 / eng 4.
 - Last hypothesis (d11): too early (under 48h). First read: IG Reel reach 2 vs 1 for every carousel, FB reach 6 vs a typical 1, LI reach 3 (below the 8 to beat).
