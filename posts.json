@@ -452,8 +452,59 @@
       "date": "2026-12-05"
     },
     {
+      "id": "d17",
+      "pillar": "product",
+      "topic": "Every caller's details, written down for you",
+      "slides": [
+        {
+          "kicker": "MONDAY 12:31 PM",
+          "headline": "Lunch rush. The phone rings again.",
+          "body": "Nobody can grab it. Vox picks up, and nothing the caller says gets lost."
+        },
+        {
+          "kicker": "WHAT VOX ASKS",
+          "headline": "Name, number, and what they need.",
+          "body": "Vox takes the caller's details and the reason for the call, in a normal conversation."
+        },
+        {
+          "kicker": "WHAT YOU GET",
+          "headline": "Details ready for your team.",
+          "body": "Call back with the facts in hand. Or let Vox book the appointment on the spot."
+        },
+        {
+          "kicker": "HEAR IT FIRST",
+          "headline": "Hear Vox take a message.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
+        }
+      ],
+      "caption": "Monday, 12:31 PM. The lunch rush is on, your hands are full, and the phone rings again.\n\nVoxReception picks up. In a normal conversation it takes the caller's name, number and what they need, so nothing gets lost on a sticky note. If they want an appointment, it books it right there. If the call needs a person, it forwards or warm-transfers it to your team.\n\nYou get back to the rush. The details are waiting when you're ready.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#customerservice",
+        "#virtualreceptionist"
+      ],
+      "plan": {
+        "hook_type": "scene",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "multi_photo",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "Instagram Reels (2.25, n=4) and product + scene hooks (2.23 n=15, 1.71 n=18) stay positive, but daily Facebook videos reached 0-7 accounts (d15 1, d16 0), so test one variable: Facebook as a multi-photo post instead of video.",
+        "target": {
+          "instagram_score": 1.5,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-05"
+      },
+      "date": "2026-12-06"
+    },
+    {
       "id": "d09",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "pillar": "education",
       "topic": "Myth vs fact: AI receptionists",
       "slides": [
@@ -493,7 +544,7 @@
     },
     {
       "id": "d10",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "pillar": "use_case",
       "topic": "Law offices: after-hours new-client calls",
       "slides": [
@@ -533,7 +584,7 @@
     },
     {
       "id": "d12",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "pillar": "education",
       "topic": "Should an AI tell callers it's an AI? Our answer",
       "slides": [
@@ -573,7 +624,7 @@
     },
     {
       "id": "d13",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "pillar": "product",
       "topic": "Simple pricing: what $350 a month covers",
       "slides": [
@@ -613,7 +664,7 @@
     },
     {
       "id": "d14",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "pillar": "demo",
       "topic": "Weekend coverage without weekend staff",
       "slides": [
@@ -652,37 +703,37 @@
       ]
     },
     {
-      "id": "d17",
+      "id": "d18",
       "pillar": "product",
-      "topic": "Every caller's details, written down for you",
+      "topic": "The questions you answer all day, handled",
       "slides": [
         {
-          "kicker": "MONDAY 12:31 PM",
-          "headline": "Lunch rush. The phone rings again.",
-          "body": "Nobody can grab it. Vox picks up, and nothing the caller says gets lost."
+          "kicker": "FRIDAY 4:58 PM",
+          "headline": "“Are you open tomorrow?” Again.",
+          "body": "The same few questions, all day long. Vox picks up and answers them, so you don't have to."
         },
         {
-          "kicker": "WHAT VOX ASKS",
-          "headline": "Name, number, and what they need.",
-          "body": "Vox takes the caller's details and the reason for the call, in a normal conversation."
+          "kicker": "WHAT VOX ANSWERS",
+          "headline": "Hours, prices, parking, walk-ins.",
+          "body": "Your common questions, answered in a normal conversation on the phone, chat or WhatsApp."
         },
         {
-          "kicker": "WHAT YOU GET",
-          "headline": "Details ready for your team.",
-          "body": "Call back with the facts in hand. Or let Vox book the appointment on the spot."
+          "kicker": "WHEN IT'S MORE",
+          "headline": "Ready to book? Vox books it.",
+          "body": "Need a person? Vox forwards or warm-transfers the call to your team."
         },
         {
-          "kicker": "HEAR IT FIRST",
-          "headline": "Hear Vox take a message.",
+          "kicker": "ASK IT YOURSELF",
+          "headline": "Ask Vox a question.",
           "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "Monday, 12:31 PM. The lunch rush is on, your hands are full, and the phone rings again.\n\nVoxReception picks up. In a normal conversation it takes the caller's name, number and what they need, so nothing gets lost on a sticky note. If they want an appointment, it books it right there. If the call needs a person, it forwards or warm-transfers it to your team.\n\nYou get back to the rush. The details are waiting when you're ready.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "Friday, 4:58 PM. The phone rings. \"Are you open tomorrow?\" You've answered that one all day.\n\nVoxReception picks up and answers the questions your callers ask most: your hours, your prices, where to park, whether you take walk-ins. It does it in a normal conversation, on the phone, web chat or WhatsApp.\n\nIf the caller is ready to book, it books the appointment right there. If the question needs a person, it forwards or warm-transfers the call to your team.\n\nYou stop repeating yourself, and your callers still get an answer.\n\nCall our AI receptionist now: +1 (859) 724-5646",
       "hashtags": [
         "#AIreceptionist",
         "#smallbusiness",
         "#customerservice",
-        "#virtualreceptionist"
+        "#FAQ"
       ],
       "plan": {
         "hook_type": "scene",
@@ -692,15 +743,15 @@
           "linkedin": "image"
         },
         "role": "exploit",
-        "hypothesis": "Product pillar (2.32, n=9) and scene hooks (1.54, n=15) remain the only positive content signals, and Instagram carousels stay negative (0.5, n=8), so a product post with a scene hook as a Reel should beat the typical post.",
+        "hypothesis": "Product pillar (2.23, n=15), scene hooks (1.71, n=18), Instagram Reels (2.25, n=4) and long captions (1.73, n=3) are the positive signals, so a product post with a scene hook, a caption over 80 words and a Reel should beat the typical post.",
         "target": {
           "instagram_score": 1.5,
           "facebook_score": 1.2,
           "linkedin_score": 1.2
         },
-        "planned_at": "2026-12-04"
+        "planned_at": "2026-12-05"
       },
-      "date": "2026-12-11"
+      "date": "2026-12-12"
     }
   ],
   "week2_topics": []

@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-05: d17 "Every caller's details, written down for you"
+- Data: early (tiny audiences), 36 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 8 / eng 3.
+- Last hypothesis (d16): too early (under 48h); first read IG Reel reach 4, FB reach 0, LI reach 3. d15 also just under 48h (IG reach 6, FB 1, LI 8). d11 now scored 1.73 overall: IG 1.5 vs target 1.5 (held), FB 3.5 vs 1.0 (held), LI 0.19 vs 1.2 (didn't hold).
+- What's working: Instagram Reels 2.25 (positive signal, n=4) vs carousels 0.5 (negative, n=8); product pillar 2.23 (positive, n=15); scene hooks 1.71 (positive, n=18); long captions over 80 words 1.73 (positive, n=3, all hand-posted videos, so light).
+- What's not: daily Facebook videos keep reaching almost nobody (d15 1, d16 0; only d11 got 7); statement hooks 1.06 (negative, n=15); demo, pain_point, use_case pillars 0.61-0.84 (negative); 5 slides and 5 hashtags negative. LinkedIn reach on the last three daily images (3, 8, 3) is below the 8 to beat.
+- Today's choice: d17, role test, formats IG reel / FB multi_photo / LI image, scene hook. It keeps every positive signal (product, scene, Reel, 4 slides, 4 hashtags, 87-word caption) and changes one variable: Facebook as a multi-photo post instead of video, since three exploit posts in a row left Facebook video flat. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d17 to the front with a new test plan and re-dated d09-d14 in sequence; added d18 "The questions you answer all day, handled" (product, scene hook, 4 slides, 4 hashtags, 99-word caption, IG Reel) to keep the 7-post buffer. No existing slides rewritten.
+
 ## 2026-12-04: d16 "Your website can answer out loud"
 - Data: early (tiny audiences), 29 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 8 / eng 0.
 - Last hypothesis (d15): too early (under 48h). First read: IG Reel reach 6 vs a typical 1 (on track for the 1.5 target), FB video reach 0 (below 1.2), LI reach 8 (at the score to beat). d11 (47.9h, just short of scoring): IG Reel reach 2, FB reach 7, LI reach 3.
