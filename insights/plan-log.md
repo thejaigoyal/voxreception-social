@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-06: d18 "The questions you answer all day, handled"
+- Data: early (tiny audiences), 38 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 7 / eng 0.
+- Last hypothesis (d17, FB multi_photo test): too early (under 48h). First read: IG Reel reach 8, FB album reach 0 (Facebook data cached 24h, so likely not final), LI image reach 47, the best LinkedIn reach of any post so far. d15 now scored 1.33: IG 3 vs target 1.5 (held), FB 0.5 vs 1.2 (didn't hold), LI 0.5 vs 1.2 (didn't hold). d16 first read: IG 4, FB 0, LI 3.
+- What's working: Instagram Reels 2.4 (positive signal, n=5) vs carousels 0.5 (negative, n=8); product pillar 2.29 (positive, n=18); long captions over 80 words 1.73 (positive, n=3). Scene hooks 1.83 have slipped to "no clear effect" (n=21) but still lead statement hooks 1.33.
+- What's not: daily Facebook posts still reach 0-1 accounts whatever the format so far; demo, pain_point, use_case pillars negative (0.75-1.17); 5 slides and 5 hashtags negative; short captions negative (0.94, n=11).
+- Today's choice: d18, role exploit, formats IG reel / FB video / LI image, scene hook, because it is the queued post that stacks every positive signal (product, Reel, 99-word caption, 4 slides, 4 hashtags). Facebook stays on video until the d17 multi-photo test matures. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d18 to the front and re-dated d09-d14 in sequence; added d19 "Rescheduling handled in one call" (product, scene hook, 4 slides, 4 hashtags, 96-word caption, IG Reel) to keep the 7-post buffer. No existing slides rewritten.
+
 ## 2026-12-05: d17 "Every caller's details, written down for you"
 - Data: early (tiny audiences), 36 scored platform posts. Score to beat: IG reach 1 / eng 0, FB reach 1 / eng 0, LI reach 8 / eng 3.
 - Last hypothesis (d16): too early (under 48h); first read IG Reel reach 4, FB reach 0, LI reach 3. d15 also just under 48h (IG reach 6, FB 1, LI 8). d11 now scored 1.73 overall: IG 1.5 vs target 1.5 (held), FB 3.5 vs 1.0 (held), LI 0.19 vs 1.2 (didn't hold).

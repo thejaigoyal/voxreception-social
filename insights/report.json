@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T12:49:35.115Z",
-  "metricsFetchedAt": "2026-12-05T12:49:00Z",
+  "generatedAt": "2026-12-06T12:49:34.413Z",
+  "metricsFetchedAt": "2026-12-06T12:50:00Z",
   "dataQuality": "early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule",
   "method": {
     "score": "1.0 = typical post on that platform. 0.5 x (reach / platform median reach) + 0.5 x (weighted engagement / platform median engagement). Posts under 48h old are not scored. Scores are capped at 5 when comparing groups.",
@@ -13,7 +13,7 @@
   },
   "baselines": {
     "instagram": {
-      "maturePosts": 12,
+      "maturePosts": 13,
       "medianReach": 1,
       "medianEngagement": 0,
       "toBeat": {
@@ -23,7 +23,7 @@
       }
     },
     "facebook": {
-      "maturePosts": 12,
+      "maturePosts": 13,
       "medianReach": 1,
       "medianEngagement": 0,
       "toBeat": {
@@ -33,12 +33,12 @@
       }
     },
     "linkedin": {
-      "maturePosts": 12,
+      "maturePosts": 13,
       "medianReach": 8,
-      "medianEngagement": 2,
+      "medianEngagement": 1,
       "toBeat": {
-        "reach": 8,
-        "engagement": 3,
+        "reach": 7,
+        "engagement": 0,
         "basedOnLast": 7
       }
     }
@@ -63,13 +63,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.94,
+          "score": 1.19,
           "reach": 11,
           "engagement": 1,
           "format": "image"
         }
       },
-      "score": 18.15
+      "score": 18.23
     },
     {
       "key": "w01",
@@ -90,13 +90,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.13,
+          "score": 1.88,
           "reach": 6,
           "engagement": 3,
           "format": "video"
         }
       },
-      "score": 3.88
+      "score": 4.13
     },
     {
       "key": "v03",
@@ -117,13 +117,40 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 2.13,
+          "score": 3.63,
           "reach": 10,
           "engagement": 6,
           "format": "image"
         }
       },
-      "score": 3.54
+      "score": 4.04
+    },
+    {
+      "key": "d01",
+      "postId": "d01",
+      "topic": "Meet the receptionist that always picks up",
+      "pillar": "demo",
+      "platforms": {
+        "instagram": {
+          "score": 0.5,
+          "reach": 1,
+          "engagement": 0,
+          "format": "carousel"
+        },
+        "facebook": {
+          "score": 0,
+          "reach": 0,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 5.19,
+          "reach": 19,
+          "engagement": 8,
+          "format": "image"
+        }
+      },
+      "score": 1.9
     },
     {
       "key": "d11",
@@ -153,33 +180,6 @@
       "score": 1.73
     },
     {
-      "key": "d01",
-      "postId": "d01",
-      "topic": "Meet the receptionist that always picks up",
-      "pillar": "demo",
-      "platforms": {
-        "instagram": {
-          "score": 0.5,
-          "reach": 1,
-          "engagement": 0,
-          "format": "carousel"
-        },
-        "facebook": {
-          "score": 0,
-          "reach": 0,
-          "engagement": 0,
-          "format": "video"
-        },
-        "linkedin": {
-          "score": 3.19,
-          "reach": 19,
-          "engagement": 8,
-          "format": "image"
-        }
-      },
-      "score": 1.23
-    },
-    {
       "key": "d06",
       "postId": "d06",
       "topic": "It doesn't just answer. It calls.",
@@ -198,13 +198,40 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 2.13,
+          "score": 3.38,
           "reach": 14,
           "engagement": 5,
           "format": "image"
         }
       },
-      "score": 1.04
+      "score": 1.46
+    },
+    {
+      "key": "d15",
+      "postId": "d15",
+      "topic": "When Vox hands a call to your team",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 3,
+          "reach": 6,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 0.5,
+          "reach": 1,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.5,
+          "reach": 8,
+          "engagement": 0,
+          "format": "image"
+        }
+      },
+      "score": 1.33
     },
     {
       "key": "d07",
@@ -225,13 +252,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 2.06,
+          "score": 3.31,
           "reach": 13,
           "engagement": 5,
           "format": "image"
         }
       },
-      "score": 0.85
+      "score": 1.27
     },
     {
       "key": "d02",
@@ -252,13 +279,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.5,
+          "score": 2.5,
           "reach": 8,
           "engagement": 4,
           "format": "image"
         }
       },
-      "score": 0.83
+      "score": 1.17
     },
     {
       "key": "d04",
@@ -367,37 +394,37 @@
     "format": [
       {
         "value": "instagram:reel",
-        "posts": 4,
-        "avgScore": 2.25,
-        "lift": 1.65,
+        "posts": 5,
+        "avgScore": 2.4,
+        "lift": 1.54,
         "strength": "positive signal"
       },
       {
-        "value": "facebook:video",
-        "posts": 12,
-        "avgScore": 1.67,
-        "lift": 1.23,
-        "strength": "no clear effect"
-      },
-      {
         "value": "linkedin:image",
-        "posts": 10,
-        "avgScore": 1.35,
-        "lift": 0.99,
+        "posts": 11,
+        "avgScore": 1.91,
+        "lift": 1.22,
         "strength": "no clear effect"
       },
       {
         "value": "linkedin:video",
         "posts": 1,
-        "avgScore": 1.13,
-        "lift": 0.83,
+        "avgScore": 1.88,
+        "lift": 1.2,
         "strength": "too few posts"
+      },
+      {
+        "value": "facebook:video",
+        "posts": 13,
+        "avgScore": 1.58,
+        "lift": 1.01,
+        "strength": "no clear effect"
       },
       {
         "value": "instagram:carousel",
         "posts": 8,
         "avgScore": 0.5,
-        "lift": 0.37,
+        "lift": 0.32,
         "strength": "negative signal"
       }
     ],
@@ -405,107 +432,107 @@
       {
         "value": "video",
         "posts": 9,
-        "avgScore": 2.8,
-        "lift": 2.06,
+        "avgScore": 3.08,
+        "lift": 1.97,
         "strength": "positive signal"
       },
       {
         "value": "autopilot",
-        "posts": 26,
-        "avgScore": 0.86,
-        "lift": 0.63,
+        "posts": 29,
+        "avgScore": 1.09,
+        "lift": 0.7,
         "strength": "negative signal"
       }
     ],
     "pillar": [
       {
         "value": "product",
-        "posts": 15,
-        "avgScore": 2.23,
-        "lift": 1.64,
+        "posts": 18,
+        "avgScore": 2.29,
+        "lift": 1.47,
         "strength": "positive signal"
-      },
-      {
-        "value": "demo",
-        "posts": 6,
-        "avgScore": 0.84,
-        "lift": 0.62,
-        "strength": "negative signal"
       },
       {
         "value": "pain_point",
         "posts": 3,
-        "avgScore": 0.83,
-        "lift": 0.61,
+        "avgScore": 1.17,
+        "lift": 0.75,
+        "strength": "negative signal"
+      },
+      {
+        "value": "demo",
+        "posts": 6,
+        "avgScore": 1.15,
+        "lift": 0.73,
         "strength": "negative signal"
       },
       {
         "value": "use_case",
         "posts": 9,
-        "avgScore": 0.61,
-        "lift": 0.45,
+        "avgScore": 0.75,
+        "lift": 0.48,
         "strength": "negative signal"
       },
       {
         "value": "education",
         "posts": 2,
         "avgScore": 0.5,
-        "lift": 0.37,
+        "lift": 0.32,
         "strength": "too few posts"
       }
     ],
     "hook": [
       {
         "value": "scene",
-        "posts": 18,
-        "avgScore": 1.71,
-        "lift": 1.25,
-        "strength": "positive signal"
+        "posts": 21,
+        "avgScore": 1.83,
+        "lift": 1.17,
+        "strength": "no clear effect"
       },
       {
         "value": "statement",
         "posts": 15,
-        "avgScore": 1.06,
-        "lift": 0.78,
-        "strength": "negative signal"
+        "avgScore": 1.33,
+        "lift": 0.85,
+        "strength": "no clear effect"
       },
       {
         "value": "number",
         "posts": 2,
         "avgScore": 0.5,
-        "lift": 0.37,
+        "lift": 0.32,
         "strength": "too few posts"
       }
     ],
     "slides": [
       {
         "value": "4 slides",
-        "posts": 21,
-        "avgScore": 0.95,
-        "lift": 1.11,
+        "posts": 24,
+        "avgScore": 1.22,
+        "lift": 1.12,
         "strength": "no clear effect"
       },
       {
         "value": "5 slides",
         "posts": 5,
         "avgScore": 0.48,
-        "lift": 0.55,
+        "lift": 0.44,
         "strength": "negative signal"
       }
     ],
     "hashtags": [
       {
         "value": "4 hashtags",
-        "posts": 23,
-        "avgScore": 1.11,
-        "lift": 1.11,
+        "posts": 26,
+        "avgScore": 1.32,
+        "lift": 1.08,
         "strength": "no clear effect"
       },
       {
         "value": "5 hashtags",
         "posts": 6,
-        "avgScore": 0.58,
-        "lift": 0.58,
+        "avgScore": 0.79,
+        "lift": 0.65,
         "strength": "negative signal"
       }
     ],
@@ -514,21 +541,21 @@
         "value": "long (>80 words)",
         "posts": 3,
         "avgScore": 1.73,
-        "lift": 1.73,
+        "lift": 1.42,
         "strength": "positive signal"
       },
       {
         "value": "medium (50-80 words)",
-        "posts": 15,
-        "avgScore": 1.05,
-        "lift": 1.05,
+        "posts": 18,
+        "avgScore": 1.31,
+        "lift": 1.07,
         "strength": "no clear effect"
       },
       {
         "value": "short (<50 words)",
         "posts": 11,
-        "avgScore": 0.73,
-        "lift": 0.73,
+        "avgScore": 0.94,
+        "lift": 0.77,
         "strength": "negative signal"
       }
     ],
@@ -536,15 +563,15 @@
       {
         "value": "06-12 UTC",
         "posts": 3,
-        "avgScore": 2.21,
-        "lift": 1.63,
+        "avgScore": 2.46,
+        "lift": 1.57,
         "strength": "positive signal"
       },
       {
         "value": "12-18 UTC",
-        "posts": 32,
-        "avgScore": 1.28,
-        "lift": 0.94,
+        "posts": 35,
+        "avgScore": 1.49,
+        "lift": 0.95,
         "strength": "no clear effect"
       }
     ],
@@ -552,50 +579,50 @@
       {
         "value": "Sun",
         "posts": 6,
-        "avgScore": 2.29,
-        "lift": 1.69,
+        "avgScore": 2.75,
+        "lift": 1.76,
         "strength": "positive signal"
-      },
-      {
-        "value": "Thu",
-        "posts": 5,
-        "avgScore": 1.53,
-        "lift": 1.12,
-        "strength": "no clear effect"
       },
       {
         "value": "Tue",
         "posts": 9,
-        "avgScore": 1.4,
-        "lift": 1.03,
+        "avgScore": 1.63,
+        "lift": 1.04,
+        "strength": "no clear effect"
+      },
+      {
+        "value": "Thu",
+        "posts": 8,
+        "avgScore": 1.55,
+        "lift": 0.99,
         "strength": "no clear effect"
       },
       {
         "value": "Wed",
         "posts": 6,
-        "avgScore": 1.28,
-        "lift": 0.94,
+        "avgScore": 1.45,
+        "lift": 0.93,
         "strength": "no clear effect"
       },
       {
         "value": "Mon",
         "posts": 3,
-        "avgScore": 0.85,
-        "lift": 0.63,
-        "strength": "negative signal"
+        "avgScore": 1.27,
+        "lift": 0.81,
+        "strength": "no clear effect"
       },
       {
         "value": "Fri",
         "posts": 3,
         "avgScore": 0.67,
-        "lift": 0.49,
+        "lift": 0.43,
         "strength": "negative signal"
       },
       {
         "value": "Sat",
         "posts": 3,
         "avgScore": 0.46,
-        "lift": 0.34,
+        "lift": 0.29,
         "strength": "negative signal"
       }
     ]
@@ -605,7 +632,7 @@
     "pain_point": 1,
     "education": 1,
     "use_case": 3,
-    "product": 4
+    "product": 5
   },
   "videoCoverage": [
     {
@@ -633,38 +660,38 @@
   "immature": [
     {
       "platform": "instagram",
-      "postId": "d15",
-      "platformId": "17950207494362793",
-      "ageHours": 47.9
+      "postId": "d16",
+      "platformId": "18142131121799251",
+      "ageHours": 48
     },
     {
       "platform": "instagram",
-      "postId": "d16",
-      "platformId": "18142131121799251",
+      "postId": "d17",
+      "platformId": "17954498283352856",
       "ageHours": 24
-    },
-    {
-      "platform": "facebook",
-      "postId": "d15",
-      "platformId": "1466103719920801_122113034253551175",
-      "ageHours": 47.9
     },
     {
       "platform": "facebook",
       "postId": "d16",
       "platformId": "1466103719920801_122113408701551175",
-      "ageHours": 24
+      "ageHours": 48
     },
     {
-      "platform": "linkedin",
-      "postId": "d15",
-      "platformId": "7534238354784104449",
-      "ageHours": 60.8
+      "platform": "facebook",
+      "postId": "d17",
+      "platformId": "1466103719920801_122113796973551175",
+      "ageHours": 24
     },
     {
       "platform": "linkedin",
       "postId": "d16",
       "platformId": "7534600462637879296",
+      "ageHours": 60.8
+    },
+    {
+      "platform": "linkedin",
+      "postId": "d17",
+      "platformId": "7534962754559033344",
       "ageHours": 36.8
     }
   ]
