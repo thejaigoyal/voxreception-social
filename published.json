@@ -107,5 +107,17 @@
       "facebook": "multi_photo",
       "linkedin": "image"
     }
+  },
+  {
+    "id": "d18",
+    "publishedAt": "2026-12-06T12:52:00Z",
+    "instagramMediaId": "17920478106537986",
+    "facebookPostId": "1466103719920801_122114143437551175",
+    "linkedinPostId": "urn:li:share:7535325196354953217",
+    "formats": {
+      "instagram": "reel",
+      "facebook": "video",
+      "linkedin": "image"
+    }
   }
 ]
