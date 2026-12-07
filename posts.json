@@ -554,6 +554,57 @@
       "date": "2026-12-07"
     },
     {
+      "id": "d19",
+      "pillar": "product",
+      "topic": "Rescheduling handled in one call",
+      "slides": [
+        {
+          "kicker": "MONDAY 8:05 AM",
+          "headline": "“Can I move my Thursday slot?”",
+          "body": "You are unlocking the door and the phone rings. Someone needs a new time. Vox picks up."
+        },
+        {
+          "kicker": "WHAT VOX DOES",
+          "headline": "Offers a new time. Moves it.",
+          "body": "Vox asks which appointment, offers another time and reschedules it on the same call."
+        },
+        {
+          "kicker": "AND AFTER",
+          "headline": "Confirmed, details noted.",
+          "body": "The caller gets a clear confirmation. Tricky request? Vox transfers the call to your team."
+        },
+        {
+          "kicker": "TRY IT YOURSELF",
+          "headline": "Ask Vox to move a booking.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
+        }
+      ],
+      "caption": "Monday, 8:05 AM. You are unlocking the door and the phone rings. \"Hi, can I move my Thursday appointment?\"\n\nVoxReception picks up. It asks which appointment, offers a new time, and reschedules it on the same call. Then it confirms the change with the caller and writes down their details, so nothing gets lost between calls.\n\nIf a request is unusual or needs a decision from you, it forwards or warm-transfers the call to your team.\n\nNo phone tag, no sticky notes, no voicemail to return at lunch.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#appointments",
+        "#customerservice"
+      ],
+      "plan": {
+        "hook_type": "scene",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "video",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Product pillar (2.29, n=18), Instagram Reels (2.4, n=5) and long captions (1.73, n=3) are positive signals, so a product post with a scene hook, a 95-word caption and a Reel should beat the typical post.",
+        "target": {
+          "instagram_score": 1.5,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-06"
+      },
+      "date": "2026-12-07"
+    },
+    {
       "id": "d09",
       "date": "2026-12-08",
       "pillar": "education",
@@ -754,36 +805,36 @@
       ]
     },
     {
-      "id": "d19",
+      "id": "d20",
       "pillar": "product",
-      "topic": "Rescheduling handled in one call",
+      "topic": "Quote requests called back, not forgotten",
       "slides": [
         {
-          "kicker": "MONDAY 8:05 AM",
-          "headline": "“Can I move my Thursday slot?”",
-          "body": "You are unlocking the door and the phone rings. Someone needs a new time. Vox picks up."
+          "kicker": "FRIDAY 4:40 PM",
+          "headline": "Twelve quote requests. No callbacks yet.",
+          "body": "The week ran away from you. Those people are still waiting to hear back. Vox can call them."
         },
         {
           "kicker": "WHAT VOX DOES",
-          "headline": "Offers a new time. Moves it.",
-          "body": "Vox asks which appointment, offers another time and reschedules it on the same call."
+          "headline": "Calls each one back for you.",
+          "body": "Upload the list, describe the conversation, and Vox calls each person, asks a few questions, notes answers."
         },
         {
-          "kicker": "AND AFTER",
-          "headline": "Confirmed, details noted.",
-          "body": "The caller gets a clear confirmation. Tricky request? Vox transfers the call to your team."
+          "kicker": "DONE RIGHT",
+          "headline": "Consent first, always.",
+          "body": "Call only people who agreed to hear from you, and honour opt-outs. Ready to talk? Vox transfers."
         },
         {
           "kicker": "TRY IT YOURSELF",
-          "headline": "Ask Vox to move a booking.",
+          "headline": "Hear Vox on a real call.",
           "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "Monday, 8:05 AM. You are unlocking the door and the phone rings. \"Hi, can I move my Thursday appointment?\"\n\nVoxReception picks up. It asks which appointment, offers a new time, and reschedules it on the same call. Then it confirms the change with the caller and writes down their details, so nothing gets lost between calls.\n\nIf a request is unusual or needs a decision from you, it forwards or warm-transfers the call to your team.\n\nNo phone tag, no sticky notes, no voicemail to return at lunch.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "Friday, 4:40 PM. Twelve quote requests came in this week, and you have not called a single one back. By Monday, some of them will have called someone else.\n\nVoxReception can place those calls for you. Upload the list, describe the conversation you want, and it calls each person who asked to hear from you. It asks your questions, writes down the answers, and books a time or warm-transfers the call to your team when someone is ready to talk.\n\nKeep it clean: only call people who agreed to be contacted, and honour every opt-out.\n\nYour follow-ups get done, even in a busy week.\n\nCall our AI receptionist now: +1 (859) 724-5646",
       "hashtags": [
         "#AIreceptionist",
         "#smallbusiness",
-        "#appointments",
+        "#leadfollowup",
         "#customerservice"
       ],
       "plan": {
@@ -794,13 +845,13 @@
           "linkedin": "image"
         },
         "role": "exploit",
-        "hypothesis": "Product pillar (2.29, n=18), Instagram Reels (2.4, n=5) and long captions (1.73, n=3) are positive signals, so a product post with a scene hook, a 95-word caption and a Reel should beat the typical post.",
+        "hypothesis": "Product pillar (2.07, n=21), Instagram Reels (2.33, n=6) and long captions (1.73, n=3) are positive signals, so an outbound product post with a scene hook, a 110-word caption and a Reel should beat the typical post.",
         "target": {
           "instagram_score": 1.5,
           "facebook_score": 1.2,
           "linkedin_score": 1.2
         },
-        "planned_at": "2026-12-06"
+        "planned_at": "2026-12-07"
       },
       "date": "2026-12-13"
     }
