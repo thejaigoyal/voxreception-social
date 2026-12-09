@@ -656,8 +656,59 @@
       "date": "2026-12-08"
     },
     {
+      "id": "d21",
+      "pillar": "product",
+      "topic": "Booked while you're with a client",
+      "slides": [
+        {
+          "kicker": "SATURDAY 11:15 AM",
+          "headline": "Mid-appointment. The phone rings again.",
+          "body": "You can't stop what you're doing. The caller wants to book. Vox picks up instead."
+        },
+        {
+          "kicker": "WHAT VOX DOES",
+          "headline": "Books the appointment on the call.",
+          "body": "Vox asks what they need and when they're free, offers a time, and confirms the booking."
+        },
+        {
+          "kicker": "WHEN IT NEEDS YOU",
+          "headline": "Tricky request? It takes details.",
+          "body": "Vox notes the caller's name, number and question, or forwards the call to your team."
+        },
+        {
+          "kicker": "TRY IT YOURSELF",
+          "headline": "Hear Vox on a real call.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
+        }
+      ],
+      "caption": "Saturday, 11:15 AM. You're halfway through an appointment and the phone rings. Then it rings again. You can't stop, and the caller wants to book.\n\nVoxReception picks up for you. It asks what the caller needs and when they're free, offers a time, and books the appointment while you keep working. If the request is unusual, it takes their name, number and question, or forwards the call to your team.\n\nYou finish with your client. The next booking is already done.\n\nIt works on phone, web chat and WhatsApp too.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#appointmentbooking",
+        "#customerservice"
+      ],
+      "plan": {
+        "hook_type": "scene",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "video",
+          "linkedin": "video"
+        },
+        "role": "test",
+        "hypothesis": "Daily LinkedIn images have slipped to reach 3-6 (d16, d18-d20) while the one LinkedIn video (w01) scored 1.94 (n=1, too few posts), so this post keeps every positive signal (product, Reel, long caption, 4 slides) and changes one variable: LinkedIn as video instead of image.",
+        "target": {
+          "instagram_score": 1.5,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.5
+        },
+        "planned_at": "2026-12-09"
+      },
+      "date": "2026-12-09"
+    },
+    {
       "id": "d09",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "pillar": "education",
       "topic": "Myth vs fact: AI receptionists",
       "slides": [
@@ -697,7 +748,7 @@
     },
     {
       "id": "d10",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "pillar": "use_case",
       "topic": "Law offices: after-hours new-client calls",
       "slides": [
@@ -737,7 +788,7 @@
     },
     {
       "id": "d12",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "pillar": "education",
       "topic": "Should an AI tell callers it's an AI? Our answer",
       "slides": [
@@ -777,7 +828,7 @@
     },
     {
       "id": "d13",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "pillar": "product",
       "topic": "Simple pricing: what $350 a month covers",
       "slides": [
@@ -817,7 +868,7 @@
     },
     {
       "id": "d14",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "pillar": "demo",
       "topic": "Weekend coverage without weekend staff",
       "slides": [
@@ -856,24 +907,24 @@
       ]
     },
     {
-      "id": "d21",
+      "id": "d22",
       "pillar": "product",
-      "topic": "Booked while you're with a client",
+      "topic": "A WhatsApp at 11 PM, answered before morning",
       "slides": [
         {
-          "kicker": "SATURDAY 11:15 AM",
-          "headline": "Mid-appointment. The phone rings again.",
-          "body": "You can't stop what you're doing. The caller wants to book. Vox picks up instead."
+          "kicker": "TUESDAY 11:04 PM",
+          "headline": "A WhatsApp lands after you close.",
+          "body": "\"Do you have anything free Thursday?\" You are asleep. Vox replies in the chat instead."
         },
         {
           "kicker": "WHAT VOX DOES",
-          "headline": "Books the appointment on the call.",
-          "body": "Vox asks what they need and when they're free, offers a time, and confirms the booking."
+          "headline": "Answers the question in the chat.",
+          "body": "Vox checks what they need, answers common questions, and offers a time that works."
         },
         {
-          "kicker": "WHEN IT NEEDS YOU",
-          "headline": "Tricky request? It takes details.",
-          "body": "Vox notes the caller's name, number and question, or forwards the call to your team."
+          "kicker": "BOOKED BY MORNING",
+          "headline": "The appointment is already in.",
+          "body": "Vox confirms the booking in WhatsApp, or takes their name and number for your team."
         },
         {
           "kicker": "TRY IT YOURSELF",
@@ -881,12 +932,12 @@
           "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "Saturday, 11:15 AM. You're halfway through an appointment and the phone rings. Then it rings again. You can't stop, and the caller wants to book.\n\nVoxReception picks up for you. It asks what the caller needs and when they're free, offers a time, and books the appointment while you keep working. If the request is unusual, it takes their name, number and question, or forwards the call to your team.\n\nYou finish with your client. The next booking is already done.\n\nIt works on phone, web chat and WhatsApp too.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "Tuesday, 11:04 PM. A WhatsApp message comes in: \"Do you have anything free Thursday?\" You closed hours ago and you are asleep.\n\nVoxReception replies in the chat for you. It asks what the person needs, answers the common questions, and offers a time that works. Then it confirms the booking right there in WhatsApp. If the request needs you, it takes their name, number and question so your team can follow up.\n\nYou wake up. Thursday is already booked.\n\nThe same receptionist answers your phone, web chat and email too.\n\nCall our AI receptionist now: +1 (859) 724-5646",
       "hashtags": [
         "#AIreceptionist",
         "#smallbusiness",
-        "#appointmentbooking",
-        "#customerservice"
+        "#WhatsAppBusiness",
+        "#appointmentbooking"
       ],
       "plan": {
         "hook_type": "scene",
@@ -896,15 +947,15 @@
           "linkedin": "image"
         },
         "role": "exploit",
-        "hypothesis": "Product pillar (2.17, n=24), Instagram Reels (2.71, n=7) and long captions (2.3, n=6) are positive signals, so a booking-focused product post with a scene hook, a 95-word caption and a Reel should beat the typical post.",
+        "hypothesis": "Product pillar (2.05, n=27), Instagram Reels (2.69, n=8) and long captions over 80 words (1.85, n=9) are positive signals, so a WhatsApp booking post with a scene hook, a 98-word caption and a Reel should beat the typical post.",
         "target": {
           "instagram_score": 1.5,
           "facebook_score": 1.2,
           "linkedin_score": 1.2
         },
-        "planned_at": "2026-12-08"
+        "planned_at": "2026-12-09"
       },
-      "date": "2026-12-14"
+      "date": "2026-12-15"
     }
   ],
   "week2_topics": []

@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-09: d21 "Booked while you're with a client"
+- Data: early (tiny audiences), 47 scored platform posts. Score to beat: IG reach 4 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
+- Last hypothesis (d20): too early (under 48h). First read: IG Reel reach 5, FB video reach 0 (Facebook data is a 24h-old cache), LI image reach 6. d18 now scored 0.92: IG 2.5 vs target 1.5 (held), FB 0 vs 1.2 (didn't hold), LI 0.25 vs 1.2 (didn't hold). d19 first read: IG Reel reach 12 (best daily Reel so far), FB 0, LI 4.
+- What's working: Instagram Reels 2.69 (positive signal, n=8) vs carousels 0.5 (negative, n=8); product pillar 2.05 (positive, n=27); long captions over 80 words 1.85 (positive, n=9). The IG score to beat rose from reach 2 to 4 as daily Reels replaced carousels.
+- What's not: daily Facebook posts reach 0 (d16-d20), video or album; daily LinkedIn images d16 and d18-d20 reached only 3-6 (only d17 broke out at 51); demo, pain_point, use_case pillars negative; 5 slides, 5 hashtags, short captions and Friday negative.
+- Today's choice: d21, role test, formats IG reel / FB video / LI video, scene hook. Three exploit posts in a row since the d17 test, so one variable changes: LinkedIn as video (slideshow.mp4) instead of image, because daily LinkedIn images are flat and the only LinkedIn video (w01, n=1) scored 1.94. Everything else stacks the positive signals (product, Reel, 95-word caption, 4 slides, 4 hashtags). Target IG 1.5, FB 1.2, LI 1.5.
+- Queue changes: moved d21 to the front with a test plan and re-dated d09-d14 in sequence; added d22 "A WhatsApp at 11 PM, answered before morning" (product, scene hook, 4 slides, 4 hashtags, 98-word caption, IG Reel) to keep the 7-post buffer. No existing slides rewritten.
+
 ## 2026-12-08: d20 "Quote requests called back, not forgotten"
 - Data: early (tiny audiences), 44 scored platform posts. Score to beat: IG reach 2 / eng 0, FB reach 0 / eng 0, LI reach 7 / eng 0.
 - Last hypothesis (d19): too early (under 48h). First read: IG Reel reach 11 (best daily Reel so far), FB video reach 0 (Facebook data is a 24h-old cache), LI image reach 3. d17 (FB multi_photo test) now scored 2.88: IG 5 vs target 1.5 (held), FB 0 vs 1.2 (didn't hold: the album reached 0, no better than video), LI 3.63 vs 1.2 (held, reach 50). d18 first read: IG 5, FB 0, LI 4.
