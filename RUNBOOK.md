@@ -48,21 +48,21 @@ The next post is the first post in `posts.json` whose `id` is not in `published.
 - **Re-plan when the data says so.** You may reorder unpublished posts (move the one that best fits the playbook to the front; keep `date` values in sequence after reordering), rewrite hooks, captions, slide text and hashtags, and change their planned format. If the slides change, re-render them. Never touch posts that are already in `published.json`.
 - **Keep a 7-post buffer.** If fewer than 7 unpublished posts exist, write new ones shaped by the playbook:
   - Invent topics that don't repeat any used before. Pillars: demo, pain_point, education, use_case, product.
-  - Each post: 4 or 5 slides `{kicker, headline, body}` (headline under 60 characters, body under 110), a caption under 150 words ending with the demo-line call to action, and 3 to 5 hashtags. Last slide is always the call to action. Use the next free id (`d15`, `d16`, ...) and dates following the last one.
+  - Each post follows the "Engagement pattern" in `content-rules.md` (Vikas, 2026-12-09): 4 or 5 slides `{kicker, headline, body}` (headline under 60 characters, body under 110; slide 1 is the hook and is on screen from the first frame, so make it a scene or a question), a caption under 150 words with the demo-line call to action and then ONE simple question as the last line, 3 hashtags, and a `linkedin_caption` in the founder's first-person voice (no emojis, up to 2 hashtags, closing question, demo line, last line `voxreception.com`). Last slide is always the call to action. Use the next free id (`d15`, `d16`, ...) and dates following the last one.
   - **Quality check every new or rewritten post against `content-rules.md` before saving it.** Reject and rewrite anything with a banned claim, any statistic or percentage, testimonials, customer names, compliance claims, competitor names, or implying a human answers. If a rewrite still fails, skip that topic.
 - **Every unpublished post you create or change gets a `plan` object:**
   ```json
   "plan": {
     "hook_type": "question | caller_quote | scene | contrarian | number | statement",
-    "formats": { "instagram": "carousel | reel", "facebook": "video | multi_photo", "linkedin": "image | multi_image | video" },
+    "formats": { "instagram": "reel", "facebook": "reel", "linkedin": "image | multi_image | video" },
     "role": "exploit | test",
     "hypothesis": "One sentence: what we expect and why, citing the report (e.g. 'Reels reached 5x carousels on Instagram (n=2), so test this post as a Reel').",
     "target": { "instagram_score": 1.2, "facebook_score": 1.2, "linkedin_score": 1.2 },
     "planned_at": "<UTC date>"
   }
   ```
-  Posts without `plan` use the default formats: Instagram carousel, Facebook video, LinkedIn image.
-- Render with `node render.js posts.json posts <id>` for every new or changed post (makes slide-N.jpg, summary.jpg and slideshow.mp4; needs ffmpeg and Playwright, both available). Check the slide images look right (no overflowing text).
+  Posts without `plan` use the default formats: Instagram reel, Facebook reel, LinkedIn image. Carousels and photo albums are no longer used on Instagram or Facebook (Vikas, 2026-12-09). Tests now vary the hook, the closing question, the topic or LinkedIn format, not the Instagram/Facebook format.
+- Render with `node render.js posts.json posts <id>` for every new or changed post (makes slide-N.jpg, summary.jpg, slideshow.mp4 (4:5) and reel.mp4 (9:16 for Reels); needs ffmpeg and Playwright, both available). Check the slide images look right (no overflowing text).
 
 ### 5. Record the reasoning
 Append an entry to the top of `insights/plan-log.md` (newest first):
@@ -77,18 +77,16 @@ Append an entry to the top of `insights/plan-log.md` (newest first):
 ```
 
 ### 6. Commit and push
-Commit and push `posts.json`, new/changed images, `insights/` to `main` BEFORE publishing. Then confirm each URL you will publish returns 200: `https://raw.githubusercontent.com/thejaigoyal/voxreception-social/main/posts/<id>/slide-N.jpg` (and `summary.jpg`, `slideshow.mp4`).
+Commit and push `posts.json`, new/changed images, `insights/` to `main` BEFORE publishing. Then confirm each URL you will publish returns 200: `https://raw.githubusercontent.com/thejaigoyal/voxreception-social/main/posts/<id>/slide-N.jpg` (and `summary.jpg`, `slideshow.mp4`, `reel.mp4`). If a queued post has no `reel.mp4` yet, re-render it first.
 
 ### 7. Publish with Windsor (`execute_action`), using the post's planned formats
 Raw base URL: `https://raw.githubusercontent.com/thejaigoyal/voxreception-social/main/posts/<id>/`
 - **Instagram**
-  - `carousel` (default): `create_carousel_post` with `image_urls` (all slides in order) and `caption` + a blank line + hashtags.
-  - `reel`: `create_video_post` with `video_url` = `slideshow.mp4`, `cover_url` = `slide-1.jpg`, `share_to_feed: true`, same caption + hashtags. If it fails, fall back to the carousel.
-- **Facebook** (caption as `description`/`message`, no hashtags, final line `voxreception.com`)
-  - `video` (default): `create_video_post` with `video_url` = `slideshow.mp4`, `title` = the topic. If it fails, fall back to `create_photo_post` with `summary.jpg`.
-  - `multi_photo`: `create_multi_photo_post` with every slide as `photos[].image_url`. If it fails, fall back to the video.
-  - (Facebook `create_reel` needs 9:16 video; our renders are 4:5, so don't use it.)
-- **LinkedIn** (`commentary`: the caption rewritten for business owners and operators, slightly more professional, no emojis, up to 2 hashtags, final line `voxreception.com`)
+  - `reel` (default): `create_video_post` with `video_url` = `reel.mp4`, `cover_url` = `slide-1.jpg`, `share_to_feed: true`, `caption` + a blank line + hashtags. If it fails, retry once with `slideshow.mp4`. Don't fall back to a carousel.
+- **Facebook** (caption as `description`, no hashtags; add "or voxreception.com" to the demo line so the closing question stays the last line)
+  - `reel` (default): `create_reel` with `video_url` = `reel.mp4` (9:16). If it fails, fall back to `create_video_post` with `video_url` = `slideshow.mp4`, `title` = the topic.
+  - Older plans that say `video` or `multi_photo`: treat them as `reel`.
+- **LinkedIn** (`commentary`: the post's `linkedin_caption`; if it has none, write one in the founder's first-person voice per `content-rules.md`, no emojis, up to 2 hashtags, final line `voxreception.com`)
   - `image` (default): `create_image_post` with `image_url` = `summary.jpg`.
   - `multi_image`: `create_multi_image_post` with every slide as `images[].image_url`.
   - `video`: `create_video_post` with `video_url` = `slideshow.mp4`, `title` = the topic. If LinkedIn is still processing, call again once with the returned `video_urn`; if that also fails, fall back to the image.

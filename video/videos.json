@@ -151,6 +151,94 @@
         "facebook": "reel",
         "linkedin": "video"
       }
+    },
+    {
+      "id": "w02",
+      "topic": "Under a sink when the phone rings (home services)",
+      "pillar": "product",
+      "hook_type": "scene",
+      "source": "weekly",
+      "industry": "home services (plumbing)",
+      "script": "video/scripts/w02-under-a-sink.md",
+      "plan": {
+        "role": "test",
+        "hypothesis": "Vikas's engagement pattern (2026-12-09): a hook on screen from the first frame over a ringing phone, an upbeat music bed, a caption that ends with a simple question, 3 hashtags and a founder-voice LinkedIn post. Reels already reach 4-12 accounts on Instagram vs 1 for carousels (positive signal, n=8), so the Reel format is the exploit part; the test is whether the first-second hook, music and closing question lift comments and reach above w01.",
+        "target": {
+          "instagram_score": 2.0,
+          "facebook_score": 1.5,
+          "linkedin_score": 1.5
+        },
+        "planned_at": "2026-12-09"
+      },
+      "model": "seedance_2_0_mini",
+      "credits": 14.18,
+      "credits_note": "12 for the clip + 2.18 for the music bed (ElevenLabs Music v2.5, 15 s instrumental)",
+      "higgsfieldJobId": "c59dffe7-cf7c-453e-86d5-02874369fc51",
+      "musicJobId": "f3fed1ed-aa38-4016-8896-d391bad5e8c7",
+      "edit": {
+        "clip_seconds": 12,
+        "overlays": [
+          {
+            "start": 0,
+            "end": 3.3,
+            "type": "title",
+            "title": "Under a sink.",
+            "subtitle": "And the phone rings.",
+            "y": 0.14
+          },
+          {
+            "start": 3.5,
+            "end": 6.6,
+            "type": "checklist",
+            "items": [
+              "Answers the call",
+              "Takes the details",
+              "Books the job"
+            ],
+            "stagger": 0.7,
+            "y": 0.04
+          },
+          {
+            "start": 6.8,
+            "end": 8.9,
+            "type": "title",
+            "title": "Booked.",
+            "subtitle": "While you finish the job.",
+            "y": 0.72
+          },
+          {
+            "start": 9.1,
+            "end": 12,
+            "type": "title",
+            "title": "Hands full?",
+            "subtitle": "Your phone's covered.",
+            "y": 0.12
+          }
+        ],
+        "end_card": {
+          "tagline": "It answers when you can't.",
+          "seconds": 3
+        },
+        "cover_at": 0.4,
+        "music": {
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/hf_20261209_145511_f3fed1ed-aa38-4016-8896-d391bad5e8c7.mp3",
+          "volume": 0.5,
+          "clip_volume": 0.75
+        }
+      },
+      "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/b522567c-ff73-4975-83b4-e9ca95131284.mp4",
+      "coverUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/6c5fb16b-72d3-4aee-8211-8b1f87a76203.jpg",
+      "posterUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/011c4870-0670-47f0-9f88-279f5925c4c8.jpg",
+      "caption": "Under a sink, wrench in hand, and the phone starts ringing.\n\nYou can't answer. The caller won't wait. That's how jobs slip away.\n\nVoxReception picks up for you. It takes the caller's name, number and what's wrong, and books the visit while you finish the job you're on. If a call needs you, it passes the details to your team.\n\nHear it on a real call: +1 (859) 724-5646\n\nHow many calls did you miss last week?",
+      "facebookCaption": "Under a sink, wrench in hand, and the phone starts ringing.\n\nYou can't answer. The caller won't wait. That's how jobs slip away.\n\nVoxReception picks up for you. It takes the caller's name, number and what's wrong, and books the visit while you finish the job you're on. If a call needs you, it passes the details to your team.\n\nHear it on a real call: +1 (859) 724-5646 or voxreception.com\n\nHow many calls did you miss last week?",
+      "hashtags": [
+        "#AIreceptionist",
+        "#plumbing",
+        "#smallbusiness"
+      ],
+      "linkedinCaption": "I keep picturing a plumber under a sink when the phone starts ringing.\n\nHe can't answer. The caller doesn't leave a voicemail, they ring the next number they find. The job is gone before he has packed up his tools.\n\nThat gap is why I'm building VoxReception. It's an AI receptionist that answers when you can't: it takes the caller's name, number and what they need, and books the visit while you finish the job in front of you. When a call needs a person, it hands the details to your team.\n\nIf you run a trades or service business, I'd genuinely like to know: how many calls did you miss last week?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#homeservices #smallbusiness",
+      "status": "ready",
+      "readyNote": "Made and checked in advance on 2026-12-09 at Vikas's request. The next weekly run posts this as-is (video/RUNBOOK.md step 1.3) instead of generating a new video."
     }
   ]
 }

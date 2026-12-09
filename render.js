@@ -72,6 +72,8 @@ li span{display:block;font-family:'JetBrains Mono',monospace;font-size:20px;lett
     for (let i = 1; i < n; i++) { off += d - f; chain += `${last}[${i}:v]xfade=transition=fade:duration=${f}:offset=${off.toFixed(2)}[v${i}];`; last = `[v${i}]`; }
     const filter = n > 1 ? `${chain}${last}format=yuv420p[out]` : `[0:v]format=yuv420p[out]`;
     require('child_process').execSync(`ffmpeg -y -loglevel error ${inputs} -filter_complex "${filter}" -map "[out]" -r 30 -c:v libx264 -preset medium -crf 20 -movflags +faststart ${path.join(dir, 'slideshow.mp4')}`);
+    // 9:16 Reel version for Instagram and Facebook Reels: the 4:5 slideshow centred on the slide background colour, with a silent audio track
+    require('child_process').execSync(`ffmpeg -y -loglevel error -i ${path.join(dir, 'slideshow.mp4')} -f lavfi -i anullsrc=r=48000:cl=stereo -vf "pad=1080:1920:0:285:color=0x0A0B0F,format=yuv420p" -map 0:v -map 1:a -shortest -r 30 -c:v libx264 -preset medium -crf 20 -c:a aac -movflags +faststart ${path.join(dir, 'reel.mp4')}`);
     console.log('rendered', post.id, post.slides.length);
   }
   await browser.close();

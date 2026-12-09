@@ -17,6 +17,7 @@ The daily runbook (`../RUNBOOK.md`) still runs every day. This weekly video is a
 2. If a video already has `publishedAt` within the last 6 days, stop: this week's video is out.
 3. `settings.approval` in `videos.json`:
    - `auto`: make the video and post it in this run.
+   - Either mode: if an entry has `status: "ready"` and no `publishedAt`, it was made and checked in advance (for example by a person in the project). Skip steps 2 to 6 and post it as-is at step 7, using its own captions. Then log the result at step 8.
    - `preview`: make the video, log it with `status: "awaiting_approval"`, end the run with the reel link in the summary, and don't post. A later run (or a person in the project) posts it once Vikas approves, and sets `status: "approved"` in the meantime. At the start of a run in this mode, if an entry is `approved` and not yet published, skip to step 6 and post it instead of making a new one.
 4. Call Higgsfield `balance`. If credits are below `budget.stop_below_balance`, don't generate: write that in `video/plan-log.md`, push, and end with a summary that says credits are low.
 
@@ -35,12 +36,15 @@ The daily runbook (`../RUNBOOK.md`) still runs every day. This weekly video is a
    - Rotate industries: clinics, salons, home services, law offices, restaurants, shops.
 
 ### 3. Script
+Follow the "Engagement pattern" section of `content-rules.md` (Vikas, 2026-12-09): hook in the first second, music bed, caption ending in a simple question, 3 hashtags, founder-voice LinkedIn.
+
 Write `video/scripts/<id>-<slug>.md` (ids `w01`, `w02`, ...), in the v03 format:
 - Format line, pillar, idea, and the `plan` (hypothesis, target scores per platform, role exploit/test).
 - **Beats**: 3 or 4 shots with timings over 12 seconds.
-- **Generation prompt**: "Vertical 9:16 cinematic film, 12 seconds, photorealistic", then the shots, camera, light, palette (keep a lime-green accent glow for the brand), sound, and always: "No readable text, no captions, no logos, no watermarks. Natural hands, no extra fingers, no garbled screens." Never show a person answering on the business side: the phone answers or calls by itself, so nothing implies a human picks up.
-- **Overlays** (added in editing): an opening hook in the first 3 seconds (title under ~18 characters, subtitle under ~32), optionally a checklist of 3 or 4 short steps, and a closing line. An end card tagline under ~30 characters.
-- **Captions**: IG/FB caption under 150 words ending with the demo line, 3 to 5 hashtags (fewer did better on daily posts); a LinkedIn version for business owners, no emojis, up to 2 hashtags, last line `voxreception.com`. Outbound-call videos must mention consent and opt-outs in the caption.
+- **Generation prompt**: "Vertical 9:16 cinematic film, 12 seconds, photorealistic", then the shots (shot 1 must open mid-action: something already moving or making a sound on the very first frame, e.g. a phone already ringing; no slow establishing shot), camera, light, palette (keep a lime-green accent glow for the brand), sound, and always: "No readable text, no captions, no logos, no watermarks. Natural hands, no extra fingers, no garbled screens." Never show a person answering on the business side: the phone answers or calls by itself, so nothing implies a human picks up.
+- **Overlays** (added in editing): an opening hook overlay with `start: 0`, so it is on screen from the first frame (title under ~18 characters, subtitle under ~32), optionally a checklist of 3 or 4 short steps, and a closing line. An end card tagline under ~30 characters.
+- **Music**: an upbeat instrumental bed. Generate it with Higgsfield `generate_audio`, model `elevenlabs_music_v2_5`, `duration: 15`, `force_instrumental: true` (about 2 credits; quote it with `estimate_audio_cost` first and count it in the video's budget), prompt like "Upbeat, modern instrumental pop with a punchy kick from the first beat, bright plucked synths, handclaps, warm bass, 118 BPM, no vocals". Put its result URL in the edit spec as `music: {"url": ..., "volume": 0.5, "clip_volume": 0.75}`. In-app trending sounds can't be attached through the API.
+- **Captions**: `caption` (IG) under 150 words: hook line, what Vox does, the demo line, then ONE simple question as the last line (e.g. "How many calls did you miss last week?"); 3 hashtags. `facebookCaption`: the same text with "or voxreception.com" added to the demo line, so the question stays last. `linkedinCaption`: the founder's first-person voice ("I"), as described in `content-rules.md`, no emojis, closing question, demo line, `voxreception.com`, up to 2 hashtags. Outbound-call videos must mention consent and opt-outs in the caption.
 Quality-check the script against `content-rules.md` before generating (no stats or percentages, no testimonials or customer names, no compliance claims, no competitor names, nothing implying a human answers). Fix and re-check once; if it still fails, pick another idea.
 
 ### 4. Generate (Higgsfield)
@@ -66,8 +70,8 @@ Commit and push to `main`.
 
 ### 7. Publish (Windsor `execute_action`), only in `auto` mode or for an `approved` entry
 - **Instagram**: `create_video_post` with `video_url` = reelUrl, `cover_url` = coverUrl, `share_to_feed: true`, caption + blank line + hashtags.
-- **Facebook**: `create_reel` with `video_url` = reelUrl and `description` = caption + blank line + `voxreception.com` (the reel is 9:16, 24 fps, so it meets the Reel rules). If it fails, fall back to `create_video_post` with `title` = topic.
-- **LinkedIn**: `create_video_post` with `video_url` = reelUrl, `title` = topic, `commentary` = LinkedIn caption. If LinkedIn is still processing, call again once with the returned `video_urn`; if that also fails, fall back to `create_image_post` with `image_url` = posterUrl.
+- **Facebook**: `create_reel` with `video_url` = reelUrl and `description` = `facebookCaption` (older entries without it: caption + blank line + `voxreception.com`) (the reel is 9:16, 24 fps, so it meets the Reel rules). If it fails, fall back to `create_video_post` with `title` = topic.
+- **LinkedIn**: `create_video_post` with `video_url` = reelUrl, `title` = topic, `commentary` = `linkedinCaption`. If LinkedIn is still processing, call again once with the returned `video_urn`; if that also fails, fall back to `create_image_post` with `image_url` = posterUrl.
 If a platform fails, still post to the others, log the error, and don't retry more than once.
 
 ### 8. Log the result

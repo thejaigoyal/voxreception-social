@@ -24,11 +24,19 @@ The automated content engine may only state what is listed under "Allowed facts"
 ## Voice
 - Plain, confident, a little playful. Short sentences. No hype words ("revolutionary", "game-changer").
 - Speak to small business owners who miss calls: clinics, salons, home services, law offices.
-- Every post ends with one call to action: call the demo line, or visit voxreception.com.
+- Every post has one call to action: call the demo line, or visit voxreception.com. On Instagram and Facebook the caption then ends with one simple question (see below).
+
+## Engagement pattern (Vikas, 2026-12-09; applies to every daily post and weekly video)
+- Instagram and Facebook: Reels only (vertical 9:16 video). No carousels, no photo albums. Data behind it: daily Reels reached 4 to 12 accounts on Instagram, carousels reached 1.
+- Hook in the first second: the opening text is on screen from the very first frame (no fade-in), over a visual that already moves or makes a sound (a phone ringing, a message landing). The opening line is a scene or a question, under ~40 characters.
+- Audio: every Reel has an upbeat instrumental music bed (our own generated track, so it is licence-free). The Instagram and Facebook APIs can't attach in-app trending sounds, so if Vikas wants a trending sound on a specific post, that has to be added by hand in the app when posting.
+- Caption: hook line, two or three short lines of what Vox does, the demo-line call to action, then ONE simple question as the last line, aimed at the viewer's own business, that anyone can answer in a few words (e.g. "How many calls did you miss last week?", "What time does your last call usually come in?"). Never a yes/no question about Vox itself.
+- Hashtags: 3, short and specific to the post (one broad like #smallbusiness, one industry, one product like #AIreceptionist). Never more than 4.
+- LinkedIn: written in the founder's first-person voice ("I", not "we" or "VoxReception does"): a short personal observation about the problem, why I'm building Vox to fix it, one line on how it works, then the same kind of closing question, the demo line and voxreception.com. No emojis, up to 2 hashtags. Written so Vikas can also paste it unchanged on Vikas's personal profile. Still bound by every rule above: no stats, no customer stories, no invented anecdotes presented as real events.
 
 ## Platform formats
-- Instagram: carousel or Reel, caption under 150 words, 3 to 5 hashtags.
-- Facebook: same asset as Instagram, caption can be longer.
+- Instagram: Reel only, caption under 150 words, 3 hashtags.
+- Facebook: the same Reel as Instagram, same caption without hashtags.
 - X: under 270 characters, no hashtag spam (max 1).
 - YouTube: Shorts under 60 seconds built from demo-line call clips; title under 70 characters.
 - Blog: 800 to 1,500 words, one target search phrase, links to the demo line.
