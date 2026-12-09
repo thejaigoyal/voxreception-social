@@ -22,8 +22,10 @@ spec.json (the "edit" object of a video in video/videos.json):
   ],
   "end_card": {"tagline": "Sells while you sleep.", "seconds": 3},
   "cover_at": 1.2,
-  "blur": [{"start": 9.3, "end": 11.3, "x": 0, "y": 1000, "w": 90, "h": 280}]   # optional
+  "blur": [{"start": 9.3, "end": 11.3, "x": 0, "y": 1000, "w": 90, "h": 280}],   # optional
+  "music": {"url": "https://.../bed.mp3", "volume": 0.55, "clip_volume": 0.7}            # optional upbeat bed under the whole reel
 }
+An overlay with start 0 is the hook: it shows on the very first frame with no fade-in.
 Title "y" is the vertical position of the title as a share of the height (default 0.17).
 Keep titles under ~18 characters and subtitles under ~32 so they fit on one line.
 """
@@ -204,7 +206,8 @@ def main(spec_path, raw, out):
         if o["type"] == "title":
             p = os.path.join(out, "layers", f"o{i}.png")
             title_png(o, p)
-            layers.append((p, start, end, True, True))
+            # an overlay that starts at 0 is the hook: show it on the very first frame, no fade-in
+            layers.append((p, start, end, start > 0.05, True))
         elif o["type"] == "checklist":
             stagger = float(o.get("stagger", 0.8))
             for n in range(1, len(o["items"]) + 1):
@@ -213,7 +216,7 @@ def main(spec_path, raw, out):
                 s = start + (n - 1) * stagger
                 e = start + n * stagger if n < len(o["items"]) else end
                 # only the first step fades in and the last fades out, so rows don't flicker
-                layers.append((p, s, e, n == 1, n == len(o["items"])))
+                layers.append((p, s, e, n == 1 and s > 0.05, n == len(o["items"])))
         else:
             raise SystemExit(f"unknown overlay type {o['type']}")
 
@@ -261,8 +264,25 @@ def main(spec_path, raw, out):
 
     # 4. Concatenate.
     reel = os.path.join(out, "reel.mp4")
-    run(["ffmpeg", "-v", "error", "-y", "-i", body, "-i", ec_mp4, "-filter_complex", "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]",
-         "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-c:a", "aac", "-movflags", "+faststart", reel])
+    music = spec.get("music")
+    if music:
+        # Upbeat music bed under the whole reel (clip + end card). The clip's own sound stays, a bit lower.
+        src = music.get("path") or music["url"]
+        if src.startswith("http"):
+            mp = os.path.join(out, "music_src")
+            urllib.request.urlretrieve(src, mp)
+            src = mp
+        total = clip_len + ec_secs
+        mv, cv = float(music.get("volume", 0.55)), float(music.get("clip_volume", 0.7))
+        fc = (f"[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a0];"
+              f"[a0]volume={cv}[a1];"
+              f"[2:a]atrim=0:{total:.2f},asetpts=PTS-STARTPTS,volume={mv},afade=t=out:st={max(0, total - 1.2):.2f}:d=1.2[m];"
+              f"[a1][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
+        run(["ffmpeg", "-v", "error", "-y", "-i", body, "-i", ec_mp4, "-i", src, "-filter_complex", fc,
+             "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-c:a", "aac", "-ar", "48000", "-movflags", "+faststart", reel])
+    else:
+        run(["ffmpeg", "-v", "error", "-y", "-i", body, "-i", ec_mp4, "-filter_complex", "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]",
+             "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-c:a", "aac", "-movflags", "+faststart", reel])
 
     # 5. Cover, poster and check frames.
     cover_at = float(spec.get("cover_at", 1.2))
