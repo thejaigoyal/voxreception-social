@@ -932,22 +932,21 @@
           "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "Tuesday, 11:04 PM. A WhatsApp message comes in: \"Do you have anything free Thursday?\" You closed hours ago and you are asleep.\n\nVoxReception replies in the chat for you. It asks what the person needs, answers the common questions, and offers a time that works. Then it confirms the booking right there in WhatsApp. If the request needs you, it takes their name, number and question so your team can follow up.\n\nYou wake up. Thursday is already booked.\n\nThe same receptionist answers your phone, web chat and email too.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "Tuesday, 11:04 PM. A WhatsApp lands: \"Do you have anything free Thursday?\" You closed hours ago and you're asleep.\n\nVoxReception replies in the chat for you. It asks what they need, answers the common questions, and offers a time that works. Then it confirms the booking right there in WhatsApp. If the request needs you, it takes their name, number and question for your team.\n\nYou wake up. Thursday is already booked.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nWhat time does the last message usually come in for your business?",
       "hashtags": [
         "#AIreceptionist",
-        "#smallbusiness",
         "#WhatsAppBusiness",
-        "#appointmentbooking"
+        "#smallbusiness"
       ],
       "plan": {
         "hook_type": "scene",
         "formats": {
           "instagram": "reel",
-          "facebook": "video",
+          "facebook": "reel",
           "linkedin": "image"
         },
         "role": "exploit",
-        "hypothesis": "Product pillar (2.05, n=27), Instagram Reels (2.69, n=8) and long captions over 80 words (1.85, n=9) are positive signals, so a WhatsApp booking post with a scene hook, a 98-word caption and a Reel should beat the typical post.",
+        "hypothesis": "Product pillar (2.05, n=27) and Instagram Reels (2.69, n=8) are positive signals; this is also the first daily post on Vikas's engagement pattern (hook slide from frame 1, 9:16 Reel on Instagram and Facebook, caption ending in a question, 3 hashtags, founder-voice LinkedIn), so watch comments as well as reach.",
         "target": {
           "instagram_score": 1.5,
           "facebook_score": 1.2,
@@ -955,7 +954,8 @@
         },
         "planned_at": "2026-12-09"
       },
-      "date": "2026-12-15"
+      "date": "2026-12-15",
+      "linkedin_caption": "Most of the messages a small business gets don't arrive between nine and five.\n\nA WhatsApp at 11 PM asking \"anything free Thursday?\" usually sits there until morning, and by then the person has often booked somewhere that answered.\n\nThat's one of the reasons I'm building VoxReception. The same AI receptionist that answers your phone also replies on WhatsApp: it answers the common questions, offers a time, and confirms the booking in the chat. If the request needs a person, it takes their details for your team.\n\nI'm curious: what time does the last message usually come in for your business?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #WhatsAppBusiness"
     }
   ],
   "week2_topics": []
