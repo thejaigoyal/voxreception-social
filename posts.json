@@ -707,206 +707,6 @@
       "date": "2026-12-09"
     },
     {
-      "id": "d09",
-      "date": "2026-12-10",
-      "pillar": "education",
-      "topic": "Myth vs fact: AI receptionists",
-      "slides": [
-        {
-          "kicker": "VOX://MYTHS",
-          "headline": "Myth vs fact: AI receptionists.",
-          "body": "Three things people get wrong about letting AI answer the phone."
-        },
-        {
-          "kicker": "MYTH 01",
-          "headline": "\"It's just a fancy phone menu.\"",
-          "body": "Fact: callers just talk. No buttons, no \"press 2\". It understands and replies."
-        },
-        {
-          "kicker": "MYTH 02",
-          "headline": "\"It can only take messages.\"",
-          "body": "Fact: it books, reschedules and confirms appointments, and answers FAQs."
-        },
-        {
-          "kicker": "MYTH 03",
-          "headline": "\"Callers get stuck with a bot.\"",
-          "body": "Fact: it can forward or warm-transfer the call to your team when needed."
-        },
-        {
-          "kicker": "TRY IT",
-          "headline": "Make up your own mind.",
-          "body": "Call +1 (859) 724-5646 and test it yourself."
-        }
-      ],
-      "caption": "\"AI receptionist\" makes a lot of people picture a clunky phone menu. Here's what's actually true.\n\nMyth: it's a phone tree. Fact: callers simply talk, and it understands and replies.\n\nMyth: it only takes messages. Fact: it books, reschedules and confirms appointments and answers common questions.\n\nMyth: callers get trapped. Fact: it can forward or warm-transfer the call to a person on your team.\n\nDon't take our word for it.\n\nCall our AI receptionist now: +1 (859) 724-5646",
-      "hashtags": [
-        "#AIreceptionist",
-        "#smallbusiness",
-        "#mythvsfact",
-        "#customerservice"
-      ]
-    },
-    {
-      "id": "d10",
-      "date": "2026-12-11",
-      "pillar": "use_case",
-      "topic": "Law offices: after-hours new-client calls",
-      "slides": [
-        {
-          "kicker": "VOX://LAW OFFICES",
-          "headline": "New clients call after hours.",
-          "body": "Someone needs a lawyer at 8pm. If nobody answers, they keep dialing down the list."
-        },
-        {
-          "kicker": "THE PROBLEM",
-          "headline": "Voicemail feels like a closed door.",
-          "body": "A worried caller rarely waits until morning for a callback."
-        },
-        {
-          "kicker": "WITH VOX",
-          "headline": "Every new inquiry gets answered.",
-          "body": "Vox takes the caller's details and reason for calling, and books a consultation."
-        },
-        {
-          "kicker": "YOU STAY IN CONTROL",
-          "headline": "Urgent calls reach your team.",
-          "body": "Set when Vox forwards or warm-transfers a call to a person at your firm."
-        },
-        {
-          "kicker": "TRY IT",
-          "headline": "Hear it take an intake call.",
-          "body": "Call +1 (859) 724-5646."
-        }
-      ],
-      "caption": "People don't look for a lawyer on a schedule. They call when something happens, often in the evening or on a weekend.\n\nIf they reach voicemail, many just call the next firm.\n\nVoxReception answers every call, takes the caller's details and what they need help with, and books a consultation on your calendar. When a call should go to a person, it forwards or warm-transfers it to your team.\n\nYour firm gives the legal advice. Vox makes sure the call gets answered.\n\nCall our AI receptionist now: +1 (859) 724-5646",
-      "hashtags": [
-        "#lawfirm",
-        "#legalmarketing",
-        "#AIreceptionist",
-        "#smallbusiness"
-      ]
-    },
-    {
-      "id": "d12",
-      "date": "2026-12-12",
-      "pillar": "education",
-      "topic": "Should an AI tell callers it's an AI? Our answer",
-      "slides": [
-        {
-          "kicker": "VOX://HONEST ANSWER",
-          "headline": "Should an AI tell callers it's an AI?",
-          "body": "A fair question. Callers often can't tell they're talking to an AI receptionist."
-        },
-        {
-          "kicker": "OUR ANSWER",
-          "headline": "Yes. Be upfront about it.",
-          "body": "We think callers deserve to know who, or what, they're talking to."
-        },
-        {
-          "kicker": "WHY IT WORKS",
-          "headline": "People care about getting helped.",
-          "body": "A quick answer, a booked slot, a message taken. That's what most callers want."
-        },
-        {
-          "kicker": "AND WHEN IT MATTERS",
-          "headline": "A person is one transfer away.",
-          "body": "Vox can forward or warm-transfer a call to your team whenever a human is needed."
-        },
-        {
-          "kicker": "HEAR IT YOURSELF",
-          "headline": "Call our AI receptionist.",
-          "body": "Call +1 (859) 724-5646. Then decide for yourself."
-        }
-      ],
-      "caption": "Should an AI receptionist tell callers it's an AI?\n\nOur answer: yes. VoxReception is an AI, and we think callers deserve to know that.\n\nHere's the thing. Callers often can't tell. What most callers care about is getting helped: a question answered, an appointment booked, their details passed on.\n\nAnd when a call really needs a person, Vox forwards or warm-transfers it to your team.\n\nHonest, helpful, and always picking up. That's the goal.\n\nCall our AI receptionist now: +1 (859) 724-5646",
-      "hashtags": [
-        "#AIreceptionist",
-        "#AItransparency",
-        "#customerexperience",
-        "#smallbusiness"
-      ]
-    },
-    {
-      "id": "d13",
-      "date": "2026-12-13",
-      "pillar": "product",
-      "topic": "Simple pricing: what $350 a month covers",
-      "slides": [
-        {
-          "kicker": "VOX://PRICING",
-          "headline": "Simple pricing. No surprises.",
-          "body": "Here's what an AI receptionist from VoxReception costs, and what you get for it."
-        },
-        {
-          "kicker": "PROFESSIONAL",
-          "headline": "$350 a month. 500 minutes.",
-          "body": "Vox answers your calls, answers FAQs, and books or reschedules appointments."
-        },
-        {
-          "kicker": "BUSINESS",
-          "headline": "$1,490 a month. 3,000 minutes.",
-          "body": "For busier phones. The same AI receptionist, with more minutes every month."
-        },
-        {
-          "kicker": "SCALE",
-          "headline": "Bigger volume? Custom pricing.",
-          "body": "Email hello@voxreception.com and we'll put a plan together with you."
-        },
-        {
-          "kicker": "HEAR IT FIRST",
-          "headline": "Try it before you pick a plan.",
-          "body": "Call +1 (859) 724-5646."
-        }
-      ],
-      "caption": "What does an AI receptionist actually cost? Here's ours, plainly.\n\nProfessional: $350 a month, with 500 minutes.\nBusiness: $1,490 a month, with 3,000 minutes.\nScale: custom pricing for bigger volume.\n\nOn every plan, Vox picks up your calls, answers common questions, takes caller details, and books or reschedules appointments. When a call needs a person, it forwards or warm-transfers it to your team.\n\nNot sure which plan fits? Hear how it sounds first, then email hello@voxreception.com.\n\nCall our AI receptionist now: +1 (859) 724-5646",
-      "hashtags": [
-        "#AIreceptionist",
-        "#smallbusiness",
-        "#pricing",
-        "#virtualreceptionist"
-      ]
-    },
-    {
-      "id": "d14",
-      "date": "2026-12-14",
-      "pillar": "demo",
-      "topic": "Weekend coverage without weekend staff",
-      "slides": [
-        {
-          "kicker": "VOX://WEEKENDS",
-          "headline": "Your phone rings on Saturday too.",
-          "body": "Customers call when they're free. For a lot of them, that's the weekend."
-        },
-        {
-          "kicker": "SATURDAY 10:14",
-          "headline": "\"Can I book for Monday morning?\"",
-          "body": "Vox answers, checks what the caller needs, and books or reschedules the appointment."
-        },
-        {
-          "kicker": "SUNDAY 4:30",
-          "headline": "\"Are you open on holidays?\"",
-          "body": "Vox answers common questions and takes the caller's details for your team."
-        },
-        {
-          "kicker": "MONDAY 8:00",
-          "headline": "You start the week caught up.",
-          "body": "Bookings made, details taken. Urgent calls can be forwarded to whoever is on call."
-        },
-        {
-          "kicker": "HEAR IT FIRST",
-          "headline": "Call it this weekend.",
-          "body": "Call +1 (859) 724-5646 and hear how Vox handles a weekend caller."
-        }
-      ],
-      "caption": "Your customers don't stop calling when you close on Friday. Saturday morning is when a lot of people finally get around to booking.\n\nVox, our AI receptionist, picks up every weekend call. It answers common questions, takes caller details, and books or reschedules appointments. If a call can't wait until Monday, it can forward or warm-transfer it to whoever is on call.\n\nNo weekend shifts to fill. You start Monday with the bookings already made.\n\nCall our AI receptionist now: +1 (859) 724-5646",
-      "hashtags": [
-        "#AIreceptionist",
-        "#smallbusiness",
-        "#weekend",
-        "#virtualreceptionist"
-      ]
-    },
-    {
       "id": "d22",
       "pillar": "product",
       "topic": "A WhatsApp at 11 PM, answered before morning",
@@ -954,8 +754,259 @@
         },
         "planned_at": "2026-12-09"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-10",
       "linkedin_caption": "Most of the messages a small business gets don't arrive between nine and five.\n\nA WhatsApp at 11 PM asking \"anything free Thursday?\" usually sits there until morning, and by then the person has often booked somewhere that answered.\n\nThat's one of the reasons I'm building VoxReception. The same AI receptionist that answers your phone also replies on WhatsApp: it answers the common questions, offers a time, and confirms the booking in the chat. If the request needs a person, it takes their details for your team.\n\nI'm curious: what time does the last message usually come in for your business?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #WhatsAppBusiness"
+    },
+    {
+      "id": "d09",
+      "date": "2026-12-11",
+      "pillar": "education",
+      "topic": "Myth vs fact: AI receptionists",
+      "slides": [
+        {
+          "kicker": "VOX://MYTHS",
+          "headline": "Myth vs fact: AI receptionists.",
+          "body": "Three things people get wrong about letting AI answer the phone."
+        },
+        {
+          "kicker": "MYTH 01",
+          "headline": "\"It's just a fancy phone menu.\"",
+          "body": "Fact: callers just talk. No buttons, no \"press 2\". It understands and replies."
+        },
+        {
+          "kicker": "MYTH 02",
+          "headline": "\"It can only take messages.\"",
+          "body": "Fact: it books, reschedules and confirms appointments, and answers FAQs."
+        },
+        {
+          "kicker": "MYTH 03",
+          "headline": "\"Callers get stuck with a bot.\"",
+          "body": "Fact: it can forward or warm-transfer the call to your team when needed."
+        },
+        {
+          "kicker": "TRY IT",
+          "headline": "Make up your own mind.",
+          "body": "Call +1 (859) 724-5646 and test it yourself."
+        }
+      ],
+      "caption": "\"AI receptionist\" makes a lot of people picture a clunky phone menu. Here's what's actually true.\n\nMyth: it's a phone tree. Fact: callers simply talk, and it understands and replies.\n\nMyth: it only takes messages. Fact: it books, reschedules and confirms appointments and answers common questions.\n\nMyth: callers get trapped. Fact: it can forward or warm-transfer the call to a person on your team.\n\nDon't take our word for it.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#mythvsfact",
+        "#customerservice"
+      ]
+    },
+    {
+      "id": "d10",
+      "date": "2026-12-12",
+      "pillar": "use_case",
+      "topic": "Law offices: after-hours new-client calls",
+      "slides": [
+        {
+          "kicker": "VOX://LAW OFFICES",
+          "headline": "New clients call after hours.",
+          "body": "Someone needs a lawyer at 8pm. If nobody answers, they keep dialing down the list."
+        },
+        {
+          "kicker": "THE PROBLEM",
+          "headline": "Voicemail feels like a closed door.",
+          "body": "A worried caller rarely waits until morning for a callback."
+        },
+        {
+          "kicker": "WITH VOX",
+          "headline": "Every new inquiry gets answered.",
+          "body": "Vox takes the caller's details and reason for calling, and books a consultation."
+        },
+        {
+          "kicker": "YOU STAY IN CONTROL",
+          "headline": "Urgent calls reach your team.",
+          "body": "Set when Vox forwards or warm-transfers a call to a person at your firm."
+        },
+        {
+          "kicker": "TRY IT",
+          "headline": "Hear it take an intake call.",
+          "body": "Call +1 (859) 724-5646."
+        }
+      ],
+      "caption": "People don't look for a lawyer on a schedule. They call when something happens, often in the evening or on a weekend.\n\nIf they reach voicemail, many just call the next firm.\n\nVoxReception answers every call, takes the caller's details and what they need help with, and books a consultation on your calendar. When a call should go to a person, it forwards or warm-transfers it to your team.\n\nYour firm gives the legal advice. Vox makes sure the call gets answered.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#lawfirm",
+        "#legalmarketing",
+        "#AIreceptionist",
+        "#smallbusiness"
+      ]
+    },
+    {
+      "id": "d12",
+      "date": "2026-12-13",
+      "pillar": "education",
+      "topic": "Should an AI tell callers it's an AI? Our answer",
+      "slides": [
+        {
+          "kicker": "VOX://HONEST ANSWER",
+          "headline": "Should an AI tell callers it's an AI?",
+          "body": "A fair question. Callers often can't tell they're talking to an AI receptionist."
+        },
+        {
+          "kicker": "OUR ANSWER",
+          "headline": "Yes. Be upfront about it.",
+          "body": "We think callers deserve to know who, or what, they're talking to."
+        },
+        {
+          "kicker": "WHY IT WORKS",
+          "headline": "People care about getting helped.",
+          "body": "A quick answer, a booked slot, a message taken. That's what most callers want."
+        },
+        {
+          "kicker": "AND WHEN IT MATTERS",
+          "headline": "A person is one transfer away.",
+          "body": "Vox can forward or warm-transfer a call to your team whenever a human is needed."
+        },
+        {
+          "kicker": "HEAR IT YOURSELF",
+          "headline": "Call our AI receptionist.",
+          "body": "Call +1 (859) 724-5646. Then decide for yourself."
+        }
+      ],
+      "caption": "Should an AI receptionist tell callers it's an AI?\n\nOur answer: yes. VoxReception is an AI, and we think callers deserve to know that.\n\nHere's the thing. Callers often can't tell. What most callers care about is getting helped: a question answered, an appointment booked, their details passed on.\n\nAnd when a call really needs a person, Vox forwards or warm-transfers it to your team.\n\nHonest, helpful, and always picking up. That's the goal.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#AItransparency",
+        "#customerexperience",
+        "#smallbusiness"
+      ]
+    },
+    {
+      "id": "d13",
+      "date": "2026-12-14",
+      "pillar": "product",
+      "topic": "Simple pricing: what $350 a month covers",
+      "slides": [
+        {
+          "kicker": "VOX://PRICING",
+          "headline": "Simple pricing. No surprises.",
+          "body": "Here's what an AI receptionist from VoxReception costs, and what you get for it."
+        },
+        {
+          "kicker": "PROFESSIONAL",
+          "headline": "$350 a month. 500 minutes.",
+          "body": "Vox answers your calls, answers FAQs, and books or reschedules appointments."
+        },
+        {
+          "kicker": "BUSINESS",
+          "headline": "$1,490 a month. 3,000 minutes.",
+          "body": "For busier phones. The same AI receptionist, with more minutes every month."
+        },
+        {
+          "kicker": "SCALE",
+          "headline": "Bigger volume? Custom pricing.",
+          "body": "Email hello@voxreception.com and we'll put a plan together with you."
+        },
+        {
+          "kicker": "HEAR IT FIRST",
+          "headline": "Try it before you pick a plan.",
+          "body": "Call +1 (859) 724-5646."
+        }
+      ],
+      "caption": "What does an AI receptionist actually cost? Here's ours, plainly.\n\nProfessional: $350 a month, with 500 minutes.\nBusiness: $1,490 a month, with 3,000 minutes.\nScale: custom pricing for bigger volume.\n\nOn every plan, Vox picks up your calls, answers common questions, takes caller details, and books or reschedules appointments. When a call needs a person, it forwards or warm-transfers it to your team.\n\nNot sure which plan fits? Hear how it sounds first, then email hello@voxreception.com.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#pricing",
+        "#virtualreceptionist"
+      ]
+    },
+    {
+      "id": "d14",
+      "date": "2026-12-15",
+      "pillar": "demo",
+      "topic": "Weekend coverage without weekend staff",
+      "slides": [
+        {
+          "kicker": "VOX://WEEKENDS",
+          "headline": "Your phone rings on Saturday too.",
+          "body": "Customers call when they're free. For a lot of them, that's the weekend."
+        },
+        {
+          "kicker": "SATURDAY 10:14",
+          "headline": "\"Can I book for Monday morning?\"",
+          "body": "Vox answers, checks what the caller needs, and books or reschedules the appointment."
+        },
+        {
+          "kicker": "SUNDAY 4:30",
+          "headline": "\"Are you open on holidays?\"",
+          "body": "Vox answers common questions and takes the caller's details for your team."
+        },
+        {
+          "kicker": "MONDAY 8:00",
+          "headline": "You start the week caught up.",
+          "body": "Bookings made, details taken. Urgent calls can be forwarded to whoever is on call."
+        },
+        {
+          "kicker": "HEAR IT FIRST",
+          "headline": "Call it this weekend.",
+          "body": "Call +1 (859) 724-5646 and hear how Vox handles a weekend caller."
+        }
+      ],
+      "caption": "Your customers don't stop calling when you close on Friday. Saturday morning is when a lot of people finally get around to booking.\n\nVox, our AI receptionist, picks up every weekend call. It answers common questions, takes caller details, and books or reschedules appointments. If a call can't wait until Monday, it can forward or warm-transfer it to whoever is on call.\n\nNo weekend shifts to fill. You start Monday with the bookings already made.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#weekend",
+        "#virtualreceptionist"
+      ]
+    },
+    {
+      "id": "d23",
+      "pillar": "product",
+      "topic": "No more voicemails to call back",
+      "slides": [
+        {
+          "kicker": "LUNCH RUSH, 12:40 PM",
+          "headline": "A caller hits voicemail. Hangs up.",
+          "body": "Plenty of callers never leave a message. They just try the next number on the list."
+        },
+        {
+          "kicker": "WHAT VOX DOES",
+          "headline": "Every call answered, not recorded.",
+          "body": "Vox picks up, asks what they need, and handles it: a booking, a question, or a message."
+        },
+        {
+          "kicker": "WHAT YOU GET",
+          "headline": "No voicemails to dig through.",
+          "body": "Vox writes down each caller's name, number and reason, so you know exactly who needs you."
+        },
+        {
+          "kicker": "TRY IT YOURSELF",
+          "headline": "Hear Vox on a real call.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
+        }
+      ],
+      "caption": "12:40 PM, lunch rush. The phone rings, nobody can grab it, and the caller gets your voicemail. Plenty of people hang up right there and call the next business instead.\n\nVoxReception answers every call for you, so there is no voicemail to hit. It asks what the caller needs, books the appointment, answers the common questions, or forwards the call to your team. When it takes a message, you get their name, number and reason written down, not a recording to dig through later.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nHow many voicemails are waiting on your phone right now?",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#missedcalls"
+      ],
+      "plan": {
+        "hook_type": "scene",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Product pillar (2.03, n=30), Instagram Reels (2.94, n=9) and long captions (1.83, n=12) are positive signals, so this voicemail scene post stacks all three on the engagement pattern.",
+        "target": {
+          "instagram_score": 1.5,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-10"
+      },
+      "linkedin_caption": "I still hear the same thing from small business owners: the phone rings while their hands are full, it goes to voicemail, and the caller never leaves a message.\n\nA voicemail greeting feels like coverage, but for a lot of callers it is just the point where they hang up and try someone else.\n\nThat's why I'm building VoxReception. It answers every call, asks what the caller needs, books the appointment or answers the question, and when someone needs you, it writes down their name, number and reason instead of leaving a recording.\n\nI'm curious: how many voicemails are waiting on your phone right now?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
+      "date": "2026-12-16"
     }
   ],
   "week2_topics": []
