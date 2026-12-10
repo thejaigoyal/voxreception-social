@@ -237,8 +237,18 @@
         "#smallbusiness"
       ],
       "linkedinCaption": "I keep picturing a plumber under a sink when the phone starts ringing.\n\nHe can't answer. The caller doesn't leave a voicemail, they ring the next number they find. The job is gone before he has packed up his tools.\n\nThat gap is why I'm building VoxReception. It's an AI receptionist that answers when you can't: it takes the caller's name, number and what they need, and books the visit while you finish the job in front of you. When a call needs a person, it hands the details to your team.\n\nIf you run a trades or service business, I'd genuinely like to know: how many calls did you miss last week?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#homeservices #smallbusiness",
-      "status": "ready",
-      "readyNote": "Made and checked in advance on 2026-12-09 at Vikas's request. The next weekly run posts this as-is (video/RUNBOOK.md step 1.3) instead of generating a new video."
+      "status": "published",
+      "readyNote": "Made and checked in advance on 2026-12-09 at Vikas's request. The next weekly run posts this as-is (video/RUNBOOK.md step 1.3) instead of generating a new video.",
+      "publishedAt": "2026-12-10T08:04:00Z",
+      "instagramMediaId": "18155129158564625",
+      "facebookPostId": "1466103719920801_122115554475551175",
+      "facebookVideoId": "2760880401034259",
+      "linkedinPostId": "urn:li:ugcPost:7536702341782261760",
+      "formats": {
+        "instagram": "reel",
+        "facebook": "reel",
+        "linkedin": "video"
+      }
     }
   ]
 }

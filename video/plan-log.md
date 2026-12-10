@@ -2,6 +2,9 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-10: w02 published
+- Posted the ready reel as-is after Vikas merged PR 3 (08:01 UTC). Instagram Reel 18155129158564625, Facebook Reel 1466103719920801_122115554475551175, LinkedIn video urn:li:ugcPost:7536702341782261760. No new credits.
+
 ## 2026-12-09: w02 "Under a sink when the phone rings" (made in advance, status ready)
 - Data: early (tiny audiences). Instagram Reels 2.69 vs carousels 0.5 (n=8 each); Instagram has 1 follower, so reach comes from non-followers and the first second decides it. Facebook: every post since Dec 4 reached 0, videos included, which looks like a Page-side problem rather than the format. LinkedIn: images reach 3-15, best 51.
 - Last video hypothesis (w01): see insights/report.md at the next run.
