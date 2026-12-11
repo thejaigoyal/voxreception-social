@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-10T12:50:00Z",
+ "fetchedAt": "2026-12-11T12:50:00Z",
  "range": {
   "date_preset": "last_30dT"
  },
@@ -271,11 +271,25 @@
    "media_profile_visits": null
   },
   {
+   "media_id": "18362233765170624",
+   "timestamp": "2026-12-10T12:50:32+0000",
+   "media_type": "REELS",
+   "media_reach": 0,
+   "media_views": 0,
+   "media_engagement": 0,
+   "media_like_count": 0,
+   "media_comments_count": 0,
+   "media_saved": 0,
+   "media_shares": 0,
+   "media_follows": null,
+   "media_profile_visits": null
+  },
+  {
    "media_id": "18155129158564625",
    "timestamp": "2026-12-10T08:03:30+0000",
    "media_type": "REELS",
-   "media_reach": 1,
-   "media_views": 0,
+   "media_reach": 52,
+   "media_views": 51,
    "media_engagement": 0,
    "media_like_count": 0,
    "media_comments_count": 0,
@@ -523,6 +537,19 @@
   {
    "post_id": "1466103719920801_122115297507551175",
    "post_created_time": "2026-12-09T12:51:17+0000",
+   "type": "video_inline",
+   "post_impressions": 1,
+   "post_total_media_view_unique": 1,
+   "post_engagements": 0,
+   "post_reactions_total": 0,
+   "post_comments_total": 0,
+   "post_activity_by_action_type_share": 0,
+   "post_clicks": 0,
+   "post_video_views": 0
+  },
+  {
+   "post_id": "1466103719920801_122115627483551175",
+   "post_created_time": "2026-12-10T12:51:01+0000",
    "type": "video_inline",
    "post_impressions": 0,
    "post_total_media_view_unique": 0,
@@ -786,8 +813,21 @@
    "share_id": "7536702341782261760",
    "share_created_time": "2026-12-10",
    "share_post_type": "video",
-   "share_impression_count": 4,
-   "share_unique_impressions_count": 3,
+   "share_impression_count": 5,
+   "share_unique_impressions_count": 4,
+   "share_total_engagements": 0,
+   "share_like_count": 0,
+   "share_comment_count": 0,
+   "share_count": 0,
+   "share_clicks_count": 0,
+   "share_engagement_rate": 0
+  },
+  {
+   "share_id": "7536774587012001792",
+   "share_created_time": "2026-12-10",
+   "share_post_type": "image",
+   "share_impression_count": 8,
+   "share_unique_impressions_count": 5,
    "share_total_engagements": 0,
    "share_like_count": 0,
    "share_comment_count": 0,
