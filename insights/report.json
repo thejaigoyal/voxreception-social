@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:49:00.846Z",
-  "metricsFetchedAt": "2026-12-11T12:50:00Z",
+  "generatedAt": "2026-12-12T12:48:43.122Z",
+  "metricsFetchedAt": "2026-12-12T12:50:00Z",
   "dataQuality": "early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule",
   "method": {
     "score": "1.0 = typical post on that platform. 0.5 x (reach / platform median reach) + 0.5 x (weighted engagement / platform median engagement). Posts under 48h old are not scored. Scores are capped at 5 when comparing groups.",
@@ -13,8 +13,8 @@
   },
   "baselines": {
     "instagram": {
-      "maturePosts": 18,
-      "medianReach": 1,
+      "maturePosts": 20,
+      "medianReach": 1.5,
       "medianEngagement": 0,
       "toBeat": {
         "reach": 5,
@@ -23,7 +23,7 @@
       }
     },
     "facebook": {
-      "maturePosts": 18,
+      "maturePosts": 20,
       "medianReach": 1,
       "medianEngagement": 0,
       "toBeat": {
@@ -33,8 +33,8 @@
       }
     },
     "linkedin": {
-      "maturePosts": 18,
-      "medianReach": 7.5,
+      "maturePosts": 20,
+      "medianReach": 7,
       "medianEngagement": 0,
       "toBeat": {
         "reach": 5,
@@ -51,7 +51,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 2,
+          "score": 1.83,
           "reach": 1,
           "engagement": 3,
           "format": "reel"
@@ -63,13 +63,40 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.23,
+          "score": 1.29,
           "reach": 11,
           "engagement": 1,
           "format": "image"
         }
       },
-      "score": 18.24
+      "score": 18.21
+    },
+    {
+      "key": "w02",
+      "postId": "w02",
+      "topic": "Under a sink when the phone rings (home services)",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 17.33,
+          "reach": 52,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 1,
+          "reach": 2,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.29,
+          "reach": 4,
+          "engagement": 0,
+          "format": "video"
+        }
+      },
+      "score": 6.21
     },
     {
       "key": "w01",
@@ -78,7 +105,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "reel"
@@ -90,13 +117,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 1.97,
+          "score": 2,
           "reach": 7,
           "engagement": 3,
           "format": "video"
         }
       },
-      "score": 4.16
+      "score": 4.11
     },
     {
       "key": "v03",
@@ -105,7 +132,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 5,
+          "score": 3.5,
           "reach": 9,
           "engagement": 1,
           "format": "reel"
@@ -117,13 +144,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 3.67,
+          "score": 3.71,
           "reach": 10,
           "engagement": 6,
           "format": "image"
         }
       },
-      "score": 4.06
+      "score": 3.57
     },
     {
       "key": "d17",
@@ -132,7 +159,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 5,
+          "score": 3.33,
           "reach": 10,
           "engagement": 0,
           "format": "reel"
@@ -144,13 +171,94 @@
           "format": "album"
         },
         "linkedin": {
-          "score": 3.9,
+          "score": 4.14,
           "reach": 51,
           "engagement": 1,
           "format": "image"
         }
       },
-      "score": 2.97
+      "score": 2.49
+    },
+    {
+      "key": "d01",
+      "postId": "d01",
+      "topic": "Meet the receptionist that always picks up",
+      "pillar": "demo",
+      "platforms": {
+        "instagram": {
+          "score": 0.33,
+          "reach": 1,
+          "engagement": 0,
+          "format": "carousel"
+        },
+        "facebook": {
+          "score": 0,
+          "reach": 0,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 5.36,
+          "reach": 19,
+          "engagement": 8,
+          "format": "image"
+        }
+      },
+      "score": 1.9
+    },
+    {
+      "key": "d11",
+      "postId": "d11",
+      "topic": "Phone, WhatsApp, chat, email: one receptionist",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 1.17,
+          "reach": 2,
+          "engagement": 1,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 4,
+          "reach": 8,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.21,
+          "reach": 3,
+          "engagement": 0,
+          "format": "image"
+        }
+      },
+      "score": 1.79
+    },
+    {
+      "key": "d06",
+      "postId": "d06",
+      "topic": "It doesn't just answer. It calls.",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 0.33,
+          "reach": 1,
+          "engagement": 0,
+          "format": "carousel"
+        },
+        "facebook": {
+          "score": 0.5,
+          "reach": 1,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 3.5,
+          "reach": 14,
+          "engagement": 5,
+          "format": "image"
+        }
+      },
+      "score": 1.44
     },
     {
       "key": "d19",
@@ -159,7 +267,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 6,
+          "score": 4,
           "reach": 12,
           "engagement": 0,
           "format": "reel"
@@ -171,121 +279,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.27,
+          "score": 0.29,
           "reach": 4,
           "engagement": 0,
           "format": "image"
         }
       },
-      "score": 2.09
-    },
-    {
-      "key": "d01",
-      "postId": "d01",
-      "topic": "Meet the receptionist that always picks up",
-      "pillar": "demo",
-      "platforms": {
-        "instagram": {
-          "score": 0.5,
-          "reach": 1,
-          "engagement": 0,
-          "format": "carousel"
-        },
-        "facebook": {
-          "score": 0,
-          "reach": 0,
-          "engagement": 0,
-          "format": "video"
-        },
-        "linkedin": {
-          "score": 5.27,
-          "reach": 19,
-          "engagement": 8,
-          "format": "image"
-        }
-      },
-      "score": 1.92
-    },
-    {
-      "key": "d11",
-      "postId": "d11",
-      "topic": "Phone, WhatsApp, chat, email: one receptionist",
-      "pillar": "product",
-      "platforms": {
-        "instagram": {
-          "score": 1.5,
-          "reach": 2,
-          "engagement": 1,
-          "format": "reel"
-        },
-        "facebook": {
-          "score": 3.5,
-          "reach": 7,
-          "engagement": 0,
-          "format": "video"
-        },
-        "linkedin": {
-          "score": 0.2,
-          "reach": 3,
-          "engagement": 0,
-          "format": "image"
-        }
-      },
-      "score": 1.73
-    },
-    {
-      "key": "d15",
-      "postId": "d15",
-      "topic": "When Vox hands a call to your team",
-      "pillar": "product",
-      "platforms": {
-        "instagram": {
-          "score": 3,
-          "reach": 6,
-          "engagement": 0,
-          "format": "reel"
-        },
-        "facebook": {
-          "score": 1,
-          "reach": 2,
-          "engagement": 0,
-          "format": "video"
-        },
-        "linkedin": {
-          "score": 0.53,
-          "reach": 8,
-          "engagement": 0,
-          "format": "image"
-        }
-      },
-      "score": 1.51
-    },
-    {
-      "key": "d06",
-      "postId": "d06",
-      "topic": "It doesn't just answer. It calls.",
-      "pillar": "product",
-      "platforms": {
-        "instagram": {
-          "score": 0.5,
-          "reach": 1,
-          "engagement": 0,
-          "format": "carousel"
-        },
-        "facebook": {
-          "score": 0.5,
-          "reach": 1,
-          "engagement": 0,
-          "format": "video"
-        },
-        "linkedin": {
-          "score": 3.43,
-          "reach": 14,
-          "engagement": 5,
-          "format": "image"
-        }
-      },
-      "score": 1.48
+      "score": 1.43
     },
     {
       "key": "d07",
@@ -294,7 +294,7 @@
       "pillar": "use_case",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "carousel"
@@ -306,13 +306,40 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 3.37,
+          "score": 3.43,
           "reach": 13,
           "engagement": 5,
           "format": "image"
         }
       },
-      "score": 1.29
+      "score": 1.25
+    },
+    {
+      "key": "d15",
+      "postId": "d15",
+      "topic": "When Vox hands a call to your team",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 2,
+          "reach": 6,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 1,
+          "reach": 2,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.57,
+          "reach": 8,
+          "engagement": 0,
+          "format": "image"
+        }
+      },
+      "score": 1.19
     },
     {
       "key": "d02",
@@ -321,7 +348,7 @@
       "pillar": "pain_point",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "carousel"
@@ -333,13 +360,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 2.53,
+          "score": 2.57,
           "reach": 8,
           "engagement": 4,
           "format": "image"
         }
       },
-      "score": 1.18
+      "score": 1.13
     },
     {
       "key": "d20",
@@ -348,7 +375,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 2.5,
+          "score": 1.67,
           "reach": 5,
           "engagement": 0,
           "format": "reel"
@@ -360,13 +387,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.47,
+          "score": 0.5,
           "reach": 7,
           "engagement": 0,
           "format": "image"
         }
       },
-      "score": 0.99
+      "score": 0.72
     },
     {
       "key": "d18",
@@ -375,7 +402,7 @@
       "pillar": "product",
       "platforms": {
         "instagram": {
-          "score": 2.5,
+          "score": 1.67,
           "reach": 5,
           "engagement": 0,
           "format": "reel"
@@ -387,40 +414,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.33,
+          "score": 0.36,
           "reach": 5,
           "engagement": 0,
           "format": "image"
         }
       },
-      "score": 0.94
-    },
-    {
-      "key": "d16",
-      "postId": "d16",
-      "topic": "Your website can answer out loud",
-      "pillar": "product",
-      "platforms": {
-        "instagram": {
-          "score": 2,
-          "reach": 4,
-          "engagement": 0,
-          "format": "reel"
-        },
-        "facebook": {
-          "score": 0,
-          "reach": 0,
-          "engagement": 0,
-          "format": "video"
-        },
-        "linkedin": {
-          "score": 0.2,
-          "reach": 3,
-          "engagement": 0,
-          "format": "image"
-        }
-      },
-      "score": 0.73
+      "score": 0.68
     },
     {
       "key": "d04",
@@ -429,7 +429,7 @@
       "pillar": "use_case",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "carousel"
@@ -441,13 +441,67 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.53,
+          "score": 0.57,
           "reach": 8,
           "engagement": 0,
           "format": "image"
         }
       },
-      "score": 0.68
+      "score": 0.63
+    },
+    {
+      "key": "d21",
+      "postId": "d21",
+      "topic": "Booked while you're with a client",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 1,
+          "reach": 3,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 0.5,
+          "reach": 1,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.29,
+          "reach": 4,
+          "engagement": 0,
+          "format": "video"
+        }
+      },
+      "score": 0.6
+    },
+    {
+      "key": "d16",
+      "postId": "d16",
+      "topic": "Your website can answer out loud",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 1.33,
+          "reach": 4,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 0,
+          "reach": 0,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.21,
+          "reach": 3,
+          "engagement": 0,
+          "format": "image"
+        }
+      },
+      "score": 0.51
     },
     {
       "key": "d03",
@@ -456,7 +510,7 @@
       "pillar": "education",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "carousel"
@@ -468,7 +522,7 @@
           "format": "video"
         }
       },
-      "score": 0.5
+      "score": 0.42
     },
     {
       "key": "d05",
@@ -477,7 +531,7 @@
       "pillar": "demo",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "carousel"
@@ -489,13 +543,13 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.4,
+          "score": 0.43,
           "reach": 6,
           "engagement": 0,
           "format": "image"
         }
       },
-      "score": 0.47
+      "score": 0.42
     },
     {
       "key": "d08",
@@ -504,7 +558,7 @@
       "pillar": "use_case",
       "platforms": {
         "instagram": {
-          "score": 0.5,
+          "score": 0.33,
           "reach": 1,
           "engagement": 0,
           "format": "carousel"
@@ -516,50 +570,50 @@
           "format": "video"
         },
         "linkedin": {
-          "score": 0.47,
+          "score": 0.5,
           "reach": 7,
           "engagement": 0,
           "format": "image"
         }
       },
-      "score": 0.32
+      "score": 0.28
     }
   ],
   "features": {
     "format": [
       {
         "value": "instagram:reel",
-        "posts": 10,
-        "avgScore": 2.9,
-        "lift": 1.86,
+        "posts": 12,
+        "avgScore": 2.24,
+        "lift": 1.6,
         "strength": "positive signal"
-      },
-      {
-        "value": "linkedin:video",
-        "posts": 1,
-        "avgScore": 1.97,
-        "lift": 1.27,
-        "strength": "too few posts"
       },
       {
         "value": "linkedin:image",
         "posts": 16,
-        "avgScore": 1.66,
-        "lift": 1.07,
+        "avgScore": 1.71,
+        "lift": 1.22,
         "strength": "no clear effect"
       },
       {
         "value": "facebook:video",
-        "posts": 17,
-        "avgScore": 1.24,
-        "lift": 0.79,
+        "posts": 19,
+        "avgScore": 1.21,
+        "lift": 0.87,
+        "strength": "no clear effect"
+      },
+      {
+        "value": "linkedin:video",
+        "posts": 3,
+        "avgScore": 0.86,
+        "lift": 0.62,
         "strength": "negative signal"
       },
       {
         "value": "instagram:carousel",
         "posts": 8,
-        "avgScore": 0.5,
-        "lift": 0.32,
+        "avgScore": 0.33,
+        "lift": 0.24,
         "strength": "negative signal"
       },
       {
@@ -573,147 +627,154 @@
     "source": [
       {
         "value": "video",
-        "posts": 9,
-        "avgScore": 3.1,
-        "lift": 1.99,
+        "posts": 12,
+        "avgScore": 2.7,
+        "lift": 1.94,
         "strength": "positive signal"
       },
       {
         "value": "autopilot",
-        "posts": 44,
-        "avgScore": 1.24,
-        "lift": 0.8,
+        "posts": 47,
+        "avgScore": 1.06,
+        "lift": 0.76,
         "strength": "negative signal"
       }
     ],
     "pillar": [
       {
         "value": "product",
-        "posts": 33,
-        "avgScore": 1.95,
-        "lift": 1.25,
-        "strength": "positive signal"
+        "posts": 39,
+        "avgScore": 1.67,
+        "lift": 1.19,
+        "strength": "no clear effect"
       },
       {
         "value": "pain_point",
         "posts": 3,
-        "avgScore": 1.18,
-        "lift": 0.76,
-        "strength": "negative signal"
+        "avgScore": 1.13,
+        "lift": 0.81,
+        "strength": "no clear effect"
       },
       {
         "value": "demo",
         "posts": 6,
-        "avgScore": 1.15,
-        "lift": 0.74,
+        "avgScore": 1.1,
+        "lift": 0.79,
         "strength": "negative signal"
       },
       {
         "value": "use_case",
         "posts": 9,
-        "avgScore": 0.76,
-        "lift": 0.49,
+        "avgScore": 0.72,
+        "lift": 0.52,
         "strength": "negative signal"
       },
       {
         "value": "education",
         "posts": 2,
-        "avgScore": 0.5,
-        "lift": 0.32,
+        "avgScore": 0.42,
+        "lift": 0.3,
         "strength": "too few posts"
       }
     ],
     "hook": [
       {
         "value": "scene",
-        "posts": 36,
-        "avgScore": 1.71,
-        "lift": 1.1,
+        "posts": 42,
+        "avgScore": 1.47,
+        "lift": 1.05,
         "strength": "no clear effect"
       },
       {
         "value": "statement",
         "posts": 15,
-        "avgScore": 1.34,
-        "lift": 0.86,
+        "avgScore": 1.31,
+        "lift": 0.94,
         "strength": "no clear effect"
       },
       {
         "value": "number",
         "posts": 2,
-        "avgScore": 0.5,
-        "lift": 0.32,
+        "avgScore": 0.42,
+        "lift": 0.3,
         "strength": "too few posts"
       }
     ],
     "slides": [
       {
         "value": "4 slides",
-        "posts": 39,
-        "avgScore": 1.34,
-        "lift": 1.08,
+        "posts": 42,
+        "avgScore": 1.14,
+        "lift": 1.07,
         "strength": "no clear effect"
       },
       {
         "value": "5 slides",
         "posts": 5,
-        "avgScore": 0.48,
+        "avgScore": 0.42,
         "lift": 0.39,
         "strength": "negative signal"
       }
     ],
     "hashtags": [
       {
+        "value": "3 hashtags",
+        "posts": 3,
+        "avgScore": 2.1,
+        "lift": 1.75,
+        "strength": "positive signal"
+      },
+      {
         "value": "4 hashtags",
-        "posts": 41,
-        "avgScore": 1.4,
-        "lift": 1.06,
+        "posts": 44,
+        "avgScore": 1.2,
+        "lift": 1,
         "strength": "no clear effect"
       },
       {
         "value": "5 hashtags",
         "posts": 6,
-        "avgScore": 0.81,
-        "lift": 0.61,
+        "avgScore": 0.77,
+        "lift": 0.64,
         "strength": "negative signal"
       }
     ],
     "caption": [
       {
         "value": "long (>80 words)",
-        "posts": 15,
-        "avgScore": 1.68,
-        "lift": 1.27,
-        "strength": "positive signal"
+        "posts": 18,
+        "avgScore": 1.29,
+        "lift": 1.07,
+        "strength": "no clear effect"
       },
       {
         "value": "medium (50-80 words)",
-        "posts": 21,
-        "avgScore": 1.26,
-        "lift": 0.96,
+        "posts": 24,
+        "avgScore": 1.27,
+        "lift": 1.06,
         "strength": "no clear effect"
       },
       {
         "value": "short (<50 words)",
         "posts": 11,
-        "avgScore": 0.95,
-        "lift": 0.72,
+        "avgScore": 0.9,
+        "lift": 0.75,
         "strength": "negative signal"
       }
     ],
     "daypart": [
       {
         "value": "06-12 UTC",
-        "posts": 3,
-        "avgScore": 2.49,
-        "lift": 1.6,
+        "posts": 6,
+        "avgScore": 2.27,
+        "lift": 1.63,
         "strength": "positive signal"
       },
       {
         "value": "12-18 UTC",
-        "posts": 50,
-        "avgScore": 1.5,
-        "lift": 0.96,
+        "posts": 53,
+        "avgScore": 1.3,
+        "lift": 0.93,
         "strength": "no clear effect"
       }
     ],
@@ -721,50 +782,50 @@
       {
         "value": "Sun",
         "posts": 9,
-        "avgScore": 2.16,
-        "lift": 1.39,
+        "avgScore": 1.9,
+        "lift": 1.36,
         "strength": "positive signal"
+      },
+      {
+        "value": "Thu",
+        "posts": 11,
+        "avgScore": 1.64,
+        "lift": 1.17,
+        "strength": "no clear effect"
       },
       {
         "value": "Sat",
         "posts": 6,
-        "avgScore": 1.72,
-        "lift": 1.1,
-        "strength": "no clear effect"
-      },
-      {
-        "value": "Thu",
-        "posts": 8,
-        "avgScore": 1.63,
+        "avgScore": 1.46,
         "lift": 1.04,
-        "strength": "no clear effect"
-      },
-      {
-        "value": "Mon",
-        "posts": 6,
-        "avgScore": 1.52,
-        "lift": 0.98,
         "strength": "no clear effect"
       },
       {
         "value": "Tue",
         "posts": 12,
-        "avgScore": 1.47,
-        "lift": 0.95,
+        "avgScore": 1.37,
+        "lift": 0.98,
+        "strength": "no clear effect"
+      },
+      {
+        "value": "Mon",
+        "posts": 6,
+        "avgScore": 1.34,
+        "lift": 0.96,
         "strength": "no clear effect"
       },
       {
         "value": "Wed",
-        "posts": 6,
-        "avgScore": 1.45,
-        "lift": 0.93,
+        "posts": 9,
+        "avgScore": 1.17,
+        "lift": 0.84,
         "strength": "no clear effect"
       },
       {
         "value": "Fri",
         "posts": 6,
-        "avgScore": 0.71,
-        "lift": 0.45,
+        "avgScore": 0.57,
+        "lift": 0.41,
         "strength": "negative signal"
       }
     ]
@@ -774,7 +835,7 @@
     "pain_point": 1,
     "education": 1,
     "use_case": 3,
-    "product": 10
+    "product": 11
   },
   "videoCoverage": [
     {
@@ -809,56 +870,38 @@
   "immature": [
     {
       "platform": "instagram",
-      "postId": "d21",
-      "platformId": "18106630556166757",
-      "ageHours": 48
-    },
-    {
-      "platform": "instagram",
       "postId": "d22",
       "platformId": "18362233765170624",
-      "ageHours": 24
+      "ageHours": 48
     },
     {
       "platform": "instagram",
-      "postId": "w02",
-      "platformId": "18155129158564625",
-      "ageHours": 28.8
-    },
-    {
-      "platform": "facebook",
-      "postId": "d21",
-      "platformId": "1466103719920801_122115297507551175",
-      "ageHours": 48
+      "postId": "d23",
+      "platformId": "18395179162229678",
+      "ageHours": 24
     },
     {
       "platform": "facebook",
       "postId": "d22",
       "platformId": "1466103719920801_122115627483551175",
-      "ageHours": 24
+      "ageHours": 48
     },
     {
       "platform": "facebook",
-      "postId": "w02",
-      "platformId": "1466103719920801_122115554475551175",
-      "ageHours": 28.8
-    },
-    {
-      "platform": "linkedin",
-      "postId": "d21",
-      "platformId": "7536412300711223296",
-      "ageHours": 60.8
-    },
-    {
-      "platform": "linkedin",
-      "postId": "w02",
-      "platformId": "7536702341782261760",
-      "ageHours": 36.8
+      "postId": "d23",
+      "platformId": "1466103719920801_122115952323551175",
+      "ageHours": 24
     },
     {
       "platform": "linkedin",
       "postId": "d22",
       "platformId": "7536774587012001792",
+      "ageHours": 60.8
+    },
+    {
+      "platform": "linkedin",
+      "postId": "d23",
+      "platformId": "7537136999472799744",
       "ageHours": 36.8
     }
   ]

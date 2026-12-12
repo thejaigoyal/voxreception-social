@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-12: d24 "A Sunday-night booking email, answered"
+- Data: early (tiny audiences), 20 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 5 / eng 0.
+- Last hypothesis (d23): too early (under 48h). First read: IG Reel reach 6 (above the 5 to beat), FB Reel reach 1 (Facebook data is a 24h-old cache), LI image reach 3. d21 (LinkedIn video test) now scored 0.6: IG 1 vs target 1.5, FB 0.5 vs 1.2, LI 0.29 vs 1.5, so none held; LinkedIn video (0.86, n=3) is now a negative signal and LinkedIn stays on image. d22 still under 48h: IG 0, FB 0, LI 5.
+- What's working: Instagram Reels 2.24 (positive signal, n=12) vs carousels 0.33 (negative, n=8); 3 hashtags 2.1 (positive, n=3, the engagement-pattern posts); 06-12 UTC 2.27 and Sunday 1.9 (positive, but driven by hand-posted videos).
+- What's not: daily Facebook posts still reach 0-2; daily LinkedIn reach 3-8 apart from d17; demo and use_case pillars, LinkedIn video, 5 slides, 5 hashtags, short captions and Friday negative. Product pillar slipped from positive to "no clear effect" (1.67, n=39) as more flat product posts were scored, though it is still the top pillar.
+- Today's choice: d24, role exploit, formats IG reel / FB reel / LI image, scene hook, because it is ready, stacks the positive signals (Reel, 3 hashtags, 4 slides, 100-word caption) and covers a channel (email) not used yet. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d24 to the front and re-dated d09-d14 in sequence; added d25 "A cancelled slot, filled by a few calls" (product, outbound calls with consent and opt-outs, 4 slides, 3 hashtags, 102-word caption, founder-voice LinkedIn, IG/FB Reel) as the next test: a question hook instead of a scene, since scene hooks now show no clear effect and three exploit posts have run since the d21 test. No existing slides rewritten.
+
 ## 2026-12-11: d23 "No more voicemails to call back"
 - Data: early (tiny audiences), 18 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 5 / eng 0.
 - Last hypothesis (d22): too early (under 48h). First read: IG Reel reach 0, FB Reel reach 0 (Facebook data is a 24h-old cache), LI image reach 5. d20 now scored 0.99: IG 2.5 vs target 1.5 (held), FB 0 vs 1.2 (didn't hold), LI 0.47 vs 1.2 (didn't hold). d21 (LinkedIn video test) is still under 48h: LI video reach 4, below the 5 to beat.
