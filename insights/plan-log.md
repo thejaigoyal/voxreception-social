@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-13: d25 "A cancelled slot, filled by a few calls"
+- Data: early (tiny audiences), 21 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
+- Last hypothesis (d24): too early (under 48h). First read: IG Reel reach 1, FB Reel reach 0 (Facebook data is a 24h-old cache), LI image reach 3. d22 now scored 0.12: IG 0 vs target 1.5, FB 0 vs 1.2, LI 0.36 vs 1.2, so none held. d23 (just under 48h) first read: IG 6, FB 1, LI 4.
+- What's working: Instagram Reels 2.73 (positive signal, n=13) vs carousels 0.5 (negative, n=8); hand-made videos 2.86 (positive, n=12) vs autopilot 1.17 (negative, n=50); 06-12 UTC 2.3 (positive, n=6) and Sunday 2.17 (positive, n=9), both driven by hand-posted videos.
+- What's not: daily Facebook posts still reach 0-1, and Facebook video is now a negative signal (1.15, n=20); daily LinkedIn reach 3-8 apart from d17; product pillar slipped further to "no clear effect" (1.77, n=42), 3 hashtags dropped to "no clear effect" (1.11, n=6); demo, pain_point, use_case, LinkedIn video, 5 slides, 5 hashtags, short captions and Friday negative.
+- Today's choice: d25, role test, formats IG reel / FB reel / LI image, question hook, because four exploit posts have run since the d21 test and scene hooks (1.58, n=45) show no clear effect, so this changes only the hook while keeping the Reel, product pillar, 4 slides and 3 hashtags. Today is a Sunday (positive signal), which helps but also muddies the read. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d25 to the front and re-dated d09-d14 in sequence; added d26 "New enquiries called back while you work" (product, outbound lead callbacks with consent and opt-outs, scene hook, 4 slides, 3 hashtags, 115-word caption, closing question, founder-voice LinkedIn, IG/FB Reel) to keep the 7-post buffer. No existing slides rewritten.
+
 ## 2026-12-12: d24 "A Sunday-night booking email, answered"
 - Data: early (tiny audiences), 20 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 5 / eng 0.
 - Last hypothesis (d23): too early (under 48h). First read: IG Reel reach 6 (above the 5 to beat), FB Reel reach 1 (Facebook data is a 24h-old cache), LI image reach 3. d21 (LinkedIn video test) now scored 0.6: IG 1 vs target 1.5, FB 0.5 vs 1.2, LI 0.29 vs 1.5, so none held; LinkedIn video (0.86, n=3) is now a negative signal and LinkedIn stays on image. d22 still under 48h: IG 0, FB 0, LI 5.
