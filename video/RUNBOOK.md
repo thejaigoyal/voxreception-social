@@ -2,7 +2,7 @@
 
 Goal: publish ONE short vertical video a week to Instagram (Reel), the Facebook Page (Reel) and the LinkedIn company page (video), made the same way as the hand-made videos v02 and v03: pick an idea from the data, write a short script, generate a 9:16 clip on Higgsfield, add crisp text and the end card, check it, post it.
 
-The daily runbook (`../RUNBOOK.md`) still runs every day. This weekly video is an extra post, so the run publishes at a different hour from the daily post.
+The posting runbook (`../RUNBOOK.md`) runs twice a week, on Tuesday and Saturday. This weekly video is an extra post, so the run publishes at a different hour from the daily post.
 
 ## Tools
 - **Higgsfield** connector (`generate_video`, `estimate_video_cost`, `jobs_wait`, `sandbox_exec`, `media_upload`, `media_confirm`, `balance`). The Higgsfield sandbox has ffmpeg, Pillow, Montserrat and internet access; it does all downloading and editing, because this container can't reach Higgsfield's CDN.

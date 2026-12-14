@@ -1,6 +1,8 @@
 # VoxReception content calendar: Instagram + Facebook
 
-Posts go out daily at 18:30 IST, with the same carousel on both platforms. Week 1 is written and designed (images in `images/<id>/`). Week 2 topics are planned; the daily routine will write and design them.
+**Cadence changed 2026-12-14:** posts now go out twice a week, Tuesday and Saturday at about 18:17 IST, as Reels on Instagram and Facebook and an image on LinkedIn. `posts.json` is the live queue; the table below is the original launch plan, kept for history.
+
+Original plan: posts went out daily at 18:30 IST, with the same carousel on both platforms. Week 1 is written and designed (images in `images/<id>/`). Week 2 topics are planned; the daily routine will write and design them.
 
 | Date | Day | Theme | Topic | Slides | Status |
 |---|---|---|---|---|---|
