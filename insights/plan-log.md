@@ -2,6 +2,14 @@
 
 Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-14: d26 "New enquiries called back while you work"
+- Data: early (tiny audiences), 22 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
+- Last hypothesis (d25, question-hook test): too early to score (under 48h), but the first read is IG Reel reach 23, the best daily Reel so far and over 4x the 5 to beat; FB 0 (Facebook data is a 24h-old cache), LI image reach 2. d23 now scored 0.93: IG 2 vs target 1.5 (held), FB 0.5 vs 1.2 (didn't hold), LI 0.29 vs 1.2 (didn't hold). d24 first read: IG 1, FB 0, LI 3.
+- What's working: Instagram Reels 2.08 (positive signal, n=14) vs carousels 0.33 (negative, n=8); hand-made videos 2.7 (positive, n=12) vs autopilot 1.01 (negative, n=53); 06-12 UTC 2.27 (positive, n=6) and Sunday 1.9 (positive, n=9), both still driven by hand-posted videos.
+- What's not: daily Facebook posts still reach 0-1; daily LinkedIn reach 2-8 apart from d17; use_case pillar, LinkedIn video, 5 slides, 5 hashtags, short captions and Friday negative. Product pillar (1.52, n=45), scene hooks (1.36, n=48) and 3 hashtags (1.05, n=9) all show no clear effect.
+- Today's choice: d26, role test (replication), formats IG reel / FB reel / LI image, question hook, because d25's question hook gave the best first-day Instagram reach yet but it is one post on a Sunday, so repeating it on a Monday with a different topic checks whether the hook or the day did it. Only slide 1 and the caption's opening line changed; Reel, product pillar, 4 slides and 3 hashtags stay the same. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d26 to the front, rewrote its slide 1 and caption opening as a question ("The form filled up overnight. Now what?") and re-rendered it; re-dated d09-d14 in sequence; added d27 "Tomorrow's bookings, reminded tonight" (product, outbound reminder calls with consent and opt-outs, scene hook as the control, 4 slides, 3 hashtags, 97-word caption, closing question, founder-voice LinkedIn, IG/FB Reel) to keep the 7-post buffer.
+
 ## 2026-12-13: d25 "A cancelled slot, filled by a few calls"
 - Data: early (tiny audiences), 21 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
 - Last hypothesis (d24): too early (under 48h). First read: IG Reel reach 1, FB Reel reach 0 (Facebook data is a 24h-old cache), LI image reach 3. d22 now scored 0.12: IG 0 vs target 1.5, FB 0 vs 1.2, LI 0.36 vs 1.2, so none held. d23 (just under 48h) first read: IG 6, FB 1, LI 4.
