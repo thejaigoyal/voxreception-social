@@ -1,6 +1,6 @@
 # Plan log
 
-Newest first. Each daily run adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
+Newest first. Each posting run (Tuesday and Saturday; daily until 2026-12-14) adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
 ## 2026-12-14: d26 "New enquiries called back while you work"
 - Data: early (tiny audiences), 22 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.

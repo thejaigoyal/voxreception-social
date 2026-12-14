@@ -1,6 +1,8 @@
-# Daily posting runbook (followed by the scheduled task)
+# Twice-weekly posting runbook (followed by the scheduled task)
 
-Goal: publish exactly ONE post per day to Instagram, the Facebook Page and the LinkedIn company page, fully automatically. No human approval.
+Goal: publish exactly ONE post per run to Instagram (Reel), the Facebook Page (Reel) and the LinkedIn company page (image by default), fully automatically. No human approval.
+
+Cadence: twice a week, Tuesday and Saturday at about 18:17 IST (Vikas, 2026-12-14; was daily). The weekly video (`video/RUNBOOK.md`) goes out separately on Thursday.
 
 Before writing or picking anything, the run looks at how past posts performed and plans the next post to beat them. Nothing can guarantee engagement, so treat this as data-driven optimisation: keep doing what works, keep testing one new idea at a time, and write down why.
 
@@ -14,7 +16,7 @@ Before writing or picking anything, the run looks at how past posts performed an
 ### 1. Sync
 Clone/pull this repo. Read `content-rules.md` (allowed facts, banned claims, voice), `posts.json`, `published.json`, the latest entries of `insights/plan-log.md`.
 
-If today's UTC date already appears in `published.json`, stop: today's post is out.
+If today's UTC date already appears in `published.json`, stop: today's post is out. If the scheduled task fires on a day other than Tuesday or Saturday (for example a manual run), still publish only one post.
 
 ### 2. Pull insights (Windsor `get_data`)
 Pull the last 30 days (`date_preset: "last_30dT"`) for each account, with exactly these fields:
@@ -45,10 +47,10 @@ Rules for using the data:
 
 ### 4. Plan and re-plan the queue
 The next post is the first post in `posts.json` whose `id` is not in `published.json`. Before publishing it, and for the rest of the unpublished queue:
-- **Re-plan when the data says so.** You may reorder unpublished posts (move the one that best fits the playbook to the front; keep `date` values in sequence after reordering), rewrite hooks, captions, slide text and hashtags, and change their planned format. If the slides change, re-render them. Never touch posts that are already in `published.json`.
-- **Keep a 7-post buffer.** If fewer than 7 unpublished posts exist, write new ones shaped by the playbook:
+- **Re-plan when the data says so.** You may reorder unpublished posts (move the one that best fits the playbook to the front; keep `date` values in sequence on the Tuesday/Saturday cadence after reordering), rewrite hooks, captions, slide text and hashtags, and change their planned format. If the slides change, re-render them. Never touch posts that are already in `published.json`.
+- **Keep a 4-post buffer** (two weeks at two posts a week). If fewer than 4 unpublished posts exist, write new ones shaped by the playbook:
   - Invent topics that don't repeat any used before. Pillars: demo, pain_point, education, use_case, product.
-  - Each post follows the "Engagement pattern" in `content-rules.md` (Vikas, 2026-12-09): 4 or 5 slides `{kicker, headline, body}` (headline under 60 characters, body under 110; slide 1 is the hook and is on screen from the first frame, so make it a scene or a question), a caption under 150 words with the demo-line call to action and then ONE simple question as the last line, 3 hashtags, and a `linkedin_caption` in the founder's first-person voice (no emojis, up to 2 hashtags, closing question, demo line, last line `voxreception.com`). Last slide is always the call to action. Use the next free id (`d15`, `d16`, ...) and dates following the last one.
+  - Each post follows the "Engagement pattern" in `content-rules.md` (Vikas, 2026-12-09): 4 or 5 slides `{kicker, headline, body}` (headline under 60 characters, body under 110; slide 1 is the hook and is on screen from the first frame, so make it a scene or a question), a caption under 150 words with the demo-line call to action and then ONE simple question as the last line, 3 hashtags, and a `linkedin_caption` in the founder's first-person voice (no emojis, up to 2 hashtags, closing question, demo line, last line `voxreception.com`). Last slide is always the call to action. Use the next free id (`d28`, `d29`, ...) and dates on the next free Tuesday or Saturday after the last one.
   - **Quality check every new or rewritten post against `content-rules.md` before saving it.** Reject and rewrite anything with a banned claim, any statistic or percentage, testimonials, customer names, compliance claims, competitor names, or implying a human answers. If a rewrite still fails, skip that topic.
 - **Every unpublished post you create or change gets a `plan` object:**
   ```json

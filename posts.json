@@ -3,7 +3,11 @@
     "name": "VoxReception",
     "cta": "Call our AI receptionist now: +1 (859) 724-5646",
     "site": "voxreception.com",
-    "postTimeIST": "18:30"
+    "postTimeIST": "18:17",
+    "postDays": [
+      "Tue",
+      "Sat"
+    ]
   },
   "posts": [
     {
@@ -1003,7 +1007,7 @@
     },
     {
       "id": "d10",
-      "date": "2026-12-16",
+      "date": "2026-12-19",
       "pillar": "use_case",
       "topic": "Law offices: after-hours new-client calls",
       "slides": [
@@ -1043,7 +1047,7 @@
     },
     {
       "id": "d12",
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "pillar": "education",
       "topic": "Should an AI tell callers it's an AI? Our answer",
       "slides": [
@@ -1083,7 +1087,7 @@
     },
     {
       "id": "d13",
-      "date": "2026-12-18",
+      "date": "2026-12-26",
       "pillar": "product",
       "topic": "Simple pricing: what $350 a month covers",
       "slides": [
@@ -1123,7 +1127,7 @@
     },
     {
       "id": "d14",
-      "date": "2026-12-19",
+      "date": "2026-12-29",
       "pillar": "demo",
       "topic": "Weekend coverage without weekend staff",
       "slides": [
@@ -1210,7 +1214,7 @@
         "planned_at": "2026-12-14"
       },
       "linkedin_caption": "No-shows rarely happen because people don't care. They happen because people forget, and the reminder calls that would have caught it are the job nobody has time for at the end of a long day.\n\nThat's why I built VoxReception to place calls, not just answer them. You upload tomorrow's bookings from customers who agreed to reminders, describe the call, and Vox rings each one, writes down who confirmed or wants to move, and takes anyone who opts out off the list.\n\nHow do you remind clients about tomorrow's appointments today?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
-      "date": "2026-12-20"
+      "date": "2027-01-02"
     }
   ],
   "week2_topics": []
