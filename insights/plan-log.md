@@ -2,6 +2,14 @@
 
 Newest first. Each posting run (Tuesday and Saturday; daily until 2026-12-14) adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-15: d27 "Tomorrow's bookings, reminded tonight"
+- Data: early (tiny audiences), 24 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
+- Last hypothesis (d26, question-hook replication): too early to score (under 48h). First read: IG Reel reach 0, FB Reel reach 1 (Facebook data is a 24h-old cache), LI image reach 7 with 1 like, the best daily LinkedIn read since d17. d25 (first question hook) now scored 2.74: IG 8 vs target 1.5 (held), FB 0 vs 1.2 (didn't hold), LI 0.21 vs 1.2 (didn't hold).
+- What's working: question hooks 1.74 (positive signal, n=3), now the best hook; Instagram Reels 2.16 (positive, n=16) vs carousels 0.33 (negative, n=8); hand-made videos 2.7 (positive, n=12); 06-12 UTC 2.27 and Sunday 1.86 (positive, both driven by hand-posted videos).
+- What's not: daily Facebook posts still reach 0-1, Facebook video negative (1.02, n=23); autopilot posts 1.0 (negative, n=59); use_case pillar 0.72, 5 slides 0.42, 5 hashtags, short captions, LinkedIn video, Saturday and Friday negative. Product pillar (1.46, n=51), scene hooks (1.29, n=51) and 3 hashtags (1.01, n=15) show no clear effect.
+- Today's choice: d27, role exploit, formats IG reel / FB reel / LI image, question hook, because question hooks just became a positive signal, so the best-known pattern is now Reel + question hook + product pillar + 4 slides + 3 hashtags. d26's 0 on Instagram keeps this an exploit with a modest target rather than a sure thing. Target IG 1.5, FB 1.2, LI 1.2.
+- Queue changes: moved d27 to the front and rewrote its slide 1 and caption opening from a scene ("Tomorrow is fully booked.") to a question ("Tomorrow's full. Who will forget?"), re-rendered it; re-dated d09, d10, d12, d13, d14 onto the Tue/Sat cadence (Dec 19 to Jan 2). Buffer after today is 5 posts, so no new posts added. Note: those five older posts predate the engagement pattern (5 slides, 4 hashtags, no closing question, no LinkedIn caption), so they should be rewritten before they go out; next run should start with d09.
+
 ## 2026-12-14: d26 "New enquiries called back while you work"
 - Data: early (tiny audiences), 22 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
 - Last hypothesis (d25, question-hook test): too early to score (under 48h), but the first read is IG Reel reach 23, the best daily Reel so far and over 4x the 5 to beat; FB 0 (Facebook data is a 24h-old cache), LI image reach 2. d23 now scored 0.93: IG 2 vs target 1.5 (held), FB 0.5 vs 1.2 (didn't hold), LI 0.29 vs 1.2 (didn't hold). d24 first read: IG 1, FB 0, LI 3.

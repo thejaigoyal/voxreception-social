@@ -966,8 +966,59 @@
       "date": "2026-12-14"
     },
     {
+      "id": "d27",
+      "pillar": "product",
+      "topic": "Tomorrow's bookings, reminded tonight",
+      "slides": [
+        {
+          "kicker": "THE NIGHT BEFORE, 5 PM",
+          "headline": "Tomorrow's full. Who will forget?",
+          "body": "Someone always forgets. An empty chair and a lost hour, unless someone rings round tonight."
+        },
+        {
+          "kicker": "WHAT VOX DOES",
+          "headline": "Vox calls tomorrow's bookings.",
+          "body": "Upload who is booked and agreed to reminders, describe the call, and Vox rings each one."
+        },
+        {
+          "kicker": "WHAT YOU SEE",
+          "headline": "Confirmed, moved or freed up.",
+          "body": "Every answer is written down. Moves get rebooked, and anyone who opts out comes off the list."
+        },
+        {
+          "kicker": "TRY IT YOURSELF",
+          "headline": "Hear Vox on a real call.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
+        }
+      ],
+      "caption": "Tomorrow is fully booked. Who's going to forget?\n\nSomeone usually does, and that's an empty chair and a lost hour.\n\nVoxReception places calls as well as answering them. Upload tomorrow's bookings from customers who agreed to reminders, describe the call, and it rings each one. Who confirmed, who wants to move and who can't make it is written down for you, so a freed-up slot can go to someone else. Anyone who asks not to be called again comes off the list.\n\nYou close up while the reminders go out.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nHow do you remind clients about tomorrow's appointments?",
+      "hashtags": [
+        "#AIreceptionist",
+        "#smallbusiness",
+        "#appointmentreminders"
+      ],
+      "plan": {
+        "hook_type": "question",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Question hooks are now a positive signal (1.74, n=3; d25 reached 24 on Instagram, the best daily Reel), so d27 switches from a scene to a question opening and keeps the Reel (2.16, n=16, positive), product pillar, 4 slides and 3 hashtags unchanged.",
+        "target": {
+          "instagram_score": 1.5,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-15"
+      },
+      "linkedin_caption": "No-shows rarely happen because people don't care. They happen because people forget, and the reminder calls that would have caught it are the job nobody has time for at the end of a long day.\n\nThat's why I built VoxReception to place calls, not just answer them. You upload tomorrow's bookings from customers who agreed to reminders, describe the call, and Vox rings each one, writes down who confirmed or wants to move, and takes anyone who opts out off the list.\n\nHow do you remind clients about tomorrow's appointments today?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
+      "date": "2026-12-15"
+    },
+    {
       "id": "d09",
-      "date": "2026-12-15",
+      "date": "2026-12-19",
       "pillar": "education",
       "topic": "Myth vs fact: AI receptionists",
       "slides": [
@@ -1007,7 +1058,7 @@
     },
     {
       "id": "d10",
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "pillar": "use_case",
       "topic": "Law offices: after-hours new-client calls",
       "slides": [
@@ -1047,7 +1098,7 @@
     },
     {
       "id": "d12",
-      "date": "2026-12-22",
+      "date": "2026-12-26",
       "pillar": "education",
       "topic": "Should an AI tell callers it's an AI? Our answer",
       "slides": [
@@ -1087,7 +1138,7 @@
     },
     {
       "id": "d13",
-      "date": "2026-12-26",
+      "date": "2026-12-29",
       "pillar": "product",
       "topic": "Simple pricing: what $350 a month covers",
       "slides": [
@@ -1127,7 +1178,7 @@
     },
     {
       "id": "d14",
-      "date": "2026-12-29",
+      "date": "2027-01-02",
       "pillar": "demo",
       "topic": "Weekend coverage without weekend staff",
       "slides": [
@@ -1164,57 +1215,6 @@
         "#weekend",
         "#virtualreceptionist"
       ]
-    },
-    {
-      "id": "d27",
-      "pillar": "product",
-      "topic": "Tomorrow's bookings, reminded tonight",
-      "slides": [
-        {
-          "kicker": "THURSDAY, 5 PM",
-          "headline": "Tomorrow is fully booked.",
-          "body": "Someone always forgets. An empty chair and a lost hour, unless someone rings round tonight."
-        },
-        {
-          "kicker": "WHAT VOX DOES",
-          "headline": "Vox calls tomorrow's bookings.",
-          "body": "Upload who is booked and agreed to reminders, describe the call, and Vox rings each one."
-        },
-        {
-          "kicker": "WHAT YOU SEE",
-          "headline": "Confirmed, moved or freed up.",
-          "body": "Every answer is written down. Moves get rebooked, and anyone who opts out comes off the list."
-        },
-        {
-          "kicker": "TRY IT YOURSELF",
-          "headline": "Hear Vox on a real call.",
-          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
-        }
-      ],
-      "caption": "Thursday, 5 PM. Tomorrow is fully booked, and someone always forgets.\n\nVoxReception places calls as well as answering them. Upload tomorrow's bookings from customers who agreed to reminders, describe the call, and it rings each one. Who confirmed, who wants to move and who can't make it is written down for you, so a freed-up slot can go to someone else. Anyone who asks not to be called again comes off the list.\n\nYou close up while the reminders go out.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nHow do you remind clients about tomorrow's appointments?",
-      "hashtags": [
-        "#AIreceptionist",
-        "#smallbusiness",
-        "#appointmentreminders"
-      ],
-      "plan": {
-        "hook_type": "scene",
-        "formats": {
-          "instagram": "reel",
-          "facebook": "reel",
-          "linkedin": "image"
-        },
-        "role": "exploit",
-        "hypothesis": "Instagram Reels (2.08, n=14) are the one positive format signal, so this reminder-call post keeps the Reel, product pillar, 4 slides and 3 hashtags with a scene hook as the control while the question hook is being retested on d26.",
-        "target": {
-          "instagram_score": 1.5,
-          "facebook_score": 1.2,
-          "linkedin_score": 1.2
-        },
-        "planned_at": "2026-12-14"
-      },
-      "linkedin_caption": "No-shows rarely happen because people don't care. They happen because people forget, and the reminder calls that would have caught it are the job nobody has time for at the end of a long day.\n\nThat's why I built VoxReception to place calls, not just answer them. You upload tomorrow's bookings from customers who agreed to reminders, describe the call, and Vox rings each one, writes down who confirmed or wants to move, and takes anyone who opts out off the list.\n\nHow do you remind clients about tomorrow's appointments today?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
-      "date": "2027-01-02"
     }
   ],
   "week2_topics": []

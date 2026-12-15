@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T12:49:32.330Z",
-  "metricsFetchedAt": "2026-12-14T12:49:32Z",
+  "generatedAt": "2026-12-15T12:52:11.886Z",
+  "metricsFetchedAt": "2026-12-15T12:52:11Z",
   "dataQuality": "early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule",
   "method": {
     "score": "1.0 = typical post on that platform. 0.5 x (reach / platform median reach) + 0.5 x (weighted engagement / platform median engagement). Posts under 48h old are not scored. Scores are capped at 5 when comparing groups.",
@@ -13,7 +13,7 @@
   },
   "baselines": {
     "instagram": {
-      "maturePosts": 22,
+      "maturePosts": 24,
       "medianReach": 1.5,
       "medianEngagement": 0,
       "toBeat": {
@@ -23,7 +23,7 @@
       }
     },
     "facebook": {
-      "maturePosts": 22,
+      "maturePosts": 24,
       "medianReach": 1,
       "medianEngagement": 0,
       "toBeat": {
@@ -33,7 +33,7 @@
       }
     },
     "linkedin": {
-      "maturePosts": 22,
+      "maturePosts": 23,
       "medianReach": 7,
       "medianEngagement": 0,
       "toBeat": {
@@ -151,6 +151,33 @@
         }
       },
       "score": 3.57
+    },
+    {
+      "key": "d25",
+      "postId": "d25",
+      "topic": "A cancelled slot, filled by a few calls",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 8,
+          "reach": 24,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 0,
+          "reach": 0,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.21,
+          "reach": 3,
+          "engagement": 0,
+          "format": "image"
+        }
+      },
+      "score": 2.74
     },
     {
       "key": "d17",
@@ -606,6 +633,33 @@
       "score": 0.28
     },
     {
+      "key": "d24",
+      "postId": "d24",
+      "topic": "A Sunday-night booking email, answered",
+      "pillar": "product",
+      "platforms": {
+        "instagram": {
+          "score": 0.33,
+          "reach": 1,
+          "engagement": 0,
+          "format": "reel"
+        },
+        "facebook": {
+          "score": 0,
+          "reach": 0,
+          "engagement": 0,
+          "format": "video"
+        },
+        "linkedin": {
+          "score": 0.21,
+          "reach": 3,
+          "engagement": 0,
+          "format": "image"
+        }
+      },
+      "score": 0.18
+    },
+    {
       "key": "d22",
       "postId": "d22",
       "topic": "A WhatsApp at 11 PM, answered before morning",
@@ -637,37 +691,37 @@
     "format": [
       {
         "value": "instagram:reel",
-        "posts": 14,
-        "avgScore": 2.08,
-        "lift": 1.58,
+        "posts": 16,
+        "avgScore": 2.16,
+        "lift": 1.67,
         "strength": "positive signal"
       },
       {
         "value": "linkedin:image",
-        "posts": 18,
-        "avgScore": 1.55,
-        "lift": 1.18,
+        "posts": 20,
+        "avgScore": 1.42,
+        "lift": 1.1,
         "strength": "no clear effect"
       },
       {
         "value": "facebook:video",
-        "posts": 21,
-        "avgScore": 1.12,
-        "lift": 0.85,
-        "strength": "no clear effect"
+        "posts": 23,
+        "avgScore": 1.02,
+        "lift": 0.79,
+        "strength": "negative signal"
       },
       {
         "value": "linkedin:video",
         "posts": 3,
         "avgScore": 0.86,
-        "lift": 0.65,
+        "lift": 0.67,
         "strength": "negative signal"
       },
       {
         "value": "instagram:carousel",
         "posts": 8,
         "avgScore": 0.33,
-        "lift": 0.25,
+        "lift": 0.26,
         "strength": "negative signal"
       },
       {
@@ -683,83 +737,90 @@
         "value": "video",
         "posts": 12,
         "avgScore": 2.7,
-        "lift": 2.05,
+        "lift": 2.1,
         "strength": "positive signal"
       },
       {
         "value": "autopilot",
-        "posts": 53,
-        "avgScore": 1.01,
-        "lift": 0.76,
+        "posts": 59,
+        "avgScore": 1,
+        "lift": 0.78,
         "strength": "negative signal"
       }
     ],
     "pillar": [
       {
         "value": "product",
-        "posts": 45,
-        "avgScore": 1.52,
-        "lift": 1.15,
+        "posts": 51,
+        "avgScore": 1.46,
+        "lift": 1.13,
         "strength": "no clear effect"
       },
       {
         "value": "pain_point",
         "posts": 3,
         "avgScore": 1.13,
-        "lift": 0.86,
+        "lift": 0.88,
         "strength": "no clear effect"
       },
       {
         "value": "demo",
         "posts": 6,
         "avgScore": 1.1,
-        "lift": 0.83,
+        "lift": 0.85,
         "strength": "no clear effect"
       },
       {
         "value": "use_case",
         "posts": 9,
         "avgScore": 0.72,
-        "lift": 0.55,
+        "lift": 0.56,
         "strength": "negative signal"
       },
       {
         "value": "education",
         "posts": 2,
         "avgScore": 0.42,
-        "lift": 0.31,
+        "lift": 0.32,
         "strength": "too few posts"
       }
     ],
     "hook": [
       {
-        "value": "scene",
-        "posts": 48,
-        "avgScore": 1.36,
-        "lift": 1.03,
-        "strength": "no clear effect"
+        "value": "question",
+        "posts": 3,
+        "avgScore": 1.74,
+        "lift": 1.35,
+        "strength": "positive signal"
       },
       {
         "value": "statement",
         "posts": 15,
         "avgScore": 1.31,
-        "lift": 0.99,
+        "lift": 1.02,
+        "strength": "no clear effect"
+      },
+      {
+        "value": "scene",
+        "posts": 51,
+        "avgScore": 1.29,
+        "lift": 1,
         "strength": "no clear effect"
       },
       {
         "value": "number",
         "posts": 2,
         "avgScore": 0.42,
-        "lift": 0.31,
+        "lift": 0.32,
         "strength": "too few posts"
       }
     ],
     "slides": [
       {
         "value": "4 slides",
-        "posts": 48,
-        "avgScore": 1.07,
-        "lift": 1.06,
+        "posts": 54,
+        "avgScore": 1.06,
+        "lift": 1.05,
         "strength": "no clear effect"
       },
       {
@@ -775,21 +836,21 @@
         "value": "4 hashtags",
         "posts": 44,
         "avgScore": 1.2,
-        "lift": 1.06,
+        "lift": 1.08,
         "strength": "no clear effect"
       },
       {
         "value": "3 hashtags",
-        "posts": 9,
-        "avgScore": 1.05,
-        "lift": 0.92,
+        "posts": 15,
+        "avgScore": 1.01,
+        "lift": 0.91,
         "strength": "no clear effect"
       },
       {
         "value": "5 hashtags",
         "posts": 6,
         "avgScore": 0.77,
-        "lift": 0.67,
+        "lift": 0.68,
         "strength": "negative signal"
       }
     ],
@@ -798,21 +859,21 @@
         "value": "medium (50-80 words)",
         "posts": 24,
         "avgScore": 1.27,
-        "lift": 1.12,
+        "lift": 1.14,
         "strength": "no clear effect"
       },
       {
         "value": "long (>80 words)",
-        "posts": 24,
-        "avgScore": 1.11,
-        "lift": 0.98,
+        "posts": 30,
+        "avgScore": 1.08,
+        "lift": 0.96,
         "strength": "no clear effect"
       },
       {
         "value": "short (<50 words)",
         "posts": 11,
         "avgScore": 0.9,
-        "lift": 0.79,
+        "lift": 0.8,
         "strength": "negative signal"
       }
     ],
@@ -821,13 +882,13 @@
         "value": "06-12 UTC",
         "posts": 6,
         "avgScore": 2.27,
-        "lift": 1.72,
+        "lift": 1.76,
         "strength": "positive signal"
       },
       {
         "value": "12-18 UTC",
-        "posts": 59,
-        "avgScore": 1.22,
+        "posts": 65,
+        "avgScore": 1.2,
         "lift": 0.93,
         "strength": "no clear effect"
       }
@@ -835,51 +896,51 @@
     "weekday": [
       {
         "value": "Sun",
-        "posts": 9,
-        "avgScore": 1.9,
+        "posts": 12,
+        "avgScore": 1.86,
         "lift": 1.44,
         "strength": "positive signal"
-      },
-      {
-        "value": "Sat",
-        "posts": 6,
-        "avgScore": 1.46,
-        "lift": 1.1,
-        "strength": "no clear effect"
       },
       {
         "value": "Mon",
         "posts": 6,
         "avgScore": 1.4,
-        "lift": 1.06,
+        "lift": 1.08,
         "strength": "no clear effect"
       },
       {
         "value": "Tue",
         "posts": 12,
         "avgScore": 1.37,
-        "lift": 1.04,
+        "lift": 1.06,
         "strength": "no clear effect"
       },
       {
         "value": "Thu",
         "posts": 14,
         "avgScore": 1.31,
-        "lift": 0.99,
+        "lift": 1.02,
         "strength": "no clear effect"
       },
       {
         "value": "Wed",
         "posts": 9,
         "avgScore": 1.17,
-        "lift": 0.89,
+        "lift": 0.91,
         "strength": "no clear effect"
+      },
+      {
+        "value": "Sat",
+        "posts": 9,
+        "avgScore": 1.03,
+        "lift": 0.8,
+        "strength": "negative signal"
       },
       {
         "value": "Fri",
         "posts": 9,
         "avgScore": 0.69,
-        "lift": 0.52,
+        "lift": 0.54,
         "strength": "negative signal"
       }
     ]
@@ -889,7 +950,7 @@
     "pain_point": 1,
     "education": 1,
     "use_case": 3,
-    "product": 13
+    "product": 14
   },
   "videoCoverage": [
     {
@@ -924,39 +985,21 @@
   "immature": [
     {
       "platform": "instagram",
-      "postId": "d24",
-      "platformId": "18177556225500143",
-      "ageHours": 48
-    },
-    {
-      "platform": "instagram",
-      "postId": "d25",
-      "platformId": "18041433593854543",
+      "postId": "d26",
+      "platformId": "18137258842837518",
       "ageHours": 24
     },
     {
       "platform": "facebook",
-      "postId": "d24",
-      "platformId": "1466103719920801_122116245189551175",
-      "ageHours": 48
-    },
-    {
-      "platform": "facebook",
-      "postId": "d25",
-      "platformId": "1466103719920801_122116558455551175",
+      "postId": "d26",
+      "platformId": "1466103719920801_122116867695551175",
       "ageHours": 24
     },
     {
       "platform": "linkedin",
-      "postId": "d24",
-      "platformId": "7537499371018412032",
-      "ageHours": 60.8
-    },
-    {
-      "platform": "linkedin",
-      "postId": "d25",
-      "platformId": "7537861924189937664",
-      "ageHours": 36.8
+      "postId": "d26",
+      "platformId": "7538224366396825600",
+      "ageHours": 36.9
     }
   ]
 }
