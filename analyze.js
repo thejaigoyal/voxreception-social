@@ -45,6 +45,9 @@ const platforms = {
     // Saves, shares and follows signal stronger intent than likes, so they weigh more.
     engagement: n(r.media_like_count) + 2 * n(r.media_comments_count) + 3 * n(r.media_saved) + 3 * n(r.media_shares) + 4 * n(r.media_follows) + n(r.media_profile_visits),
     detail: { likes: n(r.media_like_count), comments: n(r.media_comments_count), saves: n(r.media_saved), shares: n(r.media_shares), follows: n(r.media_follows), profileVisits: n(r.media_profile_visits) },
+    // Retention (Reels only): share of viewers gone within 3 seconds, and average watch in seconds. null when Instagram doesn't report it.
+    skipRate: typeof r.media_reel_skip_rate === 'number' ? r.media_reel_skip_rate : null,
+    avgWatchSec: typeof r.media_reel_avg_watch_time === 'number' ? round(r.media_reel_avg_watch_time / 1000, 1) : null,
   })),
   facebook: (metrics.facebook || []).map((r) => ({
     platformId: String(r.post_id),
@@ -83,10 +86,20 @@ const hookType = (post) => {
   const h = post?.slides?.[0]?.headline || '';
   if (/\?\s*$/.test(h)) return 'question';
   if (/^["“]/.test(h)) return 'caller_quote';
+  if (/^pov\b/i.test(h)) return 'pov';
+  if (/\b(try to|bet you|can you|stump|confuse)\b/i.test(h)) return 'challenge';
   if (/\b(myth|mistake|wrong|stop|never)\b/i.test(h)) return 'contrarian';
   if (/^(it'?s \d|you'?re |\d{1,2}(:\d\d)?\s?(am|pm)\b)/i.test(h) || /,.*,/.test(h)) return 'scene';
   if (/\d/.test(h)) return 'number';
   return 'statement';
+};
+const ctaType = (post) => {
+  if (post?.plan?.cta_type) return post.plan.cta_type;
+  const c = post?.caption || '';
+  if (/\bcomment\b/i.test(c)) return 'comment_word';
+  if (/\btag\b/i.test(c)) return 'tag_owner';
+  if (/voxreception\.com/i.test(c) && !/724-5646/.test(c)) return 'visit_site';
+  return 'call_demo';
 };
 const captionBucket = (c = '') => { const w = c.split(/\s+/).filter(Boolean).length; return w < 50 ? 'short (<50 words)' : w <= 80 ? 'medium (50-80 words)' : 'long (>80 words)'; };
 const hasTime = (iso) => /T\d{2}:/.test(String(iso || ''));
@@ -173,6 +186,20 @@ const totalMature = scored.length;
 const typicalReach = median(Object.values(baselines).filter((b) => b.maturePosts).map((b) => b.medianReach));
 const dataQuality = totalMature < 15 || typicalReach < 20 ? 'early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule' : totalMature < 45 ? 'moderate: signals with 3+ posts are worth acting on' : 'good';
 
+// ---------- audience, retention and the recent-pattern check ----------
+const followersNow = metrics.followers || null;
+const followerHistory = readJson(path.join(outDir, 'followers.json'), []);
+const firstFollowers = followerHistory[0] || null;
+const igById = Object.fromEntries(platforms.instagram.map((r) => [r.platformId, r]));
+const retention = published
+  .filter((e) => e.instagramMediaId && igById[String(e.instagramMediaId)])
+  .map((e) => { const r = igById[String(e.instagramMediaId)]; return { postId: e.id, publishedAt: e.publishedAt, source: videoIds.has(e.id) ? 'video' : 'autopilot', reach: r.reach, skipRate: r.skipRate, avgWatchSec: r.avgWatchSec }; })
+  .filter((x) => x.skipRate !== null || x.avgWatchSec !== null)
+  .sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+const recentDaily = daily.filter((e) => postById[e.id]).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt)).slice(0, 5)
+  .map((e) => { const p = postById[e.id]; return { postId: e.id, hook: hookType(p), opening: (p.slides?.[0]?.headline || '').replace(/\n/g, ' '), pillar: p.pillar, cta: ctaType(p) }; });
+const productInLast5 = recentDaily.filter((p) => p.pillar === 'product').length;
+
 const report = {
   generatedAt: new Date().toISOString(),
   metricsFetchedAt: metrics.fetchedAt,
@@ -187,12 +214,25 @@ const report = {
   features,
   coverage,
   videoCoverage,
+  followers: { now: followersNow, first: firstFollowers },
+  retention,
+  recentPattern: { last5: recentDaily, productInLast5 },
   immature: rows.filter((r) => !r.mature).map((r) => ({ platform: r.platform, postId: r.postId, platformId: r.platformId, ageHours: round(ageHours(r.publishedAt), 1) })),
 };
 
 // ---------- markdown summary for the planner and for humans ----------
 const md = [];
 md.push(`# Performance report`, '', `Metrics fetched ${metrics.fetchedAt}. Data quality: **${dataQuality}**.`, '');
+md.push('## Audience', '');
+if (followersNow) {
+  const d = (k) => (firstFollowers && typeof firstFollowers[k] === 'number' ? ` (${followersNow[k] - firstFollowers[k] >= 0 ? '+' : ''}${followersNow[k] - firstFollowers[k]} since ${firstFollowers.date})` : '');
+  md.push(`Followers: Instagram ${followersNow.instagram}${d('instagram')} · Facebook ${followersNow.facebook}${d('facebook')} · LinkedIn ${followersNow.linkedin}${d('linkedin')}`, '');
+} else md.push('No follower counts in this metrics pull.', '');
+md.push('## Instagram retention (newest first)', '', 'Skip rate = share of viewers gone within 3 seconds. Lower is better; the goal is under 60%.', '', '| Post | Source | Reach | Skip rate | Avg watch (s) |', '|---|---|---|---|---|');
+for (const r of retention.slice(0, 10)) md.push(`| ${r.postId} | ${r.source} | ${r.reach} | ${r.skipRate === null ? '-' : Math.round(r.skipRate * 100) + '%'} | ${r.avgWatchSec ?? '-'} |`);
+md.push('', '## Recent pattern check (the next post must not repeat these)', '', '| Post | Hook | Opening line | Pillar | Call to action |', '|---|---|---|---|---|');
+for (const p of recentDaily) md.push(`| ${p.postId} | ${p.hook} | ${p.opening} | ${p.pillar} | ${p.cta} |`);
+md.push('', `Product pillar in the last 5 posts: ${productInLast5} (limit 2).`, '');
 md.push(`## Score to beat (median of the last ${BASELINE_WINDOW} mature posts)`, '', '| Platform | Mature posts | Reach to beat | Weighted engagement to beat |', '|---|---|---|---|');
 for (const [pl, b] of Object.entries(baselines)) md.push(`| ${pl} | ${b.maturePosts} | ${b.toBeat.reach} | ${b.toBeat.engagement} |`);
 md.push('', '## Best and worst posts (score 1.0 = typical)', '', '| Post | Topic | Score | Per platform |', '|---|---|---|---|');

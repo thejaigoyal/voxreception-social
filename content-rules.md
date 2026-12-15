@@ -34,6 +34,18 @@ The automated content engine may only state what is listed under "Allowed facts"
 - Hashtags: 3, short and specific to the post (one broad like #smallbusiness, one industry, one product like #AIreceptionist). Never more than 4.
 - LinkedIn: written in the founder's first-person voice ("I", not "we" or "VoxReception does"): a short personal observation about the problem, why I'm building Vox to fix it, one line on how it works, then the same kind of closing question, the demo line and voxreception.com. No emojis, up to 2 hashtags. Written so Vikas can also paste it unchanged on Vikas's personal profile. Still bound by every rule above: no stats, no customer stories, no invented anecdotes presented as real events.
 
+## Reach and variety rules (Vikas approved, 2026-12-15)
+Why: on 15 Dec the accounts had 1 Instagram follower, 0 Facebook followers and 27 LinkedIn followers, and 77% to 100% of Instagram viewers skipped the autopilot Reels within 3 seconds (average watch 1 to 3 seconds). The hand-made videos held viewers for 18 to 52 seconds. These rules aim at being watched and followed, not just at posting.
+- **Real footage beats text slides.** Tuesday is a demo-call clip when an unused recording is in `video/demo-calls/` (see its README); otherwise a slideshow Reel. Saturday is a slideshow Reel or, when Vikas has dropped one in, a founder-to-camera clip. Thursday stays the weekly Higgsfield video.
+- **Reel length 7 to 15 seconds.** Slideshow Reels use 3 or 4 slides (about 3 seconds each); the picture moves from the first frame (render.js adds a slow push-in), and every Reel carries the music bed.
+- **Hook rotation.** Never use the same hook type two posts in a row, and never reuse an opening pattern from the last 3 posts (for example no more "X happened. Now what?" twice running). Hook types to rotate: `caller_quote` (a line a caller says, heard or shown), `pov` ("POV: you're mid-haircut and the phone rings"), `contrarian` ("Voicemail is where customers go to leave"), `challenge` ("Try to confuse my AI receptionist"), `question` (to the viewer), `scene`. Hooks still follow every Banned rule: no stats, no invented customer stories.
+- **Topic mix.** The `product` pillar is at most 2 of any 5 consecutive posts. Use-case posts name one trade (salon, dental clinic, plumber/HVAC, law office, restaurant) in the first line so that audience recognises itself.
+- **Call to action rotation.** Rotate across: call the demo line; comment a word (for example "DEMO") to get the demo number; tag a business owner who misses calls; visit voxreception.com. Never the same one two posts in a row. The demo line stays in every caption.
+- **Closing question.** Still one easy question at the end, but make it a little opinionated or fun to answer (for example "Voicemail or a missed call: which annoys you more?"), not a survey question.
+- **LinkedIn handoff.** Each run's summary includes the LinkedIn caption so Vikas can paste it on his personal profile, which reaches far more people than the company page.
+- **Comments first.** Each run lists new Instagram comments and DMs from the last few days in its summary so they get a reply the same day. The autopilot never replies on its own.
+- **No paid boosts.** The autopilot never boosts or spends money; Vikas has put the boost test on hold.
+
 ## Platform formats
 - Instagram: Reel only, caption under 150 words, 3 hashtags.
 - Facebook: the same Reel as Instagram, same caption without hashtags.

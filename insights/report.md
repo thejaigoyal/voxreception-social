@@ -2,6 +2,39 @@
 
 Metrics fetched 2026-12-15T12:52:11Z. Data quality: **early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule**.
 
+## Audience
+
+Followers: Instagram 1 (+0 since 2026-12-15) · Facebook 0 (+0 since 2026-12-15) · LinkedIn 27 (+0 since 2026-12-15)
+
+## Instagram retention (newest first)
+
+Skip rate = share of viewers gone within 3 seconds. Lower is better; the goal is under 60%.
+
+| Post | Source | Reach | Skip rate | Avg watch (s) |
+|---|---|---|---|---|
+| d25 | autopilot | 24 | 96% | 1.1 |
+| d24 | autopilot | 1 | 100% | 0.8 |
+| d23 | autopilot | 6 | 100% | 1.1 |
+| w02 | video | 52 | 92% | 1.7 |
+| d21 | autopilot | 3 | 100% | 3.8 |
+| d20 | autopilot | 5 | 80% | 2.7 |
+| d19 | autopilot | 13 | 77% | 2.9 |
+| d18 | autopilot | 5 | 86% | 5.1 |
+| d17 | autopilot | 10 | 90% | 1.7 |
+| d16 | autopilot | 4 | 75% | 3.8 |
+
+## Recent pattern check (the next post must not repeat these)
+
+| Post | Hook | Opening line | Pillar | Call to action |
+|---|---|---|---|---|
+| d27 | question | Tomorrow's full. Who will forget? | product | call_demo |
+| d26 | question | The form filled up overnight. Now what? | product | call_demo |
+| d25 | question | A 2 PM slot just opened up. Now what? | product | call_demo |
+| d24 | scene | An email lands: “Any slots Tuesday?” | product | call_demo |
+| d23 | scene | A caller hits voicemail. Hangs up. | product | call_demo |
+
+Product pillar in the last 5 posts: 5 (limit 2).
+
 ## Score to beat (median of the last 7 mature posts)
 
 | Platform | Mature posts | Reach to beat | Weighted engagement to beat |
@@ -47,7 +80,7 @@ Metrics fetched 2026-12-15T12:52:11Z. Data quality: **early: few posts and tiny 
 
 **pillar**: product 1.46 (n=51, no clear effect) · pain_point 1.13 (n=3, no clear effect) · demo 1.1 (n=6, no clear effect) · use_case 0.72 (n=9, negative signal) · education 0.42 (n=2, too few posts)
 
-**hook**: question 1.74 (n=3, positive signal) · statement 1.31 (n=15, no clear effect) · scene 1.29 (n=51, no clear effect) · number 0.42 (n=2, too few posts)
+**hook**: question 1.74 (n=3, positive signal) · statement 1.54 (n=12, no clear effect) · scene 1.29 (n=51, no clear effect) · number 0.42 (n=2, too few posts) · challenge 0.42 (n=3, negative signal)
 
 **slides**: 4 slides 1.06 (n=54, no clear effect) · 5 slides 0.42 (n=5, negative signal)
 
@@ -61,7 +94,7 @@ Metrics fetched 2026-12-15T12:52:11Z. Data quality: **early: few posts and tiny 
 
 ## Pillars published so far
 
-demo: 2 · pain_point: 1 · education: 1 · use_case: 3 · product: 14
+demo: 2 · pain_point: 1 · education: 1 · use_case: 3 · product: 15
 
 ## Videos published so far
 
