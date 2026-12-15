@@ -65,15 +65,22 @@ li span{display:block;font-family:'JetBrains Mono',monospace;font-size:20px;lett
     await page.setContent(summaryHtml(post), { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     await page.screenshot({ path: path.join(dir, 'summary.jpg'), type: 'jpeg', quality: 90 });
-    // Facebook slideshow video: each slide ~3.5s with a short crossfade
-    const n = post.slides.length, d = 3.5, f = 0.5;
-    const inputs = post.slides.map((_, i) => `-loop 1 -t ${d} -i ${path.join(dir, `slide-${i+1}.jpg`)}`).join(' ');
-    let chain = '', last = '[0:v]', off = 0;
-    for (let i = 1; i < n; i++) { off += d - f; chain += `${last}[${i}:v]xfade=transition=fade:duration=${f}:offset=${off.toFixed(2)}[v${i}];`; last = `[v${i}]`; }
-    const filter = n > 1 ? `${chain}${last}format=yuv420p[out]` : `[0:v]format=yuv420p[out]`;
-    require('child_process').execSync(`ffmpeg -y -loglevel error ${inputs} -filter_complex "${filter}" -map "[out]" -r 30 -c:v libx264 -preset medium -crf 20 -movflags +faststart ${path.join(dir, 'slideshow.mp4')}`);
-    // 9:16 Reel version for Instagram and Facebook Reels: the 4:5 slideshow centred on the slide background colour, with a silent audio track
-    require('child_process').execSync(`ffmpeg -y -loglevel error -i ${path.join(dir, 'slideshow.mp4')} -f lavfi -i anullsrc=r=48000:cl=stereo -vf "pad=1080:1920:0:285:color=0x0A0B0F,format=yuv420p" -map 0:v -map 1:a -shortest -r 30 -c:v libx264 -preset medium -crf 20 -c:a aac -movflags +faststart ${path.join(dir, 'reel.mp4')}`);
+    // Slideshow video (4:5): ~3s per slide with a short crossfade and a slow push-in, so the picture moves from the very first frame.
+    // Static slides read as an ad and were skipped within 3 seconds by 77-100% of Instagram viewers (Dec 2026 audit).
+    const n = post.slides.length, d = 3.0, f = 0.4, fps = 30, frames = Math.round(d * fps);
+    const inputs = post.slides.map((_, i) => `-loop 1 -framerate ${fps} -t ${d} -i ${path.join(dir, `slide-${i+1}.jpg`)}`).join(' ');
+    let chain = '';
+    for (let i = 0; i < n; i++) chain += `[${i}:v]scale=1188:1485,zoompan=z='1.0+0.05*on/${frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1350:fps=${fps},setsar=1[z${i}];`;
+    let last = '[z0]', off = 0;
+    for (let i = 1; i < n; i++) { off += d - f; chain += `${last}[z${i}]xfade=transition=slideleft:duration=${f}:offset=${off.toFixed(2)}[v${i}];`; last = `[v${i}]`; }
+    const filter = `${chain}${last}format=yuv420p[out]`;
+    require('child_process').execSync(`ffmpeg -y -loglevel error ${inputs} -filter_complex "${filter}" -map "[out]" -r ${fps} -c:v libx264 -preset medium -crf 20 -movflags +faststart ${path.join(dir, 'slideshow.mp4')}`);
+    // 9:16 Reel version for Instagram and Facebook Reels: the 4:5 slideshow centred on the slide background colour.
+    // Music: if assets/music/bed.mp3 (or .m4a) exists it is mixed in; otherwise the track is silent and the runbook adds the music bed before publishing.
+    const bed = ['assets/music/bed.mp3', 'assets/music/bed.m4a'].map((b) => path.join(__dirname, b)).find((b) => fs.existsSync(b));
+    const audioIn = bed ? `-stream_loop -1 -i ${bed}` : '-f lavfi -i anullsrc=r=48000:cl=stereo';
+    const audioMap = bed ? '-map 1:a -af "afade=t=out:st=' + (n * d - (n - 1) * f - 1).toFixed(2) + ':d=1"' : '-map 1:a';
+    require('child_process').execSync(`ffmpeg -y -loglevel error -i ${path.join(dir, 'slideshow.mp4')} ${audioIn} -vf "pad=1080:1920:0:285:color=0x0A0B0F,format=yuv420p" -map 0:v ${audioMap} -shortest -r ${fps} -c:v libx264 -preset medium -crf 20 -c:a aac -movflags +faststart ${path.join(dir, 'reel.mp4')}`);
     console.log('rendered', post.id, post.slides.length);
   }
   await browser.close();

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:52:11.886Z",
+  "generatedAt": "2026-12-15T14:07:56.197Z",
   "metricsFetchedAt": "2026-12-15T12:52:11Z",
   "dataQuality": "early: few posts and tiny audiences, so treat every signal as a hypothesis to test, not a rule",
   "method": {
@@ -795,9 +795,9 @@
       },
       {
         "value": "statement",
-        "posts": 15,
-        "avgScore": 1.31,
-        "lift": 1.02,
+        "posts": 12,
+        "avgScore": 1.54,
+        "lift": 1.19,
         "strength": "no clear effect"
       },
       {
@@ -813,6 +813,13 @@
         "avgScore": 0.42,
         "lift": 0.32,
         "strength": "too few posts"
+      },
+      {
+        "value": "challenge",
+        "posts": 3,
+        "avgScore": 0.42,
+        "lift": 0.33,
+        "strength": "negative signal"
       }
     ],
     "slides": [
@@ -950,7 +957,7 @@
     "pain_point": 1,
     "education": 1,
     "use_case": 3,
-    "product": 14
+    "product": 15
   },
   "videoCoverage": [
     {
@@ -982,6 +989,181 @@
       "publishedAt": "2026-12-10T08:04:00Z"
     }
   ],
+  "followers": {
+    "now": {
+      "instagram": 1,
+      "facebook": 0,
+      "linkedin": 27
+    },
+    "first": {
+      "date": "2026-12-15",
+      "instagram": 1,
+      "facebook": 0,
+      "linkedin": 27
+    }
+  },
+  "retention": [
+    {
+      "postId": "d25",
+      "publishedAt": "2026-12-13T12:52:00Z",
+      "source": "autopilot",
+      "reach": 24,
+      "skipRate": 0.957,
+      "avgWatchSec": 1.1
+    },
+    {
+      "postId": "d24",
+      "publishedAt": "2026-12-12T12:51:00Z",
+      "source": "autopilot",
+      "reach": 1,
+      "skipRate": 1,
+      "avgWatchSec": 0.8
+    },
+    {
+      "postId": "d23",
+      "publishedAt": "2026-12-11T12:51:00Z",
+      "source": "autopilot",
+      "reach": 6,
+      "skipRate": 1,
+      "avgWatchSec": 1.1
+    },
+    {
+      "postId": "w02",
+      "publishedAt": "2026-12-10T08:04:00Z",
+      "source": "video",
+      "reach": 52,
+      "skipRate": 0.92,
+      "avgWatchSec": 1.7
+    },
+    {
+      "postId": "d21",
+      "publishedAt": "2026-12-09T12:51:00Z",
+      "source": "autopilot",
+      "reach": 3,
+      "skipRate": 1,
+      "avgWatchSec": 3.8
+    },
+    {
+      "postId": "d20",
+      "publishedAt": "2026-12-08T12:51:00Z",
+      "source": "autopilot",
+      "reach": 5,
+      "skipRate": 0.8,
+      "avgWatchSec": 2.7
+    },
+    {
+      "postId": "d19",
+      "publishedAt": "2026-12-07T12:55:00Z",
+      "source": "autopilot",
+      "reach": 13,
+      "skipRate": 0.769,
+      "avgWatchSec": 2.9
+    },
+    {
+      "postId": "d18",
+      "publishedAt": "2026-12-06T12:52:00Z",
+      "source": "autopilot",
+      "reach": 5,
+      "skipRate": 0.857,
+      "avgWatchSec": 5.1
+    },
+    {
+      "postId": "d17",
+      "publishedAt": "2026-12-05T12:51:00Z",
+      "source": "autopilot",
+      "reach": 10,
+      "skipRate": 0.9,
+      "avgWatchSec": 1.7
+    },
+    {
+      "postId": "d16",
+      "publishedAt": "2026-12-04T12:52:00Z",
+      "source": "autopilot",
+      "reach": 4,
+      "skipRate": 0.75,
+      "avgWatchSec": 3.8
+    },
+    {
+      "postId": "d15",
+      "publishedAt": "2026-12-03T12:53:00Z",
+      "source": "autopilot",
+      "reach": 6,
+      "skipRate": 0.8,
+      "avgWatchSec": 3
+    },
+    {
+      "postId": "w01",
+      "publishedAt": "2026-12-03T10:24:16Z",
+      "source": "video",
+      "reach": 1,
+      "skipRate": 0,
+      "avgWatchSec": 14.9
+    },
+    {
+      "postId": "d11",
+      "publishedAt": "2026-12-02T12:58:00Z",
+      "source": "autopilot",
+      "reach": 2,
+      "skipRate": 0.5,
+      "avgWatchSec": 52.5
+    },
+    {
+      "postId": "v03",
+      "publishedAt": "2026-11-29T13:40:00Z",
+      "source": "video",
+      "reach": 9,
+      "skipRate": 0.462,
+      "avgWatchSec": 21.4
+    },
+    {
+      "postId": "v02",
+      "publishedAt": "2026-11-24T13:57:00Z",
+      "source": "video",
+      "reach": 1,
+      "skipRate": 0,
+      "avgWatchSec": 18.1
+    }
+  ],
+  "recentPattern": {
+    "last5": [
+      {
+        "postId": "d27",
+        "hook": "question",
+        "opening": "Tomorrow's full. Who will forget?",
+        "pillar": "product",
+        "cta": "call_demo"
+      },
+      {
+        "postId": "d26",
+        "hook": "question",
+        "opening": "The form filled up overnight. Now what?",
+        "pillar": "product",
+        "cta": "call_demo"
+      },
+      {
+        "postId": "d25",
+        "hook": "question",
+        "opening": "A 2 PM slot just opened up. Now what?",
+        "pillar": "product",
+        "cta": "call_demo"
+      },
+      {
+        "postId": "d24",
+        "hook": "scene",
+        "opening": "An email lands: “Any slots Tuesday?”",
+        "pillar": "product",
+        "cta": "call_demo"
+      },
+      {
+        "postId": "d23",
+        "hook": "scene",
+        "opening": "A caller hits voicemail. Hangs up.",
+        "pillar": "product",
+        "cta": "call_demo"
+      }
+    ],
+    "productInLast5": 5
+  },
   "immature": [
     {
       "platform": "instagram",

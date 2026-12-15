@@ -16,7 +16,9 @@
       "media_saved": 0,
       "media_shares": 1,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0,
+      "media_reel_avg_watch_time": 18102
     },
     {
       "media_id": "18139499605639387",
@@ -100,7 +102,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.462,
+      "media_reel_avg_watch_time": 21353
     },
     {
       "media_id": "18139838953631117",
@@ -156,7 +160,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.5,
+      "media_reel_avg_watch_time": 52549
     },
     {
       "media_id": "17950207494362793",
@@ -170,7 +176,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.8,
+      "media_reel_avg_watch_time": 2983
     },
     {
       "media_id": "17999929488049789",
@@ -184,7 +192,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0,
+      "media_reel_avg_watch_time": 14904
     },
     {
       "media_id": "18142131121799251",
@@ -198,7 +208,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.75,
+      "media_reel_avg_watch_time": 3793
     },
     {
       "media_id": "17954498283352856",
@@ -212,7 +224,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.9,
+      "media_reel_avg_watch_time": 1669
     },
     {
       "media_id": "17920478106537986",
@@ -226,7 +240,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.857,
+      "media_reel_avg_watch_time": 5066
     },
     {
       "media_id": "17906331012612070",
@@ -240,7 +256,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.769,
+      "media_reel_avg_watch_time": 2868
     },
     {
       "media_id": "18133207960883710",
@@ -254,7 +272,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.8,
+      "media_reel_avg_watch_time": 2660
     },
     {
       "media_id": "18106630556166757",
@@ -268,7 +288,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 1,
+      "media_reel_avg_watch_time": 3798
     },
     {
       "media_id": "18362233765170624",
@@ -296,7 +318,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.92,
+      "media_reel_avg_watch_time": 1695
     },
     {
       "media_id": "18395179162229678",
@@ -310,7 +334,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 1,
+      "media_reel_avg_watch_time": 1088
     },
     {
       "media_id": "18177556225500143",
@@ -324,7 +350,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 1,
+      "media_reel_avg_watch_time": 767
     },
     {
       "media_id": "18041433593854543",
@@ -338,7 +366,9 @@
       "media_saved": 0,
       "media_shares": 0,
       "media_follows": null,
-      "media_profile_visits": null
+      "media_profile_visits": null,
+      "media_reel_skip_rate": 0.957,
+      "media_reel_avg_watch_time": 1093
     },
     {
       "media_id": "18137258842837518",
@@ -995,5 +1025,10 @@
       "share_clicks_count": 0,
       "share_engagement_rate": 0.1429
     }
-  ]
+  ],
+  "followers": {
+    "instagram": 1,
+    "facebook": 0,
+    "linkedin": 27
+  }
 }
