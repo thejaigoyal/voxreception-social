@@ -2,6 +2,12 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-17: w03 "POV: mid-haircut in Christmas week"
+- Data: early (tiny audiences). Followers IG 1, FB 0, LI 27 (no change since 15 Dec). Best videos so far: v02 18.26, w02 9.1, w01 4.17, v03 4.07; videos 2.86 vs autopilot 1.13 (positive signal, n=12). Best daily topics: d25 "A cancelled slot" 4.07 (IG reach 24), d17 3.05 (LI reach 51). No Instagram comments in the last 30 days.
+- Last video hypothesis (w02): held on Instagram (26 vs target 2.0, reach 52, best Reel yet), didn't hold on Facebook (1 vs 1.5) or LinkedIn (0.29 vs 1.5). The closing question got no comments. Retention is the weak spot: 92% skipped within 3 s, average watch 1.7 s.
+- Today's idea: hair salon in Christmas week (first salon video), role test, hook pov ("POV: mid-haircut / and the phone won't stop."), filmed first-person, pillar use_case, CTA tag a salon owner. Because retention is now the main thing to fix and every video so far used a scene hook (scene hooks 1.48, no clear effect, n=51); the variety rules also rule out another product post (5 of the last 5) and a question hook (last 3). Posted 08 UTC on a Thursday (06-12 UTC positive signal, n=6). Target IG 2.0, FB 1.5, LI 1.2; IG skip rate under 85%, average watch over 3 s.
+- Cost: 12 credits (Seedance 2.0 Mini; music bed reused), balance left 588.
+
 ## 2026-12-10: w02 published
 - Posted the ready reel as-is after Vikas merged PR 3 (08:01 UTC). Instagram Reel 18155129158564625, Facebook Reel 1466103719920801_122115554475551175, LinkedIn video urn:li:ugcPost:7536702341782261760. No new credits.
 
