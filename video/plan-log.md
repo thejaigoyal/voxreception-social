@@ -2,6 +2,9 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-17: w03 published
+- Instagram Reel 18364596376173306, Facebook Reel 1466103719920801_122117707731551175, LinkedIn video urn:li:ugcPost:7539238875085537280.
+
 ## 2026-12-17: w03 "POV: mid-haircut in Christmas week"
 - Data: early (tiny audiences). Followers IG 1, FB 0, LI 27 (no change since 15 Dec). Best videos so far: v02 18.26, w02 9.1, w01 4.17, v03 4.07; videos 2.86 vs autopilot 1.13 (positive signal, n=12). Best daily topics: d25 "A cancelled slot" 4.07 (IG reach 24), d17 3.05 (LI reach 51). No Instagram comments in the last 30 days.
 - Last video hypothesis (w02): held on Instagram (26 vs target 2.0, reach 52, best Reel yet), didn't hold on Facebook (1 vs 1.5) or LinkedIn (0.29 vs 1.5). The closing question got no comments. Retention is the weak spot: 92% skipped within 3 s, average watch 1.7 s.
