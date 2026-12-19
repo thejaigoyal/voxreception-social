@@ -227,5 +227,19 @@
       "facebook": "reel",
       "linkedin": "image"
     }
+  },
+  {
+    "id": "d09",
+    "publishedAt": "2026-12-19T12:57:09Z",
+    "instagramMediaId": "18103861199097166",
+    "facebookPostId": "1466103719920801_122118383943551175",
+    "linkedinPostId": "urn:li:share:7540037480964870144",
+    "formats": {
+      "instagram": "reel",
+      "facebook": "reel",
+      "linkedin": "image"
+    },
+    "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/67034a12-c7cd-4181-b2dd-ee5bbcd83bb0.mp4",
+    "note": "Reel published with the music bed mixed in the Higgsfield sandbox."
   }
 ]
