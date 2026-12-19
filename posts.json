@@ -1023,38 +1023,50 @@
       "topic": "Myth vs fact: AI receptionists",
       "slides": [
         {
-          "kicker": "VOX://MYTHS",
-          "headline": "Myth vs fact: AI receptionists.",
-          "body": "Three things people get wrong about letting AI answer the phone."
+          "kicker": "MYTH VS FACT",
+          "headline": "A caller braces for \"press 1\".",
+          "body": "Instead the phone is answered and they just talk. Three AI receptionist myths, fixed."
         },
         {
-          "kicker": "MYTH 01",
-          "headline": "\"It's just a fancy phone menu.\"",
-          "body": "Fact: callers just talk. No buttons, no \"press 2\". It understands and replies."
+          "kicker": "MYTH: IT ONLY TAKES MESSAGES",
+          "headline": "Fact: it books the appointment.",
+          "body": "It books, reschedules and confirms appointments, and answers the questions you get all day."
         },
         {
-          "kicker": "MYTH 02",
-          "headline": "\"It can only take messages.\"",
-          "body": "Fact: it books, reschedules and confirms appointments, and answers FAQs."
+          "kicker": "MYTH: CALLERS GET STUCK",
+          "headline": "Fact: it hands off to your team.",
+          "body": "When a caller needs a person, it forwards or warm-transfers the call to your team."
         },
         {
-          "kicker": "MYTH 03",
-          "headline": "\"Callers get stuck with a bot.\"",
-          "body": "Fact: it can forward or warm-transfer the call to your team when needed."
-        },
-        {
-          "kicker": "TRY IT",
-          "headline": "Make up your own mind.",
-          "body": "Call +1 (859) 724-5646 and test it yourself."
+          "kicker": "HEAR IT YOURSELF",
+          "headline": "Call it and make up your mind.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "\"AI receptionist\" makes a lot of people picture a clunky phone menu. Here's what's actually true.\n\nMyth: it's a phone tree. Fact: callers simply talk, and it understands and replies.\n\nMyth: it only takes messages. Fact: it books, reschedules and confirms appointments and answers common questions.\n\nMyth: callers get trapped. Fact: it can forward or warm-transfer the call to a person on your team.\n\nDon't take our word for it.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "A caller braces for \"press 1 for bookings\". Then it just talks.\n\nA lot of people picture a clunky phone menu when they hear \"AI receptionist\". Here's what VoxReception actually does.\n\nMyth: it's a phone tree. Fact: callers speak normally, and it understands and replies.\nMyth: it only takes messages. Fact: it books, reschedules and confirms appointments and answers common questions.\nMyth: callers get trapped. Fact: when someone needs a person, it forwards or warm-transfers the call to your team.\n\nTag a business owner who still thinks AI receptionists sound like phone menus.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nPhone menus or voicemail: which do you hate more?",
       "hashtags": [
-        "#AIreceptionist",
         "#smallbusiness",
-        "#mythvsfact",
+        "#AIreceptionist",
         "#customerservice"
-      ]
+      ],
+      "plan": {
+        "hook_type": "scene",
+        "cta_type": "tag_owner",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Question hooks turned negative (0.83, n=9) and the product pillar filled 5 of the last 5 posts, so d09 moves to the education pillar with a scene hook (1.48, n=51, the best-tested non-negative hook) on the 4-slide Reel (IG reel 2.45, n=19, positive); the tag-a-business-owner call to action is the rotation step and may lift comments.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-19"
+      },
+      "linkedin_caption": "A lot of people picture a phone menu when they hear \"AI receptionist\". Press 1, press 2, then voicemail.\n\nThat picture is exactly what I'm building VoxReception to replace. Callers just talk. It books, reschedules and confirms appointments, answers the questions you get all day, and when someone needs a person it warm-transfers the call to your team.\n\nWhat's the first thing you'd say to an AI receptionist to try to catch it out?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist"
     },
     {
       "id": "d10",

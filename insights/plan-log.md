@@ -2,6 +2,15 @@
 
 Newest first. Each posting run (Tuesday and Saturday; daily until 2026-12-14) adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-19: d09 "Myth vs fact: AI receptionists"
+- Data: early (tiny audiences), 27 scored posts. Score to beat: IG reach 1 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0. Followers flat since 15 Dec: IG 1, FB 0, LI 27. No Instagram comments in the last 7 days.
+- Last hypothesis (d27, question hook on the product pillar): didn't hold. Scored 0.21: IG 0.5 vs target 1.5 (reach 1), FB 0 vs 1.2, LI 0.14 vs 1.2 (reach 2). d26 (question-hook replication) scored 0.55, so d25's reach of 24 did not repeat, and question hooks fell from positive (1.74, n=3) to negative (0.83, n=9).
+- What's working: Instagram Reels 2.45 (positive, n=19) vs carousels 0.5; hand-made videos 2.53 (positive, n=15) vs autopilot 1.08 (negative, n=65); w03 (Thursday POV video) held viewers 12.2 s with a 50% skip rate, the best retention since early December.
+- What's not: daily Facebook Reels still reach 0-1; autopilot Reels keep 80-100% skip rates and 1-3 s average watch; question and challenge hooks, use_case pillar, 3 and 5 hashtags, LinkedIn video and Friday are negative. Product pillar dropped to no clear effect (1.51, n=57).
+- Today's choice: d09, role exploit, formats IG reel / FB reel / LI image, scene hook, tag-a-business-owner call to action. The hard limits forced three changes at once: the last five posts were all product (limit 2 of 5), the last hook was a question, and the last call to action was call_demo. So the pillar moves to education, the hook to a scene (1.48, n=51, the most-tested non-negative hook), and the call to action to tag_owner; the format stays the 4-slide Reel. Because three things changed, this read can't be pinned on one of them. Target IG 1.2, FB 1.0, LI 1.2.
+- Queue changes: rewrote d09 onto the engagement pattern (4 slides instead of 5, scene hook on slide 1, 110-word caption with closing question, 3 hashtags, founder-voice LinkedIn caption, plan object) and re-rendered it. Buffer after today is 4 (d10, d12, d13, d14), so no new posts. Those four still predate the engagement pattern and need the same rewrite before they go out; d10 (law offices) is use_case, a negative pillar, so the next run should rewrite it with a non-question hook and a call_demo or visit_site call to action, or swap it with d12.
+- Music bed: the bed URL host is blocked from this container, so the bed is mixed in the Higgsfield sandbox before publishing (see published.json for the result).
+
 ## 2026-12-15: d27 "Tomorrow's bookings, reminded tonight"
 - Data: early (tiny audiences), 24 scored posts. Score to beat: IG reach 5 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0.
 - Last hypothesis (d26, question-hook replication): too early to score (under 48h). First read: IG Reel reach 0, FB Reel reach 1 (Facebook data is a 24h-old cache), LI image reach 7 with 1 like, the best daily LinkedIn read since d17. d25 (first question hook) now scored 2.74: IG 8 vs target 1.5 (held), FB 0 vs 1.2 (didn't hold), LI 0.21 vs 1.2 (didn't hold).
