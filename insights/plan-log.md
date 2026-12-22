@@ -2,6 +2,14 @@
 
 Newest first. Each posting run (Tuesday and Saturday; daily until 2026-12-14) adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-22: d10 "Law offices: after-hours new-client calls"
+- Data: early (tiny audiences), 28 scored posts. Score to beat: IG reach 2 / eng 0, FB reach 1 / eng 0, LI reach 4 / eng 0. Followers flat: IG 1, FB 0, LI 27. No Instagram comments in the last 7 days.
+- Last hypothesis (d09, scene hook on the education pillar): held on two of three. Scored 2.29 overall: IG 0.67 vs target 1.2 (reach 2, missed), FB 3.5 vs 1.0 (reach 7, the best autopilot Facebook Reel since d11), LI 2.71 vs 1.2 (reach 10, 1 like, 1 share). Three things changed at once in d09, so the gain can't be pinned on one of them.
+- What's working: Instagram Reels 1.84 (positive, n=20) vs carousels 0.33; hand-made videos 2.37 (positive, n=15) vs autopilot 1.0 (negative, n=68). d09 also held Instagram viewers longer than other recent autopilot Reels (7.8 s average watch, 67% skip), but on a reach of 2.
+- What's not: question (0.81, n=9) and challenge (0.42, n=3) hooks, use_case pillar (0.79, n=12), 5 slides, 5 hashtags, LinkedIn video and Friday are negative.
+- Today's choice: d10, role test, formats IG reel / FB reel / LI image, caller-quote hook ("Are you taking new clients?"), call-the-demo-line call to action. The limits rule out a scene hook, a tag-an-owner call to action and the product pillar (4 of the last 5). use_case is a negative signal, but its three earlier slide posts (d04, d07, d08) all ran as Instagram carousels, so it gets one try as a rewritten Reel. No unused demo-call recording exists, so Tuesday is a slideshow. Target 1.2 on each platform.
+- Queue changes: rewrote d10 onto the engagement pattern (4 slides instead of 5, closing question, 3 hashtags, founder-voice LinkedIn caption, plan object) and re-rendered it. Added d28 "Phone tag: three calls to book one appointment" (pain_point, POV hook, tag_owner, 2027-01-05) to keep the buffer at 4 after today (d12, d13, d14, d28). d12, d13 and d14 still need the engagement-pattern rewrite and a reel.mp4 before they go out; d12 opens on a question, a negative hook, so give it another hook and a comment_word or visit_site call to action.
+
 ## 2026-12-19: d09 "Myth vs fact: AI receptionists"
 - Data: early (tiny audiences), 27 scored posts. Score to beat: IG reach 1 / eng 0, FB reach 0 / eng 0, LI reach 4 / eng 0. Followers flat since 15 Dec: IG 1, FB 0, LI 27. No Instagram comments in the last 7 days.
 - Last hypothesis (d27, question hook on the product pillar): didn't hold. Scored 0.21: IG 0.5 vs target 1.5 (reach 1), FB 0 vs 1.2, LI 0.14 vs 1.2 (reach 2). d26 (question-hook replication) scored 0.55, so d25's reach of 24 did not repeat, and question hooks fell from positive (1.74, n=3) to negative (0.83, n=9).

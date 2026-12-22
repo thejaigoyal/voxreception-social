@@ -1075,38 +1075,50 @@
       "topic": "Law offices: after-hours new-client calls",
       "slides": [
         {
-          "kicker": "VOX://LAW OFFICES",
-          "headline": "New clients call after hours.",
-          "body": "Someone needs a lawyer at 8pm. If nobody answers, they keep dialing down the list."
-        },
-        {
-          "kicker": "THE PROBLEM",
-          "headline": "Voicemail feels like a closed door.",
-          "body": "A worried caller rarely waits until morning for a callback."
+          "kicker": "LAW OFFICE, 8 PM",
+          "headline": "“Are you taking new clients?”",
+          "body": "The office is closed and someone needs a lawyer. Does that call reach anyone tonight?"
         },
         {
           "kicker": "WITH VOX",
-          "headline": "Every new inquiry gets answered.",
-          "body": "Vox takes the caller's details and reason for calling, and books a consultation."
+          "headline": "The call gets answered.",
+          "body": "Vox, an AI receptionist, takes the caller's details and what they're calling about."
         },
         {
-          "kicker": "YOU STAY IN CONTROL",
-          "headline": "Urgent calls reach your team.",
-          "body": "Set when Vox forwards or warm-transfers a call to a person at your firm."
+          "kicker": "NEXT STEP",
+          "headline": "A consultation gets booked.",
+          "body": "And when a call needs a person, Vox forwards or warm-transfers it to your team."
         },
         {
-          "kicker": "TRY IT",
-          "headline": "Hear it take an intake call.",
-          "body": "Call +1 (859) 724-5646."
+          "kicker": "HEAR IT YOURSELF",
+          "headline": "Play the caller. Try it.",
+          "body": "Call +1 (859) 724-5646 and ask what a new client would ask."
         }
       ],
-      "caption": "People don't look for a lawyer on a schedule. They call when something happens, often in the evening or on a weekend.\n\nIf they reach voicemail, many just call the next firm.\n\nVoxReception answers every call, takes the caller's details and what they need help with, and books a consultation on your calendar. When a call should go to a person, it forwards or warm-transfers it to your team.\n\nYour firm gives the legal advice. Vox makes sure the call gets answered.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "“Are you taking new clients?” It's 8 PM and the law office is closed.\n\nSomeone who needs a lawyer rarely picks a convenient time to call.\n\nVoxReception is an AI receptionist. It answers after hours, takes the caller's details and what they're calling about, and books a consultation. When a call needs a person, it forwards or warm-transfers it to your team.\n\nYour firm gives the legal advice. Vox picks up the phone.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nWhich call always comes in right after you lock up?",
       "hashtags": [
+        "#smallbusiness",
         "#lawfirm",
-        "#legalmarketing",
-        "#AIreceptionist",
-        "#smallbusiness"
-      ]
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "\"Are you taking new clients?\" is a simple question. At 8 PM, a closed law office has nobody there to answer it.\n\nThat gap is one of the reasons I'm building VoxReception. It's an AI receptionist that answers after hours, takes the caller's details and what they're calling about, and books a consultation. When a call needs a person, it forwards or warm-transfers it to the team. The firm gives the legal advice. Vox picks up the phone.\n\nWhich call always seems to come in right after you lock up?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#lawfirm #AIreceptionist",
+      "plan": {
+        "hook_type": "caller_quote",
+        "cta_type": "call_demo",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "No post has been tagged with a caller-quote hook yet, and question (0.81, n=9) and challenge (0.42, n=3) hooks are negative, so test whether a line the viewer's own callers say holds people longer on the usual 4-slide Reel. Use-case posts score low (0.79, n=12), but its three slide posts all ran as Instagram carousels, so this also gives the pillar a first text-slide Reel.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-22"
+      }
     },
     {
       "id": "d12",
@@ -1227,6 +1239,58 @@
         "#weekend",
         "#virtualreceptionist"
       ]
+    },
+    {
+      "id": "d28",
+      "date": "2027-01-05",
+      "pillar": "pain_point",
+      "topic": "Phone tag: three calls to book one appointment",
+      "slides": [
+        {
+          "kicker": "POV: PHONE TAG",
+          "headline": "POV: round three of phone tag.",
+          "body": "They called. You called back. They missed it. All for one appointment."
+        },
+        {
+          "kicker": "WITH VOX",
+          "headline": "Answered on the first call.",
+          "body": "Vox, an AI receptionist, picks up while you're busy and answers common questions."
+        },
+        {
+          "kicker": "SAME CALL",
+          "headline": "Booked before they hang up.",
+          "body": "It books, reschedules or confirms the appointment, so nobody has to call back."
+        },
+        {
+          "kicker": "HEAR IT YOURSELF",
+          "headline": "End the game. Call Vox.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
+        }
+      ],
+      "caption": "POV: round three of phone tag, and all they wanted was a Tuesday appointment.\n\nThey called while you were busy. You called back while they were busy. Now it's their turn again.\n\nVoxReception is an AI receptionist. It picks up the first time, answers common questions, and books or reschedules the appointment on the same call. When someone needs a person, it forwards or warm-transfers the call to your team.\n\nTag a business owner who is losing at phone tag.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nPhone tag or hold music: which one is worse?",
+      "hashtags": [
+        "#smallbusiness",
+        "#appointments",
+        "#AIreceptionist"
+      ],
+      "plan": {
+        "hook_type": "pov",
+        "cta_type": "tag_owner",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "The POV video w03 had the best retention of recent Reels (12.2 s average watch, 50% skip, reach 4), so test a POV opening on a slideshow Reel. POV has only one post behind it, so this is an idea to check, not a known winner.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-22"
+      },
+      "linkedin_caption": "Phone tag is a strange way to book an appointment. They call, you're busy. You call back, they're busy. Then it starts again.\n\nI'm building VoxReception so it ends on the first call. It's an AI receptionist that picks up, answers common questions, and books or reschedules while the caller is still on the line. When someone needs a person, it warm-transfers the call to the team.\n\nPhone tag or hold music: which one is worse?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist"
     }
   ],
   "week2_topics": []
