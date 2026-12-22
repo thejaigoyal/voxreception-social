@@ -241,5 +241,19 @@
     },
     "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/67034a12-c7cd-4181-b2dd-ee5bbcd83bb0.mp4",
     "note": "Reel published with the music bed mixed in the Higgsfield sandbox."
+  },
+  {
+    "id": "d10",
+    "publishedAt": "2026-12-22T12:55:00Z",
+    "instagramMediaId": "18119026357869147",
+    "facebookPostId": "1466103719920801_122119525941551175",
+    "linkedinPostId": "urn:li:share:7541124219380879360",
+    "formats": {
+      "instagram": "reel",
+      "facebook": "reel",
+      "linkedin": "image"
+    },
+    "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/54b92dfa-e4b1-4e2f-8034-bba5a5d60ad8.mp4",
+    "note": "Reel published with the music bed mixed in the Higgsfield sandbox. The Instagram call timed out but the post went through once (checked against the account)."
   }
 ]
