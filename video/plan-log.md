@@ -2,6 +2,12 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-24: w04 "Don't answer it: dinner service before New Year's Eve"
+- Data: early (tiny audiences), and two days old. Windsor reads were paused today ("Free plan includes 1 account", 3 connected), so every pull failed and this plan uses the metrics fetched on 2026-12-22; followers then were IG 1, FB 0, LI 27. Best videos so far: v02 18.21, w02 6.21, w01 4.11, v03 3.57, w03 1.01; videos 2.37 (positive signal, n=15) vs autopilot 1.0. Best daily topics: d25 "A cancelled slot" 2.74, d17 2.49, d09 2.29. No Instagram comments as of 22 Dec; comments could not be pulled today.
+- Last video hypothesis (w03): held on retention (50% skipped within 3 s vs target under 85%; average watch 12.2 s vs over 3 s) and on LinkedIn (1.21 vs 1.2), didn't hold on Instagram (1.33 vs 2.0, reach 4) or Facebook (0.5 vs 1.5). Read on 22 Dec, five days after posting.
+- Today's idea: a restaurant kitchen in the dinner rush before New Year's Eve (first restaurant video), role test, hook contrarian ("Don't answer it." / "Not during dinner service."), pillar product, CTA visit voxreception.com. Because POV is ruled out (used in the last 3 posts), the last post used a caller quote, question and challenge hooks are negative signals, and contrarian is the one hook type never tried (n=0); product is back within its limit (2 of the last 5 with this one) and is the pattern the best videos used. Posted about 08 UTC on a Thursday (06-12 UTC positive signal, n=9). Target IG 2.0, FB 1.5, LI 1.2; IG skip rate under 70%, average watch over 5 s.
+- Cost: 12 credits (Seedance 2.0 Mini, one render; music bed reused), balance left 576.
+
 ## 2026-12-17: w03 published
 - Instagram Reel 18364596376173306, Facebook Reel 1466103719920801_122117707731551175, LinkedIn video urn:li:ugcPost:7539238875085537280.
 

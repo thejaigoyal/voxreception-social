@@ -350,6 +350,95 @@
         "facebook": "reel",
         "linkedin": "video"
       }
+    },
+    {
+      "id": "w04",
+      "topic": "Don't answer it: dinner service before New Year's Eve (restaurant)",
+      "pillar": "product",
+      "hook_type": "contrarian",
+      "cta_type": "visit_site",
+      "source": "weekly",
+      "industry": "restaurant",
+      "script": "video/scripts/w04-dinner-service.md",
+      "plan": {
+        "role": "test",
+        "hypothesis": "w03's POV hook met its retention target (50% skipped within 3 s, avg watch 12.2 s vs w02's 92% and 2.8 s) but reached only 4 accounts on Instagram. Changing only the hook type to a contrarian first-frame line (\"Don't answer it.\"), on the product pattern that scored best for videos, should keep retention near w03's level and reach more accounts. Planned on the 2026-12-22 metrics because Windsor reads were paused on 2026-12-24.",
+        "target": {
+          "instagram_score": 2.0,
+          "facebook_score": 1.5,
+          "linkedin_score": 1.2,
+          "instagram_skip_rate_below": 0.7,
+          "instagram_avg_watch_s_above": 5
+        },
+        "planned_at": "2026-12-24"
+      },
+      "model": "seedance_2_0_mini",
+      "credits": 12,
+      "credits_note": "12 for the clip; music bed reused from settings.music_bed_url (no new credits)",
+      "higgsfieldJobId": "ce3e1731-802f-46fd-9e4c-fe97927389a6",
+      "edit": {
+        "clip_seconds": 12,
+        "overlays": [
+          {
+            "start": 0,
+            "end": 3.2,
+            "type": "title",
+            "title": "Don't answer it.",
+            "subtitle": "Not during dinner service.",
+            "y": 0.12
+          },
+          {
+            "start": 3.4,
+            "end": 6.0,
+            "type": "checklist",
+            "items": [
+              "Answers the call",
+              "Takes the booking",
+              "Sends you the details"
+            ],
+            "stagger": 0.6,
+            "y": 0.04
+          },
+          {
+            "start": 6.2,
+            "end": 8.0,
+            "type": "title",
+            "title": "Table booked.",
+            "subtitle": "The pans never stopped.",
+            "y": 0.72
+          },
+          {
+            "start": 8.3,
+            "end": 12,
+            "type": "title",
+            "title": "New Year's Eve?",
+            "subtitle": "Let it ring. Vox has it.",
+            "y": 0.1
+          }
+        ],
+        "end_card": {
+          "tagline": "You cook. It answers.",
+          "seconds": 3
+        },
+        "cover_at": 0.4,
+        "music": {
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/hf_20261209_145511_f3fed1ed-aa38-4016-8896-d391bad5e8c7.mp3",
+          "volume": 0.5,
+          "clip_volume": 0.75
+        }
+      },
+      "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/dc5f8337-e7d4-461c-9632-47438c85a643.mp4",
+      "coverUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/85c14d5a-12b7-46b3-a324-173ae9d9620e.jpg",
+      "posterUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/be0f85c2-8bcf-464a-9827-b0b64647fed0.jpg",
+      "caption": "Don't answer the phone. Not during dinner service.\n\nRestaurant owners know the choice: leave the pass and the plates wait, or let it ring and the table goes somewhere else. This week, with New Year's Eve coming, it rings all night.\n\nVoxReception answers for you. It takes the booking, answers the usual questions and sends you the caller's details while the kitchen keeps moving.\n\nHear it on a real call: +1 (859) 724-5646\nSee how it works: voxreception.com\n\nNew Year's Eve or Valentine's Day: which night is harder to run?",
+      "facebookCaption": "Don't answer the phone. Not during dinner service.\n\nRestaurant owners know the choice: leave the pass and the plates wait, or let it ring and the table goes somewhere else. This week, with New Year's Eve coming, it rings all night.\n\nVoxReception answers for you. It takes the booking, answers the usual questions and sends you the caller's details while the kitchen keeps moving.\n\nHear it on a real call: +1 (859) 724-5646\nSee how it works: voxreception.com\n\nNew Year's Eve or Valentine's Day: which night is harder to run?",
+      "hashtags": [
+        "#restaurantowner",
+        "#smallbusiness",
+        "#AIreceptionist"
+      ],
+      "linkedinCaption": "My advice to restaurant owners this week sounds wrong: don't answer the phone.\n\nIn the run-up to New Year's Eve the kitchen is flat out, and the phone rings exactly when nobody can leave the pass. Answer it, and the plates wait. Let it ring, and that table may book somewhere else.\n\nThat gap is why I'm building VoxReception. It's an AI receptionist that answers when the kitchen can't: it takes the booking, answers the usual questions and sends the caller's details to your team, so service never stops.\n\nIf you run a restaurant, I'm curious: New Year's Eve or Valentine's Day, which night is harder to run?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#restaurants #smallbusiness",
+      "status": "ready"
     }
   ]
 }
