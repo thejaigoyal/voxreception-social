@@ -2,6 +2,9 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-24: w04 published
+- Instagram Reel 18151881403600454, Facebook Reel 1466103719920801_122120051829551175, LinkedIn video urn:li:ugcPost:7541775477414309889.
+
 ## 2026-12-24: w04 "Don't answer it: dinner service before New Year's Eve"
 - Data: early (tiny audiences), and two days old. Windsor reads were paused today ("Free plan includes 1 account", 3 connected), so every pull failed and this plan uses the metrics fetched on 2026-12-22; followers then were IG 1, FB 0, LI 27. Best videos so far: v02 18.21, w02 6.21, w01 4.11, v03 3.57, w03 1.01; videos 2.37 (positive signal, n=15) vs autopilot 1.0. Best daily topics: d25 "A cancelled slot" 2.74, d17 2.49, d09 2.29. No Instagram comments as of 22 Dec; comments could not be pulled today.
 - Last video hypothesis (w03): held on retention (50% skipped within 3 s vs target under 85%; average watch 12.2 s vs over 3 s) and on LinkedIn (1.21 vs 1.2), didn't hold on Instagram (1.33 vs 2.0, reach 4) or Facebook (0.5 vs 1.5). Read on 22 Dec, five days after posting.
