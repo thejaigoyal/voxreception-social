@@ -1127,38 +1127,50 @@
       "topic": "Should an AI tell callers it's an AI? Our answer",
       "slides": [
         {
-          "kicker": "VOX://HONEST ANSWER",
-          "headline": "Should an AI tell callers it's an AI?",
-          "body": "A fair question. Callers often can't tell they're talking to an AI receptionist."
+          "kicker": "POV: YOU'RE THE CALLER",
+          "headline": "POV: “Is this a real person?”",
+          "body": "Fair question. Callers often can't tell they're talking to an AI receptionist."
         },
         {
-          "kicker": "OUR ANSWER",
-          "headline": "Yes. Be upfront about it.",
+          "kicker": "OUR TAKE",
+          "headline": "Say it up front: it's an AI.",
           "body": "We think callers deserve to know who, or what, they're talking to."
         },
         {
-          "kicker": "WHY IT WORKS",
-          "headline": "People care about getting helped.",
-          "body": "A quick answer, a booked slot, a message taken. That's what most callers want."
-        },
-        {
-          "kicker": "AND WHEN IT MATTERS",
-          "headline": "A person is one transfer away.",
-          "body": "Vox can forward or warm-transfer a call to your team whenever a human is needed."
+          "kicker": "WHAT CALLERS WANT",
+          "headline": "Helped now. A person if needed.",
+          "body": "Vox answers, books and takes details, and warm-transfers the call to your team when it matters."
         },
         {
           "kicker": "HEAR IT YOURSELF",
-          "headline": "Call our AI receptionist.",
-          "body": "Call +1 (859) 724-5646. Then decide for yourself."
+          "headline": "Call Vox. Judge for yourself.",
+          "body": "Call +1 (859) 724-5646, or visit voxreception.com."
         }
       ],
-      "caption": "Should an AI receptionist tell callers it's an AI?\n\nOur answer: yes. VoxReception is an AI, and we think callers deserve to know that.\n\nHere's the thing. Callers often can't tell. What most callers care about is getting helped: a question answered, an appointment booked, their details passed on.\n\nAnd when a call really needs a person, Vox forwards or warm-transfers it to your team.\n\nHonest, helpful, and always picking up. That's the goal.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "POV: you call a business and wonder, “Is this a real person?”\n\nFair question. Callers often can't tell.\n\nOur take: say it up front. VoxReception is an AI receptionist, and we think callers deserve to know who, or what, they're talking to.\n\nWhat most callers want is to get helped: a question answered, an appointment booked, their details passed on. When a call needs a person, Vox forwards or warm-transfers it to your team.\n\nSee how it works at voxreception.com\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nWould you rather be told it's an AI, or never find out?",
       "hashtags": [
-        "#AIreceptionist",
-        "#AItransparency",
-        "#customerexperience",
-        "#smallbusiness"
-      ]
+        "#smallbusiness",
+        "#customerservice",
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "Callers often can't tell whether they're talking to a person or an AI. I don't think they should have to guess.\n\nThat's the stance I'm building VoxReception on. It's an AI receptionist, and we say so. It answers the call, handles common questions, books or reschedules the appointment and takes the caller's details. When someone needs a person, it warm-transfers the call to the team.\n\nWould you rather be told it's an AI, or never find out?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#AIreceptionist #smallbusiness",
+      "plan": {
+        "hook_type": "pov",
+        "cta_type": "visit_site",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "No new metrics could be pulled on 2026-12-26, so this rests on the 2026-12-22 report: the POV video w03 had the best retention of recent Reels (12.2 s average watch, 50% skip), and question hooks are negative (0.81, n=9), so the old question opening becomes a POV line on the usual 4-slide Reel. The visit-the-site call to action is new; the education pillar and format match d09.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-26"
+      }
     },
     {
       "id": "d13",
@@ -1291,6 +1303,58 @@
         "planned_at": "2026-12-22"
       },
       "linkedin_caption": "Phone tag is a strange way to book an appointment. They call, you're busy. You call back, they're busy. Then it starts again.\n\nI'm building VoxReception so it ends on the first call. It's an AI receptionist that picks up, answers common questions, and books or reschedules while the caller is still on the line. When someone needs a person, it warm-transfers the call to the team.\n\nPhone tag or hold music: which one is worse?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist"
+    },
+    {
+      "id": "d29",
+      "date": "2027-01-09",
+      "pillar": "use_case",
+      "topic": "Dental clinics: the lunch-hour phone rush",
+      "slides": [
+        {
+          "kicker": "DENTAL CLINIC, 12:31 PM",
+          "headline": "The front desk is at lunch.",
+          "body": "Patients are on their lunch break too. That's often when they call to book."
+        },
+        {
+          "kicker": "WITH VOX",
+          "headline": "The phone still gets answered.",
+          "body": "Vox, an AI receptionist, picks up, answers common questions and takes the caller's details."
+        },
+        {
+          "kicker": "SAME CALL",
+          "headline": "The cleaning gets booked.",
+          "body": "It books, reschedules or confirms appointments, and forwards calls that need a person."
+        },
+        {
+          "kicker": "HEAR IT YOURSELF",
+          "headline": "Call it on your lunch break.",
+          "body": "Call +1 (859) 724-5646 and book a pretend appointment."
+        }
+      ],
+      "caption": "12:31 PM at a dental clinic. The front desk is at lunch, and the phone starts ringing.\n\nMakes sense: patients are on their lunch break too, and that's often when they get around to booking.\n\nVoxReception is an AI receptionist. It picks up, answers common questions, takes the caller's details, and books, reschedules or confirms appointments. When a call needs a person, it forwards or warm-transfers it to your team.\n\nYour team eats lunch. The phone still gets answered.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nWhat's the one hour of the day your phone never stops?",
+      "hashtags": [
+        "#smallbusiness",
+        "#dentaloffice",
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "Lunch hour is an awkward one for a clinic's phone. The front desk steps away at about the same time patients are free to call.\n\nIt's one of the gaps I'm building VoxReception to cover. It's an AI receptionist that picks up, answers common questions, takes the caller's details, and books, reschedules or confirms appointments. When a call needs a person, it forwards or warm-transfers it to the team.\n\nWhat's the one hour of the day your phone never stops?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#dentaloffice #AIreceptionist",
+      "plan": {
+        "hook_type": "scene",
+        "cta_type": "call_demo",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Scene hooks are the most-tested non-negative hook (1.48, n=51 in the 2026-12-22 report) and d09's scene Reel held viewers 7.8 s, so use a timed scene for a dental clinic. The use_case pillar is still a negative signal (0.79, n=12) pending d10's read, so if d10 scored low, move this post to another pillar before it runs.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-26"
+      }
     }
   ],
   "week2_topics": []

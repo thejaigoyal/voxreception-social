@@ -2,6 +2,14 @@
 
 Newest first. Each posting run (Tuesday and Saturday; daily until 2026-12-14) adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2026-12-26: d12 "Should an AI tell callers it's an AI? Our answer"
+- Data: none new. Every Windsor read failed today (reads are paused: the Windsor Free plan covers 1 connected account and 3 are connected), so steps 2 and 3 were skipped and `insights/metrics.json`, `report.md` and `followers.json` are unchanged from 2026-12-22. Planning rests on that report: early (tiny audiences), 28 scored posts, score to beat IG reach 2 / eng 0, FB reach 1 / eng 0, LI reach 4 / eng 0. Followers and Instagram comments could not be read.
+- Last hypothesis (d10, caller-quote hook on a use_case Reel): can't be checked, no metrics. Still open for the next run that can read data.
+- What's working (as of 2026-12-22): Instagram Reels 1.84 (positive, n=20) vs carousels 0.33; hand-made videos 2.37 (positive, n=15); the POV video w03 held viewers 12.2 s with a 50% skip rate.
+- What's not (as of 2026-12-22): question (0.81, n=9) and challenge (0.42, n=3) hooks, use_case pillar (0.79, n=12), 5 slides, 5 hashtags, LinkedIn video.
+- Today's choice: d12, role test, formats IG reel / FB reel / LI image, POV hook ("POV: 'Is this a real person?'"), visit-the-site call to action. d12 was next in the queue and its education pillar fits the limits (product is 1 of the last 5). Its old opening was a question, a negative hook; caller_quote (d10), scene (d09) and contrarian (w04 on Thursday) were all used in the last three posts, which leaves POV. call_demo was the last call to action, so this one points to voxreception.com (the demo line stays in the caption). Target 1.2 on each platform.
+- Queue changes: rewrote d12 onto the engagement pattern (4 slides instead of 5, POV slide 1, 100-word caption with closing question, 3 hashtags, founder-voice LinkedIn caption, plan object) and re-rendered it. Added d29 "Dental clinics: the lunch-hour phone rush" (use_case, scene hook, call_demo, 2027-01-09) to keep the buffer at 4 after today (d13, d14, d28, d29). d13 and d14 still need the engagement-pattern rewrite before they go out. d29 is use_case, a negative pillar: if d10 scored low once data is readable, move d29 to another pillar.
+
 ## 2026-12-22: d10 "Law offices: after-hours new-client calls"
 - Data: early (tiny audiences), 28 scored posts. Score to beat: IG reach 2 / eng 0, FB reach 1 / eng 0, LI reach 4 / eng 0. Followers flat: IG 1, FB 0, LI 27. No Instagram comments in the last 7 days.
 - Last hypothesis (d09, scene hook on the education pillar): held on two of three. Scored 2.29 overall: IG 0.67 vs target 1.2 (reach 2, missed), FB 3.5 vs 1.0 (reach 7, the best autopilot Facebook Reel since d11), LI 2.71 vs 1.2 (reach 10, 1 like, 1 share). Three things changed at once in d09, so the gain can't be pinned on one of them.
