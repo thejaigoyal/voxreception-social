@@ -269,5 +269,19 @@
     },
     "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/b41c189c-49ee-4c2d-a71b-30cae0701988.mp4",
     "note": "Reel published with the music bed mixed in the Higgsfield sandbox. Windsor reads were paused (Free plan covers 1 account, 3 connected), so no insights were pulled this run."
+  },
+  {
+    "id": "d13",
+    "publishedAt": "2026-12-29T12:56:45Z",
+    "instagramMediaId": null,
+    "facebookPostId": "1466103719920801_122121403323551175",
+    "linkedinPostId": "urn:li:share:7543661412141879296",
+    "formats": {
+      "instagram": "reel",
+      "facebook": "reel",
+      "linkedin": "image"
+    },
+    "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/85702335-6e99-4d85-8db3-96a70217e0ee.mp4",
+    "note": "Reel published with the music bed mixed in the Higgsfield sandbox. The Instagram call timed out before returning a media id; Windsor action history shows it succeeded at 12:56:45Z, and the id could not be looked up because Windsor reads are paused (Free plan covers 1 account, 3 connected). No insights were pulled this run."
   }
 ]
