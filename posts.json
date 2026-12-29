@@ -1180,37 +1180,49 @@
       "slides": [
         {
           "kicker": "VOX://PRICING",
-          "headline": "Simple pricing. No surprises.",
-          "body": "Here's what an AI receptionist from VoxReception costs, and what you get for it."
-        },
-        {
-          "kicker": "PROFESSIONAL",
           "headline": "$350 a month. 500 minutes.",
-          "body": "Vox answers your calls, answers FAQs, and books or reschedules appointments."
+          "body": "That's the Professional plan for VoxReception, an AI receptionist. Here's what it covers."
         },
         {
-          "kicker": "BUSINESS",
+          "kicker": "WHAT IT DOES",
+          "headline": "Answers, books, reschedules.",
+          "body": "Vox picks up your calls, answers common questions, takes caller details and books appointments."
+        },
+        {
+          "kicker": "BUSIER PHONES",
           "headline": "$1,490 a month. 3,000 minutes.",
-          "body": "For busier phones. The same AI receptionist, with more minutes every month."
-        },
-        {
-          "kicker": "SCALE",
-          "headline": "Bigger volume? Custom pricing.",
-          "body": "Email hello@voxreception.com and we'll put a plan together with you."
+          "body": "That's the Business plan. Need more than that? Scale is custom: hello@voxreception.com."
         },
         {
           "kicker": "HEAR IT FIRST",
           "headline": "Try it before you pick a plan.",
-          "body": "Call +1 (859) 724-5646."
+          "body": "Call +1 (859) 724-5646 and talk to Vox yourself."
         }
       ],
-      "caption": "What does an AI receptionist actually cost? Here's ours, plainly.\n\nProfessional: $350 a month, with 500 minutes.\nBusiness: $1,490 a month, with 3,000 minutes.\nScale: custom pricing for bigger volume.\n\nOn every plan, Vox picks up your calls, answers common questions, takes caller details, and books or reschedules appointments. When a call needs a person, it forwards or warm-transfers it to your team.\n\nNot sure which plan fits? Hear how it sounds first, then email hello@voxreception.com.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "$350 a month. 500 minutes. That's what an AI receptionist costs here, plainly.\n\nThat's the Professional plan. Business is $1,490 a month with 3,000 minutes, and Scale is custom for bigger volume.\n\nOn every plan, Vox picks up your calls, answers common questions, takes caller details, and books or reschedules appointments. When a call needs a person, it forwards or warm-transfers it to your team.\n\nHear how it sounds before you pick a plan.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nWhat's the most overpriced bill your business pays every month?",
       "hashtags": [
-        "#AIreceptionist",
         "#smallbusiness",
         "#pricing",
-        "#virtualreceptionist"
-      ]
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "I never liked pricing pages that end in \"contact us for a quote\". So here is what VoxReception costs.\n\nProfessional is $350 a month with 500 minutes. Business is $1,490 a month with 3,000 minutes. Scale is custom for bigger volume.\n\nI'm building it as an AI receptionist that picks up the phone, answers common questions, takes caller details and books or reschedules appointments. When a call needs a person, it warm-transfers to the team.\n\nWhat's the most overpriced bill your business pays every month?\n\nHear it before you pick a plan: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
+      "plan": {
+        "hook_type": "number",
+        "cta_type": "call_demo",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "No new metrics could be pulled on 2026-12-29 (Windsor reads paused), so this rests on the 2026-12-22 report: question (0.81, n=9) and challenge hooks are negative, and caller_quote, contrarian and POV were used by the last three posts, so the pricing post opens on the price itself. A number hook has never been tried (n=0), so this is an idea to check; the 4-slide Reel, 3 hashtags and LinkedIn image stay as before.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-29"
+      }
     },
     {
       "id": "d14",
@@ -1219,38 +1231,50 @@
       "topic": "Weekend coverage without weekend staff",
       "slides": [
         {
-          "kicker": "VOX://WEEKENDS",
-          "headline": "Your phone rings on Saturday too.",
+          "kicker": "SATURDAY, 10:14 AM",
+          "headline": "“Can I book for Monday morning?”",
           "body": "Customers call when they're free. For a lot of them, that's the weekend."
         },
         {
-          "kicker": "SATURDAY 10:14",
-          "headline": "\"Can I book for Monday morning?\"",
-          "body": "Vox answers, checks what the caller needs, and books or reschedules the appointment."
+          "kicker": "WITH VOX",
+          "headline": "Saturday's call gets answered.",
+          "body": "Vox, an AI receptionist, picks up, answers common questions and takes the caller's details."
         },
         {
-          "kicker": "SUNDAY 4:30",
-          "headline": "\"Are you open on holidays?\"",
-          "body": "Vox answers common questions and takes the caller's details for your team."
-        },
-        {
-          "kicker": "MONDAY 8:00",
+          "kicker": "MONDAY, 8:00 AM",
           "headline": "You start the week caught up.",
           "body": "Bookings made, details taken. Urgent calls can be forwarded to whoever is on call."
         },
         {
-          "kicker": "HEAR IT FIRST",
+          "kicker": "HEAR IT YOURSELF",
           "headline": "Call it this weekend.",
-          "body": "Call +1 (859) 724-5646 and hear how Vox handles a weekend caller."
+          "body": "Call +1 (859) 724-5646, or comment DEMO for the number."
         }
       ],
-      "caption": "Your customers don't stop calling when you close on Friday. Saturday morning is when a lot of people finally get around to booking.\n\nVox, our AI receptionist, picks up every weekend call. It answers common questions, takes caller details, and books or reschedules appointments. If a call can't wait until Monday, it can forward or warm-transfer it to whoever is on call.\n\nNo weekend shifts to fill. You start Monday with the bookings already made.\n\nCall our AI receptionist now: +1 (859) 724-5646",
+      "caption": "“Can I book for Monday morning?” It's Saturday, 10:14 AM, and nobody is at the front desk.\n\nCustomers call when they're free. For a lot of them, that's the weekend.\n\nVoxReception is an AI receptionist. It picks up weekend calls, answers common questions, takes caller details, and books or reschedules appointments. If a call can't wait until Monday, it can forward or warm-transfer it to whoever is on call.\n\nComment DEMO and we'll send you the number to try it.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nSaturday calls: answer them or let them ring?",
       "hashtags": [
-        "#AIreceptionist",
         "#smallbusiness",
         "#weekend",
-        "#virtualreceptionist"
-      ]
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "A lot of people only get around to booking things on a Saturday morning. That's also when most small businesses have nobody on the phone.\n\nIt's a gap I'm building VoxReception to cover. It's an AI receptionist that picks up weekend calls, answers common questions, takes the caller's details and books or reschedules appointments. If something can't wait until Monday, it forwards the call to whoever is on call.\n\nSaturday calls: answer them or let them ring?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
+      "plan": {
+        "hook_type": "caller_quote",
+        "cta_type": "comment_word",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "Rests on the 2026-12-22 report (no newer data): d10's caller-quote Reel is still unread, so this is a second look at that hook on the demo pillar, with the comment-a-word call to action tried for the first time. If d10 scored low once data is readable, or the Thursday video opens on a caller quote, switch this hook to a scene.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-29"
+      }
     },
     {
       "id": "d28",
@@ -1354,6 +1378,58 @@
           "linkedin_score": 1.2
         },
         "planned_at": "2026-12-26"
+      }
+    },
+    {
+      "id": "d30",
+      "date": "2027-01-12",
+      "pillar": "education",
+      "topic": "Outbound calls done right: consent and opt-outs",
+      "slides": [
+        {
+          "kicker": "VOX://OUTBOUND",
+          "headline": "Nobody wants a surprise robocall.",
+          "body": "So an AI that places calls needs rules. Here are the two that matter most."
+        },
+        {
+          "kicker": "RULE ONE",
+          "headline": "Only call people who said yes.",
+          "body": "Reminders, confirmations and follow-ups are for customers who agreed to hear from you."
+        },
+        {
+          "kicker": "RULE TWO",
+          "headline": "Make opting out easy.",
+          "body": "When someone says stop, the calls stop. Every outbound call needs that exit."
+        },
+        {
+          "kicker": "SEE HOW IT WORKS",
+          "headline": "Calls your customers expect.",
+          "body": "Visit voxreception.com, or call +1 (859) 724-5646."
+        }
+      ],
+      "caption": "Nobody wants a surprise robocall. So an AI that places calls needs rules.\n\nRule one: only call people who said yes. Reminders, confirmations and follow-ups are for customers who agreed to hear from you.\n\nRule two: make opting out easy. When someone says stop, the calls stop.\n\nVoxReception is an AI receptionist that answers calls and places them too: you upload a list, describe the conversation, and it calls. Used with consent and a clear opt-out, those are calls people expect.\n\nSee how it works at voxreception.com\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nReminder call or reminder text: which one do you actually notice?",
+      "hashtags": [
+        "#smallbusiness",
+        "#appointmentreminders",
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "I get as many unwanted calls as anyone, so I think hard about the outbound side of what I'm building.\n\nVoxReception is an AI receptionist that answers calls and can place them too: reminders, confirmations and follow-ups from a list you upload. My view is that two rules decide whether that is useful or a nuisance. Only call people who agreed to hear from you, and make it easy to opt out.\n\nReminder call or reminder text: which one do you actually notice?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
+      "plan": {
+        "hook_type": "contrarian",
+        "cta_type": "visit_site",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "exploit",
+        "hypothesis": "Rests on the 2026-12-22 report: education Reels are the best recent autopilot pattern (d09 scored 2.29, 7.8 s average watch), so this keeps the pillar and the 4-slide Reel on a new topic. The contrarian opening follows w04, whose read is still pending; if w04 scored low once data is readable, switch this hook to a scene.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2026-12-29"
       }
     }
   ],
