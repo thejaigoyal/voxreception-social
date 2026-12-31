@@ -2,6 +2,9 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-31: w05 published
+- Instagram Reel 18122221094604455, Facebook Reel 1466103719920801_122121849279551175, LinkedIn video urn:li:ugcPost:7544312365371109376.
+
 ## 2026-12-31: w05 "New Year's Day: office closed, phone ringing"
 - Data: none new. Every Windsor read failed again today (reads are still paused: the Free plan covers 1 connected account and 3 are connected), so this plan rests on the metrics fetched on 2026-12-22: early (tiny audiences), followers then IG 1, FB 0, LI 27. Best videos so far: v02 18.21, w02 6.21, w01 4.11, v03 3.57, w03 1.01; videos 2.37 (positive signal, n=15) vs autopilot 1.0. Best daily topics: d25 "A cancelled slot" 2.74, d17 2.49, d09 2.29. Instagram comments could not be pulled.
 - Last video hypothesis (w04): too early to say, no metrics since it was posted (target IG 2.0, FB 1.5, LI 1.2).

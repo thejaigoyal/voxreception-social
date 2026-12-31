@@ -537,7 +537,17 @@
         "#AIreceptionist"
       ],
       "linkedinCaption": "New Year's Day: most small law offices are closed. The phones aren't.\n\nA day off is often when people finally make the call they've been putting off. If it rings out in an empty office, they move on to the next firm on their list.\n\nThat gap is why I'm building VoxReception. It's an AI receptionist that answers when the office is closed: it takes the caller's name, number and what they need, and books a consultation for when you're back.\n\nIf you run a practice, I'm curious: on a holiday, do you check the phone or leave it till Monday?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#lawfirms #smallbusiness",
-      "status": "ready"
+      "status": "published",
+      "publishedAt": "2026-12-31T08:04:03Z",
+      "instagramMediaId": "18122221094604455",
+      "facebookPostId": "1466103719920801_122121849279551175",
+      "facebookVideoId": "1774527174235242",
+      "linkedinPostId": "urn:li:ugcPost:7544312365371109376",
+      "formats": {
+        "instagram": "reel",
+        "facebook": "reel",
+        "linkedin": "video"
+      }
     }
   ]
 }
