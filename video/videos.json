@@ -67,8 +67,8 @@
         "role": "exploit",
         "hypothesis": "Product videos beat every other post so far (source video positive signal, n=6) and the outbound-calls daily post d06 was the second-best on LinkedIn, so an outbound-calls video should beat the typical post everywhere. Test: first LinkedIn post as real video, first video on the budget model.",
         "target": {
-          "instagram_score": 2.0,
-          "facebook_score": 2.0,
+          "instagram_score": 2,
+          "facebook_score": 2,
           "linkedin_score": 1.2
         },
         "planned_at": "2026-12-03"
@@ -108,7 +108,7 @@
             "y": 0.7
           },
           {
-            "start": 9.0,
+            "start": 9,
             "end": 12,
             "type": "title",
             "title": "Your day, sorted.",
@@ -166,7 +166,7 @@
         "role": "test",
         "hypothesis": "Vikas's engagement pattern (2026-12-09): a hook on screen from the first frame over a ringing phone, an upbeat music bed, a caption that ends with a simple question, 3 hashtags and a founder-voice LinkedIn post. Reels already reach 4-12 accounts on Instagram vs 1 for carousels (positive signal, n=8), so the Reel format is the exploit part; the test is whether the first-second hook, music and closing question lift comments and reach above w01.",
         "target": {
-          "instagram_score": 2.0,
+          "instagram_score": 2,
           "facebook_score": 1.5,
           "linkedin_score": 1.5
         },
@@ -265,7 +265,7 @@
         "role": "test",
         "hypothesis": "w02 reached 52 on Instagram but 92% skipped within 3 s (avg watch 1.7 s). Changing only the video hook from scene to a first-person POV that names the trade in the first frame should hold viewers longer. Also satisfies the variety rules: last 5 posts all product pillar, last 3 hooks questions, last CTA call_demo.",
         "target": {
-          "instagram_score": 2.0,
+          "instagram_score": 2,
           "facebook_score": 1.5,
           "linkedin_score": 1.2,
           "instagram_skip_rate_below": 0.85,
@@ -364,7 +364,7 @@
         "role": "test",
         "hypothesis": "w03's POV hook met its retention target (50% skipped within 3 s, avg watch 12.2 s vs w02's 92% and 2.8 s) but reached only 4 accounts on Instagram. Changing only the hook type to a contrarian first-frame line (\"Don't answer it.\"), on the product pattern that scored best for videos, should keep retention near w03's level and reach more accounts. Planned on the 2026-12-22 metrics because Windsor reads were paused on 2026-12-24.",
         "target": {
-          "instagram_score": 2.0,
+          "instagram_score": 2,
           "facebook_score": 1.5,
           "linkedin_score": 1.2,
           "instagram_skip_rate_below": 0.7,
@@ -389,7 +389,7 @@
           },
           {
             "start": 3.4,
-            "end": 6.0,
+            "end": 6,
             "type": "checklist",
             "items": [
               "Answers the call",
@@ -401,7 +401,7 @@
           },
           {
             "start": 6.2,
-            "end": 8.0,
+            "end": 8,
             "type": "title",
             "title": "Table booked.",
             "subtitle": "The pans never stopped.",
@@ -449,6 +449,95 @@
         "facebook": "reel",
         "linkedin": "video"
       }
+    },
+    {
+      "id": "w05",
+      "topic": "New Year's Day: office closed, phone ringing (law office)",
+      "pillar": "pain_point",
+      "hook_type": "scene",
+      "cta_type": "tag_owner",
+      "source": "weekly",
+      "industry": "law office",
+      "script": "video/scripts/w05-new-years-day.md",
+      "plan": {
+        "role": "exploit",
+        "hypothesis": "After three tests in a row, back to the best-known video pattern: a scene hook on a story where VoxReception handles the call while the owner can't (every top video, v02, w02, w01 and v03, used a scene hook). Told from the pain side because product would be 3 of the last 5 posts. A scene hook on a holiday everyone recognises, over a phone already ringing, should keep Instagram retention near w03's level and reach more accounts than w03 (4) did. Planned on the 2026-12-22 metrics because Windsor reads were still paused on 2026-12-31.",
+        "target": {
+          "instagram_score": 2,
+          "facebook_score": 1.5,
+          "linkedin_score": 1.2,
+          "instagram_skip_rate_below": 0.7,
+          "instagram_avg_watch_s_above": 5
+        },
+        "planned_at": "2026-12-31"
+      },
+      "model": "seedance_2_0_mini",
+      "credits": 12,
+      "credits_note": "12 for the clip; music bed reused from settings.music_bed_url (no new credits)",
+      "higgsfieldJobId": "983d4957-ef54-4df5-9d8b-268a4c2ac396",
+      "edit": {
+        "clip_seconds": 12,
+        "overlays": [
+          {
+            "start": 0,
+            "end": 2.5,
+            "type": "title",
+            "title": "New Year's Day.",
+            "subtitle": "Office closed. Phone ringing.",
+            "y": 0.12
+          },
+          {
+            "start": 2.6,
+            "end": 4.85,
+            "type": "checklist",
+            "items": [
+              "Answers the call",
+              "Takes the details",
+              "Books the consultation"
+            ],
+            "stagger": 0.5,
+            "y": 0.04
+          },
+          {
+            "start": 5,
+            "end": 8.45,
+            "type": "title",
+            "title": "Consult booked.",
+            "subtitle": "Nobody came in.",
+            "y": 0.72
+          },
+          {
+            "start": 8.7,
+            "end": 12,
+            "type": "title",
+            "title": "Take the day off.",
+            "subtitle": "Vox has the phones.",
+            "y": 0.1
+          }
+        ],
+        "end_card": {
+          "tagline": "Closed. Still answering.",
+          "seconds": 3
+        },
+        "cover_at": 0.4,
+        "music": {
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/hf_20261209_145511_f3fed1ed-aa38-4016-8896-d391bad5e8c7.mp3",
+          "volume": 0.5,
+          "clip_volume": 0.75
+        }
+      },
+      "reelUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/28c512a8-d2a5-48f7-8314-ed5a231fdcba.mp4",
+      "coverUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/686e261d-84cd-48ad-bdbe-d08fb8c9d29b.jpg",
+      "posterUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KjDXyVVNlkACYiIiiW1hlBG1X4/d0342e93-54d4-47f5-8aab-2c752825dc4b.jpg",
+      "caption": "New Year's Day. The office is closed, and the phone is ringing anyway.\n\nLaw offices know this one: someone finally decides to call a lawyer on their day off. If nobody picks up, they try the next firm on the list.\n\nVoxReception answers for you. It takes the caller's name, number and what they need, and books a consultation for when you're back. You get the details. You keep your day off.\n\nHear it on a real call: +1 (859) 724-5646\n\nKnow a lawyer who never really takes the day off? Tag them.\n\nHoliday calls: check the phone or leave it till Monday?",
+      "facebookCaption": "New Year's Day. The office is closed, and the phone is ringing anyway.\n\nLaw offices know this one: someone finally decides to call a lawyer on their day off. If nobody picks up, they try the next firm on the list.\n\nVoxReception answers for you. It takes the caller's name, number and what they need, and books a consultation for when you're back. You get the details. You keep your day off.\n\nHear it on a real call: +1 (859) 724-5646 or voxreception.com\n\nKnow a lawyer who never really takes the day off? Tag them.\n\nHoliday calls: check the phone or leave it till Monday?",
+      "hashtags": [
+        "#lawfirm",
+        "#smallbusiness",
+        "#AIreceptionist"
+      ],
+      "linkedinCaption": "New Year's Day: most small law offices are closed. The phones aren't.\n\nA day off is often when people finally make the call they've been putting off. If it rings out in an empty office, they move on to the next firm on their list.\n\nThat gap is why I'm building VoxReception. It's an AI receptionist that answers when the office is closed: it takes the caller's name, number and what they need, and books a consultation for when you're back.\n\nIf you run a practice, I'm curious: on a holiday, do you check the phone or leave it till Monday?\n\nHear it on a real call: +1 (859) 724-5646\nvoxreception.com\n\n#lawfirms #smallbusiness",
+      "status": "ready"
     }
   ]
 }

@@ -2,6 +2,12 @@
 
 Newest first. Each weekly run explains what the data showed and why it picked that week's video (see video/RUNBOOK.md step 6).
 
+## 2026-12-31: w05 "New Year's Day: office closed, phone ringing"
+- Data: none new. Every Windsor read failed again today (reads are still paused: the Free plan covers 1 connected account and 3 are connected), so this plan rests on the metrics fetched on 2026-12-22: early (tiny audiences), followers then IG 1, FB 0, LI 27. Best videos so far: v02 18.21, w02 6.21, w01 4.11, v03 3.57, w03 1.01; videos 2.37 (positive signal, n=15) vs autopilot 1.0. Best daily topics: d25 "A cancelled slot" 2.74, d17 2.49, d09 2.29. Instagram comments could not be pulled.
+- Last video hypothesis (w04): too early to say, no metrics since it was posted (target IG 2.0, FB 1.5, LI 1.2).
+- Today's idea: a small law office closed on New Year's Day while the phone rings (first law office video; 1 Jan is tomorrow), role exploit, hook scene ("New Year's Day." / "Office closed. Phone ringing."), pillar pain_point, CTA tag a lawyer. Because the last three videos were all tests and every top video (v02, w02, w01, v03) used a scene hook; contrarian (w04), POV (d12) and number (d13) are ruled out by the last-3 rule and question and challenge hooks are negative signals; product would be 3 of the last 5 posts, so the story is told from the pain side; the last call to action was call_demo. Posted about 08 UTC on a Thursday (06-12 UTC positive signal, n=9). Target IG 2.0, FB 1.5, LI 1.2; IG skip rate under 70%, average watch over 5 s.
+- Cost: 12 credits (Seedance 2.0 Mini, one render; music bed reused), balance left 564.
+
 ## 2026-12-24: w04 published
 - Instagram Reel 18151881403600454, Facebook Reel 1466103719920801_122120051829551175, LinkedIn video urn:li:ugcPost:7541775477414309889.
 
