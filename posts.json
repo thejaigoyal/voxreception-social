@@ -1431,6 +1431,58 @@
         },
         "planned_at": "2026-12-29"
       }
+    },
+    {
+      "id": "d31",
+      "date": "2027-01-16",
+      "pillar": "pain_point",
+      "topic": "Same-day callers: “Do you have anything today?”",
+      "slides": [
+        {
+          "kicker": "SAME-DAY CALLER",
+          "headline": "“Do you have anything today?”",
+          "body": "That caller wants an answer now, not a callback this afternoon."
+        },
+        {
+          "kicker": "THE PROBLEM",
+          "headline": "You're busy. The phone rings out.",
+          "body": "By the time you call back, they've made other plans and today's open slot is still open."
+        },
+        {
+          "kicker": "WITH VOX",
+          "headline": "Answered, and booked today.",
+          "body": "Vox, an AI receptionist, picks up, answers common questions and books the appointment."
+        },
+        {
+          "kicker": "HEAR IT YOURSELF",
+          "headline": "Ask it for a slot today.",
+          "body": "Call +1 (859) 724-5646 and try to book a pretend appointment."
+        }
+      ],
+      "caption": "“Do you have anything today?”\n\nThat caller wants an answer now, not a callback this afternoon. If the phone rings out while you're with a customer, today's open slot stays open.\n\nVoxReception is an AI receptionist. It picks up, answers common questions, takes the caller's details, and books or reschedules the appointment on the same call. When someone needs a person, it forwards or warm-transfers the call to your team.\n\nCall our AI receptionist now: +1 (859) 724-5646\n\nLast-minute bookers: lifesavers or chaos?",
+      "hashtags": [
+        "#smallbusiness",
+        "#bookings",
+        "#AIreceptionist"
+      ],
+      "linkedin_caption": "The calls I'd least want to miss are the ones asking for something today. They're also the easiest to lose, because that caller wants an answer now, not a callback in the afternoon.\n\nIt's one of the reasons I'm building VoxReception. It's an AI receptionist that picks up, answers common questions, takes the caller's details, and books or reschedules the appointment while the caller is still on the line. When someone needs a person, it warm-transfers the call to the team.\n\nLast-minute bookers: lifesavers or chaos?\n\nHear it for yourself: +1 (859) 724-5646\nvoxreception.com\n\n#smallbusiness #AIreceptionist",
+      "plan": {
+        "hook_type": "caller_quote",
+        "cta_type": "call_demo",
+        "formats": {
+          "instagram": "reel",
+          "facebook": "reel",
+          "linkedin": "image"
+        },
+        "role": "test",
+        "hypothesis": "Rests on the 2026-12-22 report (no newer data): caller-quote hooks (d10, d14) are still unread, so this tries the hook on the pain_point pillar with a new topic. If d10 and d14 scored low once data is readable, switch this hook to a statement.",
+        "target": {
+          "instagram_score": 1.2,
+          "facebook_score": 1.2,
+          "linkedin_score": 1.2
+        },
+        "planned_at": "2027-01-02"
+      }
     }
   ],
   "week2_topics": []

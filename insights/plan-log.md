@@ -2,6 +2,14 @@
 
 Newest first. Each posting run (Tuesday and Saturday; daily until 2026-12-14) adds an entry explaining what the data showed and why it chose and shaped the post it did (see RUNBOOK.md step 5).
 
+## 2027-01-02: d14 "Weekend coverage without weekend staff"
+- Data: none new. Every Windsor read failed again today (reads are still paused: the Windsor Free plan covers 1 connected account and 3 are connected), so steps 2 and 3 were skipped and `insights/metrics.json`, `report.md` and `followers.json` are unchanged from 2026-12-22. Planning rests on that report: early (tiny audiences), 28 scored posts, score to beat IG reach 2 / eng 0, FB reach 1 / eng 0, LI reach 4 / eng 0. Followers and Instagram comments could not be read.
+- Last hypothesis (d13, number hook on the pricing post): can't be checked, no metrics. d10, d12, w04 and w05 are also still unread.
+- What's working (as of 2026-12-22): Instagram Reels 1.84 (positive, n=20) vs carousels 0.33; hand-made videos 2.37 (positive, n=15); d09's education Reel scored 2.29 and held viewers 7.8 s.
+- What's not (as of 2026-12-22): question (0.81, n=9) and challenge (0.42, n=3) hooks, use_case pillar (0.79, n=12), 5 slides, 5 hashtags, LinkedIn video.
+- Today's choice: d14, role test, formats IG reel / FB reel / LI image, caller-quote hook ("Can I book for Monday morning?"), comment-DEMO call to action (first try; someone has to reply to those comments by hand, the autopilot never does). d14 was next in the queue and fits every limit as written on 2026-12-29: the last three posts used POV (d12), number (d13) and scene (w05 on Thursday), the last call to action was tag_owner (w05), and demo is not the product pillar (product is 1 of the last 5: d13). A Saturday-morning scene also suits a Saturday post. No founder clip was dropped in, so Saturday is a slideshow Reel. Target 1.2 on each platform.
+- Queue changes: d14 unchanged. Added d31 "Same-day callers: 'Do you have anything today?'" (pain_point, caller-quote hook, call_demo, 2027-01-16) to keep the buffer at 4 after today (d28, d29, d30, d31). d29 is still use_case, a negative pillar pending d10's read.
+
 ## 2026-12-29: d13 "Simple pricing: what $350 a month covers"
 - Data: none new. Every Windsor read failed again today (reads are still paused: the Windsor Free plan covers 1 connected account and 3 are connected), so steps 2 and 3 were skipped and `insights/metrics.json`, `report.md` and `followers.json` are unchanged from 2026-12-22. Planning rests on that report: early (tiny audiences), 28 scored posts, score to beat IG reach 2 / eng 0, FB reach 1 / eng 0, LI reach 4 / eng 0. Followers and Instagram comments could not be read.
 - Last hypothesis (d12, POV hook on an education Reel): can't be checked, no metrics. d10 (caller quote) and w04 (contrarian) are also still unread.
